@@ -2097,3 +2097,87 @@ kbd {
 @media (prefers-reduced-motion: reduce) {
   .fc-flip-card { transition: none; }
 }
+
+/* ==================== AI-GENERATED MCQ BANK & ANALYTICS ==================== */
+.badge-ai-gen {
+  background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+  color: #fffcf7;
+  font-weight: 800;
+  letter-spacing: 0.35px;
+}
+.mcq-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.mcq-bookmark-btn.active {
+  background: var(--warning-bg);
+  border-color: var(--warning-border);
+  color: var(--warning-text);
+}
+.mcq-exp-hy {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--surface-subtle);
+  border-left: 3px solid var(--accent);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.mcq-exp-pearl {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--warning-bg);
+  border-left: 3px solid var(--warning);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.ai-analytics-card {
+  padding: 20px;
+  background: linear-gradient(135deg, var(--surface), var(--accent-soft));
+  border-color: var(--accent-border);
+}
+.ai-stats-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.ai-stats-strip > div {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.ai-stats-strip strong {
+  font-size: 15px;
+  color: var(--text);
+}
+.ai-diff-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.ai-diff-pill {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+.ai-diff-pill small {
+  color: var(--text-muted);
+}
+@media (max-width: 900px) {
+  .ai-stats-strip { grid-template-columns: repeat(2, 1fr); }
+  .ai-diff-grid { grid-template-columns: 1fr; }
+}

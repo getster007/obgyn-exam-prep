@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>OB/GYN Exam Prep — MDCU Year 4</title>
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
   <div class="app-shell">
@@ -151,6 +151,8 @@
           </div>
         </div>
 
+        <div id="dash-ai-analytics" class="card ai-analytics-card" style="margin-bottom:20px;"></div>
+
         <div class="dashboard-grid">
           <div class="card">
             <div class="card-header">
@@ -174,6 +176,10 @@
             <h2>Quick Study Actions</h2>
           </div>
           <div class="quick-actions-grid">
+            <button class="quick-action" id="dash-qa-ai-mcqs">
+              <div class="qa-title">200 AI USMLE/AMBOSS MCQs</div>
+              <div class="qa-desc">All 58 OB/GYN topics • Basic, Intermediate &amp; Advanced</div>
+            </button>
             <button class="quick-action" data-goto="mcq" data-filter-subject="Obstetrics">
               <div class="qa-title">Drill Obstetrics MCQs</div>
               <div class="qa-desc">Preeclampsia, APH, PPH, Labor, Preterm, Infections</div>
@@ -222,11 +228,20 @@
         <div class="card controls-bar">
           <div class="controls-row">
             <div class="control-group">
+              <label for="mcq-filter-source">Question Source</label>
+              <select id="mcq-filter-source">
+                <option value="ALL">All (Official + AI-Generated)</option>
+                <option value="official">Official Past Exams Only</option>
+                <option value="ai">AI-Generated USMLE/AMBOSS Only</option>
+              </select>
+            </div>
+            <div class="control-group">
               <label for="mcq-filter-status">Questions</label>
               <select id="mcq-filter-status">
                 <option value="unanswered">Remaining Only (Unanswered)</option>
                 <option value="all">All Questions (Start Over)</option>
                 <option value="incorrect">Previously Incorrect Only</option>
+                <option value="bookmarked">Bookmarked Only (★)</option>
               </select>
             </div>
             <div class="control-group">
@@ -244,9 +259,33 @@
               </select>
             </div>
             <div class="control-group">
+              <label for="mcq-filter-difficulty">Difficulty</label>
+              <select id="mcq-filter-difficulty">
+                <option value="ALL">All Difficulties</option>
+                <option value="Basic">Basic</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="mcq-filter-competency">Competency</label>
+              <select id="mcq-filter-competency">
+                <option value="ALL">All Competencies</option>
+              </select>
+            </div>
+            <div class="control-group">
               <label for="mcq-filter-year">Exam Year</label>
               <select id="mcq-filter-year">
                 <option value="ALL">All Years</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="mcq-filter-count">Session Size</label>
+              <select id="mcq-filter-count">
+                <option value="ALL">All Matching</option>
+                <option value="10">10 Questions</option>
+                <option value="20">20 Questions</option>
+                <option value="40">40 Questions</option>
               </select>
             </div>
             <div class="control-group">
@@ -767,7 +806,7 @@
     </nav>
   </div>
 
-  <script src="app.js?v=10"></script>
+  <script src="app.js?v=11"></script>
   <script src="flashcards.js?v=9"></script>
   <script src="clinical-cases.js?v=8"></script>
 </body>

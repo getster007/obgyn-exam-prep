@@ -10,6 +10,7 @@
 
   const state = {
     baseQuestions: [],
+    aiQuestions: [],
     importedQuestions: [],
     allQuestions: [],
     kbTopics: [],
@@ -21,22 +22,29 @@
     progress: {
       answers: {},       // { [qId]: { selected, isCorrect, attempts, lastAnsweredAt } }
       mistakes: {},      // { [qId]: { wrongChoice, addedAt, reviewed: boolean } }
+      bookmarks: {},     // { [qId]: true }
+      aiTimeSpentSec: 0, // Total seconds spent on AI-generated MCQs
       meqOsceStatus: {}, // { [itemId]: 'mastered' | 'review' }
       recentTopics: []   // [ topicName, ... ] most recent first (max 8)
     },
 
     // Active MCQ Practice session
     mcq: {
-      status: 'unanswered', // 'unanswered' | 'all' | 'incorrect'
+      source: 'ALL',     // 'ALL' | 'official' | 'ai'
+      status: 'unanswered', // 'unanswered' | 'all' | 'incorrect' | 'bookmarked'
       subject: 'ALL',
       topic: 'ALL',
+      difficulty: 'ALL',
+      competency: 'ALL',
       year: 'ALL',
+      count: 'ALL',
       mode: 'study', // 'study' | 'exam'
       onlyIds: null, // optional Set/Array of question IDs (e.g. from Mistake Notebook or Exam Bank)
       queue: [],
       index: 0,
       sessionAnswers: {}, // { [qId]: { selected, submitted } }
-      examRevealed: false
+      examRevealed: false,
+      questionShownAt: Date.now()
     },
 
     // Exam Bank filters
@@ -96,6 +104,8 @@
         if (parsed && typeof parsed === 'object') {
           state.progress.answers = parsed.answers || {};
           state.progress.mistakes = parsed.mistakes || {};
+          state.progress.bookmarks = parsed.bookmarks || {};
+          state.progress.aiTimeSpentSec = Number(parsed.aiTimeSpentSec) || 0;
           state.progress.meqOsceStatus = parsed.meqOsceStatus || {};
           state.progress.recentTopics = Array.isArray(parsed.recentTopics) ? parsed.recentTopics : [];
         }
@@ -131,6 +141,7 @@
   function mergeAllQuestions() {
     const map = new Map();
     for (const q of state.baseQuestions) map.set(q.id, q);
+    for (const q of state.aiQuestions) map.set(q.id, q);
     for (const q of state.importedQuestions) map.set(q.id, q);
     state.allQuestions = Array.from(map.values());
     const clearBtn = document.getElementById('clear-imported-btn');
@@ -140,6 +151,9 @@
   }
 
   function answerSourceBadge(source) {
+    if (source === 'ai_generated') {
+      return '<span class="badge badge-ai-gen">AI-GENERATED QUESTION</span>';
+    }
     if (source === 'official_key') {
       return '<span class="badge badge-green">Official Answer Key</span>';
     }
@@ -191,7 +205,10 @@
   // ==================== POPULATE FILTER DROPDOWNS ====================
   function populateFilterDropdowns() {
     const topics = Array.from(new Set(state.allQuestions.map(q => q.topic))).sort();
-    const years = Array.from(new Set(state.allQuestions.map(q => q.year))).sort().reverse();
+    const officialOnly = state.allQuestions.filter(q => !q.isAIGenerated);
+    const officialTopics = Array.from(new Set(officialOnly.map(q => q.topic))).sort();
+    const years = Array.from(new Set(officialOnly.map(q => q.year))).sort().reverse();
+    const competencies = Array.from(new Set(state.allQuestions.map(q => q.competency).filter(Boolean))).sort();
 
     const fillSelect = (id, items, defaultLabel, currentVal) => {
       const sel = document.getElementById(id);
@@ -204,7 +221,8 @@
 
     fillSelect('mcq-filter-topic', topics, 'All Topics', state.mcq.topic);
     fillSelect('mcq-filter-year', years, 'All Years', state.mcq.year);
-    fillSelect('bank-filter-topic', topics, 'All Topics', state.bank.topic);
+    fillSelect('mcq-filter-competency', competencies, 'All Competencies', state.mcq.competency);
+    fillSelect('bank-filter-topic', officialTopics, 'All Topics', state.bank.topic);
     fillSelect('bank-filter-year', years, 'All Years', state.bank.year);
 
     const moYears = Array.from(new Set(state.meqOsceItems.map(x => x.year))).sort().reverse();
@@ -326,6 +344,134 @@
         });
       });
     }
+
+    renderAiAnalytics();
+  }
+
+  function renderAiAnalytics() {
+    const wrap = document.getElementById('dash-ai-analytics');
+    if (!wrap) return;
+    const aiQs = state.aiQuestions || [];
+    if (aiQs.length === 0) {
+      wrap.classList.add('hidden');
+      return;
+    }
+    wrap.classList.remove('hidden');
+
+    let completed = 0, correct = 0, incorrect = 0;
+    const diffStats = {
+      Basic: { total: 0, done: 0, correct: 0 },
+      Intermediate: { total: 0, done: 0, correct: 0 },
+      Advanced: { total: 0, done: 0, correct: 0 }
+    };
+    const topicStats = {};
+
+    for (const q of aiQs) {
+      const d = diffStats[q.difficulty] || diffStats.Intermediate;
+      d.total++;
+      const ans = state.progress.answers[q.id];
+      if (ans) {
+        completed++;
+        d.done++;
+        if (ans.isCorrect) { correct++; d.correct++; }
+        else incorrect++;
+        if (!topicStats[q.topic]) topicStats[q.topic] = { done: 0, correct: 0 };
+        topicStats[q.topic].done++;
+        if (ans.isCorrect) topicStats[q.topic].correct++;
+      }
+    }
+
+    const remaining = aiQs.length - completed;
+    const compPct = Math.round((completed / aiQs.length) * 100);
+    const accPct = completed > 0 ? Math.round((correct / completed) * 100) : null;
+    const mins = Math.floor((state.progress.aiTimeSpentSec || 0) / 60);
+    const secs = (state.progress.aiTimeSpentSec || 0) % 60;
+    const timeStr = mins > 0 ? `${mins}m ${secs}s` : `${secs}s`;
+
+    const weakest = Object.entries(topicStats)
+      .map(([topic, s]) => ({ topic, done: s.done, acc: Math.round((s.correct / s.done) * 100) }))
+      .sort((a, b) => a.acc - b.acc)
+      .slice(0, 4);
+
+    const diffHtml = ['Basic', 'Intermediate', 'Advanced'].map(lvl => {
+      const s = diffStats[lvl];
+      const a = s.done > 0 ? `${Math.round((s.correct / s.done) * 100)}%` : '—';
+      return `<div class="ai-diff-pill"><span>${lvl}</span><strong>${a}</strong><small>${s.done}/${s.total}</small></div>`;
+    }).join('');
+
+    const weakHtml = weakest.length > 0
+      ? weakest.map(w => `<button class="topic-chip fc-weak-chip" data-ai-drill-topic="${esc(w.topic)}">${esc(w.topic)} <strong>${w.acc}%</strong></button>`).join('')
+      : '<span class="muted">Answer AI-Generated MCQs to identify your weakest topics across all 58 OB/GYN chapters.</span>';
+
+    wrap.innerHTML = `
+      <div class="card-header" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+        <div>
+          <span class="badge badge-ai-gen" style="margin-bottom:4px;">AI-GENERATED QUESTION BANK • SEPARATE TRACKER</span>
+          <h2 style="margin-top:2px;">USMLE / AMBOSS-Style Practice (${aiQs.length} Questions • 58 Topics)</h2>
+        </div>
+        <button class="btn btn-primary btn-sm" id="dash-start-ai-btn">Practice AI Questions (${remaining} left)</button>
+      </div>
+      <div class="ai-stats-strip">
+        <div><span class="kpi-label">Completed</span><strong>${completed} / ${aiQs.length} (${compPct}%)</strong></div>
+        <div><span class="kpi-label">Accuracy</span><strong>${accPct !== null ? accPct + '%' : '—'}</strong></div>
+        <div><span class="kpi-label">Correct / Wrong</span><strong>${correct} / ${incorrect}</strong></div>
+        <div><span class="kpi-label">Remaining</span><strong>${remaining}</strong></div>
+        <div><span class="kpi-label">Time Spent</span><strong>${timeStr}</strong></div>
+      </div>
+      <div class="ai-diff-grid">${diffHtml}</div>
+      <div style="margin-top:12px;">
+        <div class="kpi-label" style="margin-bottom:6px;">Weakest AI Topics (Recommended Practice)</div>
+        <div class="recent-topics-wrap">${weakHtml}</div>
+      </div>
+    `;
+
+    document.getElementById('dash-start-ai-btn')?.addEventListener('click', () => {
+      state.mcq.source = 'ai';
+      state.mcq.status = 'unanswered';
+      state.mcq.subject = 'ALL';
+      state.mcq.topic = 'ALL';
+      state.mcq.difficulty = 'ALL';
+      state.mcq.competency = 'ALL';
+      state.mcq.year = 'ALL';
+      state.mcq.count = 'ALL';
+      state.mcq.onlyIds = null;
+      syncMcqFilterDropdowns();
+      rebuildMcqQueue(false);
+      switchView('mcq');
+    });
+    wrap.querySelectorAll('[data-ai-drill-topic]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.mcq.source = 'ai';
+        state.mcq.status = 'all';
+        state.mcq.subject = 'ALL';
+        state.mcq.topic = btn.dataset.aiDrillTopic;
+        state.mcq.difficulty = 'ALL';
+        state.mcq.competency = 'ALL';
+        state.mcq.year = 'ALL';
+        state.mcq.count = 'ALL';
+        state.mcq.onlyIds = null;
+        syncMcqFilterDropdowns();
+        rebuildMcqQueue(false);
+        switchView('mcq');
+      });
+    });
+  }
+
+  function syncMcqFilterDropdowns() {
+    const map = {
+      'mcq-filter-source': state.mcq.source,
+      'mcq-filter-status': state.mcq.status,
+      'mcq-filter-subject': state.mcq.subject,
+      'mcq-filter-topic': state.mcq.topic,
+      'mcq-filter-difficulty': state.mcq.difficulty,
+      'mcq-filter-competency': state.mcq.competency,
+      'mcq-filter-year': state.mcq.year,
+      'mcq-filter-count': state.mcq.count
+    };
+    Object.entries(map).forEach(([id, val]) => {
+      const el = document.getElementById(id);
+      if (el) el.value = val;
+    });
   }
 
   // ==================== VIEW 2: MCQ PRACTICE ====================
@@ -334,17 +480,27 @@
       if (state.mcq.onlyIds) {
         return state.mcq.onlyIds.includes(q.id);
       }
+      if (state.mcq.source === 'official' && q.isAIGenerated) return false;
+      if (state.mcq.source === 'ai' && !q.isAIGenerated) return false;
       if (state.mcq.status === 'unanswered' && state.progress.answers[q.id]) return false;
       if (state.mcq.status === 'incorrect' && (!state.progress.answers[q.id] || state.progress.answers[q.id].isCorrect)) return false;
+      if (state.mcq.status === 'bookmarked' && !state.progress.bookmarks[q.id]) return false;
       if (state.mcq.subject !== 'ALL' && q.subject !== state.mcq.subject) return false;
       if (state.mcq.topic !== 'ALL' && q.topic !== state.mcq.topic) return false;
+      if (state.mcq.difficulty !== 'ALL' && (q.difficulty || '') !== state.mcq.difficulty) return false;
+      if (state.mcq.competency !== 'ALL' && (q.competency || '') !== state.mcq.competency) return false;
       if (state.mcq.year !== 'ALL' && q.year !== state.mcq.year) return false;
       return true;
     });
     if (shuffle) filtered = shuffleArray(filtered);
+    if (!state.mcq.onlyIds && state.mcq.count !== 'ALL') {
+      const limit = parseInt(state.mcq.count, 10);
+      if (limit > 0) filtered = filtered.slice(0, limit);
+    }
     state.mcq.queue = filtered;
     state.mcq.index = 0;
     state.mcq.examRevealed = false;
+    state.mcq.questionShownAt = Date.now();
   }
 
   function updateSessionScoreUI() {
@@ -438,18 +594,33 @@
         .map(([k, reason]) => `<li><strong>${esc(k)} (${esc(q.choices[k] || '')}):</strong> ${esc(reason)}</li>`)
         .join('');
 
+      const isAiStructured = !!(q.isAIGenerated && (q.clinicalReasoning || q.highYieldKnowledge || q.examPearl));
       feedbackHtml = `
         <div class="feedback-banner ${isCorrect ? 'correct' : 'incorrect'}">
           ${isCorrect
-            ? `✓ Correct! Answer: ${esc(q.correctAnswer)}`
-            : `✕ Incorrect. You selected ${esc(sess.selected)} — Correct answer is ${esc(q.correctAnswer)}. (Saved to Mistake Notebook)`}
+            ? `✓ Correct! Answer: ${esc(q.correctAnswer)} (${esc(q.choices[q.correctAnswer] || '')})`
+            : `✕ Incorrect. You selected ${esc(sess.selected)} — Correct answer is ${esc(q.correctAnswer)} (${esc(q.choices[q.correctAnswer] || '')}). (Saved to Mistake Notebook)`}
         </div>
         <div class="explanation-box">
-          <h4>Clinical Explanation</h4>
-          <p class="explanation-text">${esc(q.explanation)}</p>
-          <h4>Why Other Options Are Incorrect</h4>
-          <ul class="wrong-options-list">${wrongList}</ul>
-          <div class="reference-line"><strong>Reference:</strong> ${esc(q.reference)} &nbsp;|&nbsp; <strong>Source:</strong> ${esc(q.sourceFile)} (Q${esc(q.sourceQuestionNumber)})</div>
+          ${isAiStructured ? `
+            <h4>Correct Answer</h4>
+            <p class="explanation-text"><strong>${esc(q.correctAnswer)}.</strong> ${esc(q.choices[q.correctAnswer] || '')}</p>
+            <h4>Clinical Reasoning</h4>
+            <p class="explanation-text">${esc(q.clinicalReasoning)}</p>
+            <h4>Why This Answer Is Correct</h4>
+            <p class="explanation-text">${esc(q.explanation)}</p>
+            <h4>Why the Other Options Are Incorrect</h4>
+            <ul class="wrong-options-list">${wrongList}</ul>
+            ${q.highYieldKnowledge ? `<div class="mcq-exp-hy"><strong>High-Yield Knowledge:</strong> ${esc(q.highYieldKnowledge)}</div>` : ''}
+            ${q.examPearl ? `<div class="mcq-exp-pearl"><strong>Exam Pearl:</strong> ${esc(q.examPearl)}</div>` : ''}
+            <div class="reference-line"><strong>References:</strong> ${esc(q.reference)}</div>
+          ` : `
+            <h4>Clinical Explanation</h4>
+            <p class="explanation-text">${esc(q.explanation)}</p>
+            <h4>Why Other Options Are Incorrect</h4>
+            <ul class="wrong-options-list">${wrongList}</ul>
+            <div class="reference-line"><strong>Reference:</strong> ${esc(q.reference)} &nbsp;|&nbsp; <strong>Source:</strong> ${esc(q.sourceFile)} (Q${esc(q.sourceQuestionNumber)})</div>
+          `}
         </div>
       `;
     } else if (state.mcq.mode === 'exam' && sess.submitted && !state.mcq.examRevealed) {
@@ -471,15 +642,32 @@
          </details>`
       : '';
 
-    stage.innerHTML = `
-      ${customSetNotice}
-      <div class="card question-card">
-        <div class="badge-row">
+    const isBookmarked = !!state.progress.bookmarks[q.id];
+    const headerBadges = q.isAIGenerated
+      ? `
+          <span class="badge badge-ai-gen">AI-GENERATED QUESTION</span>
+          <span class="badge badge-navy">${esc(q.subject.toUpperCase())}</span>
+          <span class="badge badge-purple">${esc((q.difficulty || 'Intermediate').toUpperCase())}</span>
+          <span class="badge badge-blue">${esc(q.topic)}</span>
+          ${q.competency ? `<span class="badge badge-neutral">${esc(q.competency)}</span>` : ''}
+        `
+      : `
+          <span class="badge badge-green">OFFICIAL PAST EXAM</span>
           <span class="badge badge-navy">${esc(q.subject)}</span>
           <span class="badge badge-blue">${esc(q.topic)}</span>
           <span class="badge badge-navy">${esc(q.year)} • ${esc(q.rotation)}</span>
           ${answerSourceBadge(q.answerSource)}
           ${q.isReconstructed ? '<span class="badge badge-amber">AI-Completed Choices</span>' : ''}
+        `;
+
+    stage.innerHTML = `
+      ${customSetNotice}
+      <div class="card question-card">
+        <div class="mcq-card-top">
+          <div class="badge-row">${headerBadges}</div>
+          <button type="button" class="btn btn-ghost btn-sm mcq-bookmark-btn ${isBookmarked ? 'active' : ''}" id="mcq-bookmark-btn" title="Bookmark question">
+            ${isBookmarked ? '★ Bookmarked' : '☆ Bookmark'}
+          </button>
         </div>
 
         <div class="question-stem">${esc(q.stem)}</div>
@@ -490,13 +678,23 @@
           <button class="btn btn-primary" id="mcq-submit-btn" ${(!sess.selected || (state.mcq.mode === 'study' && sess.submitted) || state.mcq.examRevealed) ? 'disabled' : ''}>
             ${state.mcq.mode === 'exam' ? (sess.submitted ? 'Answer Recorded' : 'Save Answer') : (sess.submitted ? 'Submitted' : 'Submit Answer')}
           </button>
-          <span class="muted">Source: ${esc(q.sourceFile)}</span>
+          <span class="muted">Source: ${esc(q.sourceFile)} (${esc(q.sourceQuestionNumber)})</span>
         </div>
 
         ${feedbackHtml}
         ${originalRecallHtml}
       </div>
     `;
+
+    const bmBtn = document.getElementById('mcq-bookmark-btn');
+    if (bmBtn) {
+      bmBtn.addEventListener('click', () => {
+        if (state.progress.bookmarks[q.id]) delete state.progress.bookmarks[q.id];
+        else state.progress.bookmarks[q.id] = true;
+        saveProgress();
+        renderMcq();
+      });
+    }
 
     // Bind events
     const clearCustom = document.getElementById('clear-custom-set');
@@ -543,6 +741,11 @@
         reviewed: false
       };
     }
+    if (q.isAIGenerated && state.mcq.questionShownAt) {
+      const elapsed = Math.min(600, Math.max(1, Math.round((Date.now() - state.mcq.questionShownAt) / 1000)));
+      state.progress.aiTimeSpentSec = (state.progress.aiTimeSpentSec || 0) + elapsed;
+      state.mcq.questionShownAt = Date.now();
+    }
     recordRecentTopic(q.topic);
     saveProgress();
     updateGlobalBadges();
@@ -574,6 +777,7 @@
   function getFilteredBankQuestions() {
     const search = state.bank.search.trim().toLowerCase();
     return state.allQuestions.filter(q => {
+      if (q.isAIGenerated) return false; // Keep Official Previous Exam Bank strictly separate from AI-generated MCQs
       if (state.bank.year !== 'ALL' && q.year !== state.bank.year) return false;
       if (state.bank.subject !== 'ALL' && q.subject !== state.bank.subject) return false;
       if (state.bank.topic !== 'ALL' && q.topic !== state.bank.topic) return false;
@@ -586,8 +790,9 @@
   }
 
   function renderExamBank() {
+    const officialTotal = state.allQuestions.filter(q => !q.isAIGenerated).length;
     const list = getFilteredBankQuestions();
-    document.getElementById('bank-count-label').textContent = `Showing ${list.length} of ${state.allQuestions.length} questions`;
+    document.getElementById('bank-count-label').textContent = `Showing ${list.length} of ${officialTotal} official past exam questions`;
 
     const container = document.getElementById('exambank-list');
     if (list.length === 0) {
@@ -1396,6 +1601,45 @@
       rebuildMcqQueue(false);
       renderMcq();
     });
+    document.getElementById('dash-qa-ai-mcqs')?.addEventListener('click', () => {
+      state.mcq.source = 'ai';
+      state.mcq.status = 'unanswered';
+      state.mcq.subject = 'ALL';
+      state.mcq.topic = 'ALL';
+      state.mcq.difficulty = 'ALL';
+      state.mcq.competency = 'ALL';
+      state.mcq.year = 'ALL';
+      state.mcq.count = 'ALL';
+      state.mcq.onlyIds = null;
+      syncMcqFilterDropdowns();
+      rebuildMcqQueue(false);
+      switchView('mcq');
+    });
+
+    document.getElementById('mcq-filter-source')?.addEventListener('change', e => {
+      state.mcq.source = e.target.value;
+      state.mcq.onlyIds = null;
+      rebuildMcqQueue(false);
+      renderMcq();
+    });
+    document.getElementById('mcq-filter-difficulty')?.addEventListener('change', e => {
+      state.mcq.difficulty = e.target.value;
+      state.mcq.onlyIds = null;
+      rebuildMcqQueue(false);
+      renderMcq();
+    });
+    document.getElementById('mcq-filter-competency')?.addEventListener('change', e => {
+      state.mcq.competency = e.target.value;
+      state.mcq.onlyIds = null;
+      rebuildMcqQueue(false);
+      renderMcq();
+    });
+    document.getElementById('mcq-filter-count')?.addEventListener('change', e => {
+      state.mcq.count = e.target.value;
+      state.mcq.onlyIds = null;
+      rebuildMcqQueue(false);
+      renderMcq();
+    });
     document.getElementById('mcq-filter-year').addEventListener('change', e => {
       state.mcq.year = e.target.value;
       state.mcq.onlyIds = null;
@@ -1422,12 +1666,14 @@
     document.getElementById('mcq-prev-btn').addEventListener('click', () => {
       if (state.mcq.index > 0) {
         state.mcq.index--;
+        state.mcq.questionShownAt = Date.now();
         renderMcq();
       }
     });
     document.getElementById('mcq-next-btn').addEventListener('click', () => {
       if (state.mcq.index < state.mcq.queue.length - 1) {
         state.mcq.index++;
+        state.mcq.questionShownAt = Date.now();
         renderMcq();
       }
     });
@@ -1605,17 +1851,20 @@
     loadStorage();
     bindEvents();
     try {
-      const [qRes, kbRes, moRes, qsRes] = await Promise.all([
+      const [qRes, aiRes, kbRes, moRes, qsRes] = await Promise.all([
         fetch('data/questions.json'),
+        fetch('data/ai-questions.json'),
         fetch('data/knowledge-base.json'),
         fetch('data/meq-osce.json'),
         fetch('OB_GYN_QUICK_SHEETS/manifest.json')
       ]);
       const qData = await qRes.json();
+      const aiData = aiRes.ok ? await aiRes.json() : { questions: [] };
       const kbData = await kbRes.json();
       const moData = await moRes.json();
       const qsData = await qsRes.json();
       state.baseQuestions = qData.questions || [];
+      state.aiQuestions = aiData.questions || [];
       state.kbTopics = kbData.topics || [];
       state.meqOsceItems = moData.items || [];
       state.quickSheetChapters = qsData.chapters || [];
