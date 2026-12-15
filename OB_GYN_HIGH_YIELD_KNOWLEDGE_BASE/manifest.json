@@ -1,0 +1,434 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-12-14",
+  "totalChapters": 58,
+  "chapters": [
+    {
+      "id": "idx-toc",
+      "category": "Master Index",
+      "code": "00-TOC",
+      "title": "Complete 58-Chapter Table of Contents",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/00_MASTER_INDEX/Complete_Table_of_Contents.md"
+    },
+    {
+      "id": "idx-src",
+      "category": "Master Index",
+      "code": "00-SRC",
+      "title": "Source Inventory & Missing/Scanned Audit",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/00_MASTER_INDEX/Source_Inventory.md"
+    },
+    {
+      "id": "idx-trk",
+      "category": "Master Index",
+      "code": "00-TRK",
+      "title": "58-Chapter Completion Tracker",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/00_MASTER_INDEX/Chapter_Completion_Tracker.md"
+    },
+    {
+      "id": "ob01",
+      "category": "Obstetrics",
+      "code": "OB01",
+      "title": "Maternal Physiology",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB01_Maternal_Physiology.md"
+    },
+    {
+      "id": "ob02",
+      "category": "Obstetrics",
+      "code": "OB02",
+      "title": "Antenatal Care (Dating, Screening, Nutrition, Immunization & Drugs)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB02_Antenatal_Care.md"
+    },
+    {
+      "id": "ob03",
+      "category": "Obstetrics",
+      "code": "OB03",
+      "title": "First and Second Trimester Pregnancy Loss",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB03_Pregnancy_Loss.md"
+    },
+    {
+      "id": "ob04",
+      "category": "Obstetrics",
+      "code": "OB04",
+      "title": "Basic Obstetrical Imaging",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB04_Basic_Obstetrical_Imaging.md"
+    },
+    {
+      "id": "ob05",
+      "category": "Obstetrics",
+      "code": "OB05",
+      "title": "Prenatal Screening and Diagnosis",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB05_Prenatal_Screening_Diagnosis.md"
+    },
+    {
+      "id": "ob06",
+      "category": "Obstetrics",
+      "code": "OB06",
+      "title": "Rh Alloimmunization & Hemolytic Disease of the Fetus and Newborn (HDFN)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB06_Rh_Alloimmunization.md"
+    },
+    {
+      "id": "ob07",
+      "category": "Obstetrics",
+      "code": "OB07",
+      "title": "Antepartum Fetal Assessment",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB07_Antepartum_Fetal_Assessment.md"
+    },
+    {
+      "id": "ob08",
+      "category": "Obstetrics",
+      "code": "OB08",
+      "title": "Intrapartum Fetal Assessment",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB08_Intrapartum_Fetal_Assessment.md"
+    },
+    {
+      "id": "ob09",
+      "category": "Obstetrics",
+      "code": "OB09",
+      "title": "Induction and Augmentation of Labor",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB09_Induction_Augmentation_Labor.md"
+    },
+    {
+      "id": "ob10",
+      "category": "Obstetrics",
+      "code": "OB10",
+      "title": "Normal Labor and Delivery",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB10_Normal_Labor.md"
+    },
+    {
+      "id": "ob11",
+      "category": "Obstetrics",
+      "code": "OB11",
+      "title": "Vaginal Delivery (2nd–4th Stage Management, Episiotomy, OASIS & Scalp Trauma)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB11_Vaginal_Delivery.md"
+    },
+    {
+      "id": "ob12",
+      "category": "Obstetrics",
+      "code": "OB12",
+      "title": "Abnormal Labor (Dystocia, 3 Ps, Friedman vs ACOG/SMFM)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB12_Abnormal_Labor.md"
+    },
+    {
+      "id": "ob13",
+      "category": "Obstetrics",
+      "code": "OB13",
+      "title": "Operative Vaginal Delivery (Forceps & Vacuum Extraction)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB13_Operative_Vaginal_Delivery.md"
+    },
+    {
+      "id": "ob14",
+      "category": "Obstetrics",
+      "code": "OB14",
+      "title": "Cesarean Delivery, Surgical Anatomy, TOLAC/VBAC & PAS Risk",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB14_Cesarean_Delivery.md"
+    },
+    {
+      "id": "ob15",
+      "category": "Obstetrics",
+      "code": "OB15",
+      "title": "Singleton Breech Delivery (Classification, ECV & Assisted Maneuvers)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB15_Singleton_Breech_Delivery.md"
+    },
+    {
+      "id": "ob16",
+      "category": "Obstetrics",
+      "code": "OB16",
+      "title": "Postpartum Care (Puerperium)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB16_Postpartum_Care.md"
+    },
+    {
+      "id": "ob17",
+      "category": "Obstetrics",
+      "code": "OB17",
+      "title": "Puerperal Infection",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB17_Puerperal_Infection.md"
+    },
+    {
+      "id": "ob18",
+      "category": "Obstetrics",
+      "code": "OB18",
+      "title": "Sterilization (Permanent Contraception)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB18_Sterilization.md"
+    },
+    {
+      "id": "ob19",
+      "category": "Obstetrics",
+      "code": "OB19",
+      "title": "Hypertensive Disorders of Pregnancy",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB19_Hypertensive_Disorders_Pregnancy.md"
+    },
+    {
+      "id": "ob20",
+      "category": "Obstetrics",
+      "code": "OB20",
+      "title": "Diabetes Mellitus in Pregnancy",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB20_Diabetes_Mellitus_Pregnancy.md"
+    },
+    {
+      "id": "ob21",
+      "category": "Obstetrics",
+      "code": "OB21",
+      "title": "Antepartum Hemorrhage (APH)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB21_Antepartum_Hemorrhage.md"
+    },
+    {
+      "id": "ob22",
+      "category": "Obstetrics",
+      "code": "OB22",
+      "title": "Postpartum Hemorrhage (PPH)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB22_Postpartum_Hemorrhage.md"
+    },
+    {
+      "id": "ob23",
+      "category": "Obstetrics",
+      "code": "OB23",
+      "title": "Preterm Labor (PTL) and Preterm Prelabor Rupture of Membranes (PPROM)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB23_Preterm_Labor_PPROM.md"
+    },
+    {
+      "id": "ob24",
+      "category": "Obstetrics",
+      "code": "OB24",
+      "title": "Postterm Pregnancy",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB24_Postterm_Pregnancy.md"
+    },
+    {
+      "id": "ob25",
+      "category": "Obstetrics",
+      "code": "OB25",
+      "title": "Fetal Growth Restriction (FGR / IUGR)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB25_Fetal_Growth_Restriction.md"
+    },
+    {
+      "id": "ob26",
+      "category": "Obstetrics",
+      "code": "OB26",
+      "title": "Multiple Fetal Pregnancy",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB26_Multiple_Fetal_Pregnancy.md"
+    },
+    {
+      "id": "ob27",
+      "category": "Obstetrics",
+      "code": "OB27",
+      "title": "Obstetric Emergencies",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB27_Obstetric_Emergencies.md"
+    },
+    {
+      "id": "ob28",
+      "category": "Obstetrics",
+      "code": "OB28",
+      "title": "Urinary Tract Infection (UTI) in Pregnancy",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB28_UTI_in_Pregnancy.md"
+    },
+    {
+      "id": "ob29",
+      "category": "Obstetrics",
+      "code": "OB29",
+      "title": "Gastrointestinal & Hepatobiliary Disorders in Pregnancy",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB29_GI_Disorders_Pregnancy.md"
+    },
+    {
+      "id": "ob30",
+      "category": "Obstetrics",
+      "code": "OB30",
+      "title": "Anemia & Thalassemia in Pregnancy",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB30_Anemia_in_Pregnancy.md"
+    },
+    {
+      "id": "ob31",
+      "category": "Obstetrics",
+      "code": "OB31",
+      "title": "Sexually Transmitted & Perinatal Infections (STIs) in Pregnancy",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/01_OBSTETRICS/OB31_STIs_in_Pregnancy.md"
+    },
+    {
+      "id": "gyn01",
+      "category": "Gynecology",
+      "code": "GYN01",
+      "title": "Normal Pubertal Development",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN01_Normal_Pubertal_Development.md"
+    },
+    {
+      "id": "gyn02",
+      "category": "Gynecology",
+      "code": "GYN02",
+      "title": "Abnormal Uterine Bleeding (AUB)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN02_Abnormal_Uterine_Bleeding.md"
+    },
+    {
+      "id": "gyn03",
+      "category": "Gynecology",
+      "code": "GYN03",
+      "title": "Benign Diseases of the Ovaries",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN03_Benign_Diseases_Ovaries.md"
+    },
+    {
+      "id": "gyn04",
+      "category": "Gynecology",
+      "code": "GYN04",
+      "title": "Myoma Uteri (Uterine Leiomyoma / Fibroids)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN04_Myoma_Uteri.md"
+    },
+    {
+      "id": "gyn05",
+      "category": "Gynecology",
+      "code": "GYN05",
+      "title": "Pelvic Pain and Dysmenorrhea",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN05_Pelvic_Pain_Dysmenorrhea.md"
+    },
+    {
+      "id": "gyn06",
+      "category": "Gynecology",
+      "code": "GYN06",
+      "title": "Premenstrual Syndrome (PMS) & Premenstrual Dysphoric Disorder (PMDD)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN06_Premenstrual_Syndrome.md"
+    },
+    {
+      "id": "gyn07",
+      "category": "Gynecology",
+      "code": "GYN07",
+      "title": "Endometriosis",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN07_Endometriosis.md"
+    },
+    {
+      "id": "gyn08",
+      "category": "Gynecology",
+      "code": "GYN08",
+      "title": "Non-Hormonal Contraception",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN08_Non_Hormonal_Contraception.md"
+    },
+    {
+      "id": "gyn09",
+      "category": "Gynecology",
+      "code": "GYN09",
+      "title": "Hormonal Contraception",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN09_Hormonal_Contraception.md"
+    },
+    {
+      "id": "gyn10",
+      "category": "Gynecology",
+      "code": "GYN10",
+      "title": "Abnormal Vaginal Discharge, Cervicitis & Genital Ulcer Disease",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN10_Abnormal_Vaginal_Discharge.md"
+    },
+    {
+      "id": "gyn11",
+      "category": "Gynecology",
+      "code": "GYN11",
+      "title": "Pelvic Inflammatory Disease (PID) & Tubo-Ovarian Abscess (TOA)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN11_Pelvic_Inflammatory_Disease.md"
+    },
+    {
+      "id": "gyn12",
+      "category": "Gynecology",
+      "code": "GYN12",
+      "title": "GYN 12: Menopause",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN12_Menopause.md"
+    },
+    {
+      "id": "gyn13",
+      "category": "Gynecology",
+      "code": "GYN13",
+      "title": "GYN 13: Menopausal Hormone Therapy (MHT)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN13_Menopausal_Hormone_Therapy.md"
+    },
+    {
+      "id": "gyn14",
+      "category": "Gynecology",
+      "code": "GYN14",
+      "title": "GYN 14: Preoperative and Postoperative Management in Gynecology",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN14_Preop_Postop_Management.md"
+    },
+    {
+      "id": "gyn15",
+      "category": "Gynecology",
+      "code": "GYN15",
+      "title": "GYN 15: Pelvic Organ Prolapse (POP)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN15_Pelvic_Organ_Prolapse.md"
+    },
+    {
+      "id": "gyn16",
+      "category": "Gynecology",
+      "code": "GYN16",
+      "title": "GYN 16: Urinary Incontinence (UI)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN16_Urinary_Incontinence.md"
+    },
+    {
+      "id": "gyn17",
+      "category": "Gynecology",
+      "code": "GYN17",
+      "title": "Ectopic Pregnancy",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN17_Ectopic_Pregnancy.md"
+    },
+    {
+      "id": "gyn18",
+      "category": "Gynecology",
+      "code": "GYN18",
+      "title": "Approach to Amenorrhea",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN18_Approach_to_Amenorrhea.md"
+    },
+    {
+      "id": "gyn19",
+      "category": "Gynecology",
+      "code": "GYN19",
+      "title": "Polycystic Ovary Syndrome (PCOS)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN19_Polycystic_Ovary_Syndrome.md"
+    },
+    {
+      "id": "gyn20",
+      "category": "Gynecology",
+      "code": "GYN20",
+      "title": "Endometrial Hyperplasia",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN20_Endometrial_Hyperplasia.md"
+    },
+    {
+      "id": "gyn21",
+      "category": "Gynecology",
+      "code": "GYN21",
+      "title": "HPV Vaccine",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN21_HPV_Vaccine.md"
+    },
+    {
+      "id": "gyn22",
+      "category": "Gynecology",
+      "code": "GYN22",
+      "title": "Abnormal Pap Smear & Cervical Cancer Screening",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN22_Abnormal_Pap_Smear.md"
+    },
+    {
+      "id": "gyn23",
+      "category": "Gynecology",
+      "code": "GYN23",
+      "title": "Cervical Cancer",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN23_Cervical_Cancer.md"
+    },
+    {
+      "id": "gyn24",
+      "category": "Gynecology",
+      "code": "GYN24",
+      "title": "Epithelial Ovarian Cancer",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN24_Epithelial_Ovarian_Cancer.md"
+    },
+    {
+      "id": "gyn25",
+      "category": "Gynecology",
+      "code": "GYN25",
+      "title": "Endometrial Cancer",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN25_Endometrial_Cancer.md"
+    },
+    {
+      "id": "gyn26",
+      "category": "Gynecology",
+      "code": "GYN26",
+      "title": "Molar Pregnancy (Hydatidiform Mole)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN26_Molar_Pregnancy.md"
+    },
+    {
+      "id": "gyn27",
+      "category": "Gynecology",
+      "code": "GYN27",
+      "title": "Gestational Trophoblastic Neoplasia (GTN)",
+      "path": "OB_GYN_HIGH_YIELD_KNOWLEDGE_BASE/02_GYNECOLOGY/GYN27_GTN.md"
+    }
+  ]
+}

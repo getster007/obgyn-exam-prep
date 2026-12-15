@@ -1,0 +1,690 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-14",
+  "cards": [
+    {
+      "id": "fc-ob-01",
+      "subject": "Obstetrics",
+      "topic": "Maternal Physiology",
+      "subtopic": "Renal & Respiratory Thresholds",
+      "difficulty": "Intermediate",
+      "tags": [
+        "creatinine",
+        "PaCO2",
+        "physiology"
+      ],
+      "front": "What serum creatinine and arterial PaCO2 values are ABNORMAL (signifying renal disease or impending respiratory failure) in pregnancy?",
+      "answer": "Creatinine ≥ 0.9 mg/dL (borderline > 0.8 mg/dL) and PaCO2 ≥ 40 mmHg.",
+      "explanation": "GFR increases 40–50% in pregnancy, dropping normal serum Cr to 0.4–0.6 mg/dL. Progesterone-driven hyperventilation (↑ tidal volume, ↔ RR) lowers normal PaCO2 to 27–32 mmHg with renal HCO3⁻ compensation (18–22 mEq/L).",
+      "criteria": "Normal pregnancy Cr: 0.4–0.6 mg/dL | Borderline > 0.8 | Renal disease ≥ 0.9 | Normal PaCO2: 27–32 mmHg",
+      "clinicalSignificance": "A 'normal' non-pregnant PaCO2 of 40 mmHg in a pregnant asthmatic signals severe CO2 retention and impending respiratory arrest.",
+      "examPearl": "Also remember: ALP rises 2–4× (placental), while AST/ALT/bilirubin stay unchanged; Factor XI & XIII decrease while VII/VIII/IX/X/fibrinogen increase.",
+      "reference": "MDCU L3 p.14–17; Williams Obstetrics 26th Ed., Ch. 4",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-02",
+      "subject": "Obstetrics",
+      "topic": "Antenatal Care",
+      "subtopic": "Pregnancy Dating & Redating",
+      "difficulty": "Basic",
+      "tags": [
+        "CRL",
+        "EDC",
+        "redating"
+      ],
+      "front": "What are the ACOG CO 700 first-trimester ultrasound redating thresholds when CRL disagrees with LMP?",
+      "answer": "Redate to ultrasound if discrepancy is > 5 days at ≤ 8+6 weeks, or > 7 days at 9+0 to 13+6 weeks.",
+      "explanation": "First-trimester CRL is the single most accurate method for pregnancy dating (±5–7 days). Never average LMP and ultrasound EDC.",
+      "criteria": "≤8+6w: >5d | 9+0–13+6w: >7d | 14+0–15+6w: >7d | 16+0–21+6w: >10d | 22+0–27+6w: >14d | ≥28w: >21d",
+      "clinicalSignificance": "Accurate 1st-trimester dating prevents false diagnoses of FGR and unnecessary postterm inductions.",
+      "examPearl": "For IVF: EDC = ET date + 266 days − embryo age (3 or 5 days).",
+      "reference": "ACOG CO No. 700; MDCU L3 p.26–27",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-03",
+      "subject": "Obstetrics",
+      "topic": "Antenatal Care",
+      "subtopic": "Preeclampsia Aspirin Prophylaxis",
+      "difficulty": "Intermediate",
+      "tags": [
+        "aspirin",
+        "RTCOG",
+        "ACOG",
+        "conflict"
+      ],
+      "front": "Compare the RTCOG 2020 vs ACOG 2021 low-dose aspirin regimens for preeclampsia prevention.",
+      "answer": "RTCOG 2020: 150 mg PO HS (if BW ≥40 kg; 100 mg if <40 kg) from GA 11–14+6 wks until 36 wks. ACOG 2021: 81 mg PO OD from GA 12–28 wks (optimally <16 wks) until delivery.",
+      "explanation": "Initiated in women with ≥1 High-Risk factor (prior PE, multifetal, chronic HTN, T1/T2DM, CKD, SLE/APS) or ≥2 Moderate-Risk factors (nulliparity, BMI >30, FH PE, age ≥35, IVF, interval >10 yrs).",
+      "criteria": "RTCOG: 150 mg HS (11–14+6w → 36w) | ACOG: 81 mg OD (12–16w → delivery)",
+      "clinicalSignificance": "Starting before 16 weeks optimizes trophoblastic spiral artery remodeling and reduces preterm preeclampsia by ~60%.",
+      "examPearl": "Know BOTH regimens — MDCU exams test RTCOG 150 mg HS as well as ACOG 81 mg OD!",
+      "reference": "MDCU L3 p.37–40, 83; RTCOG 2020; ACOG 2021",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-04",
+      "subject": "Obstetrics",
+      "topic": "Pregnancy Loss",
+      "subtopic": "Early Pregnancy Loss US Criteria",
+      "difficulty": "Basic",
+      "tags": [
+        "CRL",
+        "MSD",
+        "miscarriage"
+      ],
+      "front": "What are the two definitive transvaginal ultrasound measurements diagnostic of Early Pregnancy Loss (embryonic demise / anembryonic gestation)?",
+      "answer": "CRL ≥ 7 mm with NO cardiac activity, OR Mean Sac Diameter (MSD) ≥ 25 mm with NO embryo.",
+      "explanation": "Using strict cutoffs prevents inadvertently terminating a viable early pregnancy with inaccurate LMP. If CRL < 7 mm without heartbeat (e.g. 5.8 mm), repeat TVS in 7–10 days.",
+      "criteria": "CRL ≥ 7 mm (FHB−) | MSD ≥ 25 mm (no embryo) | No embryo ≥14d after GS without YS, or ≥11d after GS with YS",
+      "clinicalSignificance": "Avoids iatrogenic termination of a desired viable pregnancy.",
+      "examPearl": "Medical management: Mifepristone 200 mg PO followed 24h later by Misoprostol 800 µg PV is superior to misoprostol alone.",
+      "reference": "ACOG PB No. 200; MDCU L8",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-05",
+      "subject": "Obstetrics",
+      "topic": "Rh Alloimmunization",
+      "subtopic": "RhIg Prophylaxis & MCA-PSV",
+      "difficulty": "Intermediate",
+      "tags": [
+        "RhIg",
+        "MCA-PSV",
+        "Kleihauer-Betke"
+      ],
+      "front": "When is RhIg (300 µg IM) routinely administered, and what MCA-PSV threshold detects moderate-to-severe fetal anemia in an alloimmunized pregnancy?",
+      "answer": "RhIg 300 µg IM at 28 weeks AND within 72 hours postpartum (if infant is Rh+). In alloimmunized pregnancies (titer ≥ 1:16–1:32), MCA-PSV > 1.5 MoM indicates moderate-to-severe fetal anemia.",
+      "explanation": "One 300 µg vial covers 30 mL of fetal whole blood (15 mL RBCs). Once maternal anti-D antibody is already positive, RhIg is ineffective — monitor fetal anemia non-invasively with MCA-PSV Doppler.",
+      "criteria": "Critical titer: 1:16–1:32 (Anti-Kell: 1:8) | MCA-PSV > 1.5 MoM → Cordocentesis + IUT if Hct < 30%",
+      "clinicalSignificance": "Prevents hemolytic disease of the fetus/newborn (HDFN) and hydrops fetalis.",
+      "examPearl": "Kleihauer-Betke test quantifies large fetomaternal hemorrhage to calculate additional RhIg vials.",
+      "reference": "ACOG PB No. 181 & 192; Williams Obstetrics 26th Ed., Ch. 18",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-06",
+      "subject": "Obstetrics",
+      "topic": "Intrapartum Fetal Assessment",
+      "subtopic": "EFM Decelerations & IUR",
+      "difficulty": "Basic",
+      "tags": [
+        "EFM",
+        "CTG",
+        "IUR",
+        "VEAL CHOP"
+      ],
+      "front": "What is the pathophysiology of Early, Variable, and Late FHR decelerations, and what are the first steps of Intrauterine Resuscitation (IUR)?",
+      "answer": "Early = head compression (benign); Variable = umbilical cord compression (abrupt drop); Late = uteroplacental insufficiency (gradual, nadir after peak). IUR: lateral repositioning, stop oxytocin, IV fluid bolus, PV exam (rule out cord prolapse), terbutaline 0.25 mg SC if tachysystole.",
+      "explanation": "Category I is normal/reassuring; Category III (absent variability + recurrent late/variable decels or bradycardia, OR sinusoidal pattern) requires immediate delivery if unresolved.",
+      "criteria": "Baseline 110–160 bpm | Moderate variability 6–25 bpm | Tachysystole: >5 contractions in 10 min averaged over 30 min",
+      "clinicalSignificance": "Rapid IUR often resolves Category II tracings and avoids unnecessary emergency C/S.",
+      "examPearl": "Always do a PV exam for recurrent variable decelerations to rule out umbilical cord prolapse!",
+      "reference": "ACOG PB No. 106; Williams Obstetrics 26th Ed., Ch. 24",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-07",
+      "subject": "Obstetrics",
+      "topic": "Induction & Augmentation",
+      "subtopic": "Bishop Score & Prostaglandins",
+      "difficulty": "Intermediate",
+      "tags": [
+        "Bishop",
+        "misoprostol",
+        "TOLAC"
+      ],
+      "front": "What are the 5 components of the Bishop score, and which cervical ripening agent is STRICTLY CONTRAINDICATED in a patient with a prior cesarean scar (TOLAC)?",
+      "answer": "5 components: Dilation, Effacement, Station, Consistency, Position (unfavorable ≤6, favorable ≥8). Misoprostol (PGE1) is strictly CONTRAINDICATED in TOLAC due to high uterine rupture risk.",
+      "explanation": "Mechanical ripening (transcervical Foley balloon) is the safest ripening method in TOLAC.",
+      "criteria": "Bishop ≥ 8 = favorable for oxytocin | PGE1 (misoprostol) = CI in prior uterine scar",
+      "clinicalSignificance": "Misoprostol in TOLAC increases uterine rupture rate from ~0.5–0.9% to >5%.",
+      "examPearl": "Remember: Anterior position = 2 pts, Medium consistency = 1 pt, Station -2 = 1 pt, Effacement 50% = 1 pt, Dilation 3 cm = 2 pts → Total = 7.",
+      "reference": "ACOG PB No. 107 & 205; Williams Obstetrics 26th Ed., Ch. 26",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-08",
+      "subject": "Obstetrics",
+      "topic": "Abnormal Labor",
+      "subtopic": "Active-Phase Arrest & Malpresentations",
+      "difficulty": "Intermediate",
+      "tags": [
+        "dystocia",
+        "mentoposterior",
+        "ACOG"
+      ],
+      "front": "What is the ACOG/SMFM definition of active-phase labor arrest, and which face presentation CANNOT deliver vaginally?",
+      "answer": "Active-phase arrest: cervix ≥ 6 cm with ruptured membranes and NO cervical change for ≥ 4 hours of adequate contractions (≥200 MVU) OR ≥ 6 hours of inadequate contractions with oxytocin. Mentoposterior face presentation CANNOT deliver vaginally (requires C/S).",
+      "explanation": "Mentoanterior face presentation CAN deliver vaginally by flexion under the pubic symphysis, whereas mentoposterior cannot extend further and obstructs.",
+      "criteria": "Active phase: ≥6 cm (ACOG) vs 4 cm (Friedman) | Adequate power: ≥200 MVU (L5 cites ≥180 MVU)",
+      "clinicalSignificance": "Prevents premature primary cesarean delivery during the latent phase.",
+      "examPearl": "Persistent OP obstructs INTERNAL ROTATION; arrest in LOT/ROT at station ≥+2 in 2nd stage = Deep Transverse Arrest.",
+      "reference": "ACOG/SMFM Consensus; MDCU L5 Dystocia; Williams Ch. 23",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-09",
+      "subject": "Obstetrics",
+      "topic": "Vaginal Delivery",
+      "subtopic": "OASIS Perineal Lacerations",
+      "difficulty": "Basic",
+      "tags": [
+        "OASIS",
+        "IIIC",
+        "laceration"
+      ],
+      "front": "How are 3rd- and 4th-degree perineal lacerations (OASIS) subclassified?",
+      "answer": "3A: <50% EAS torn; 3B: >50% EAS torn; 3C: Both EAS and IAS torn (rectal mucosa intact); 4th: Anal sphincter complex AND anorectal mucosa torn.",
+      "explanation": "Accurate classification ensures proper layered repair in the OR/well-lit setting with single-dose IV antibiotic prophylaxis (2nd-gen cephalosporin) and stool softeners.",
+      "criteria": "1st: skin/mucosa | 2nd: perineal muscles | 3A/3B/3C: EAS/IAS | 4th: rectal mucosa",
+      "clinicalSignificance": "Missed 3C/4th tears cause fecal incontinence and rectovaginal fistula.",
+      "examPearl": "Median episiotomy heals better with less bleeding/dyspareunia than mediolateral, but has a MUCH higher risk of 3rd/4th-degree extension.",
+      "reference": "ACOG PB No. 198; Williams Obstetrics 26th Ed., Ch. 27",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-10",
+      "subject": "Obstetrics",
+      "topic": "Operative Vaginal Delivery",
+      "subtopic": "Vacuum vs Forceps Contraindications",
+      "difficulty": "Intermediate",
+      "tags": [
+        "vacuum",
+        "forceps",
+        "abandonment"
+      ],
+      "front": "What gestational age is a contraindication to vacuum extraction, and what are the strict abandonment rules for vacuum delivery?",
+      "answer": "Vacuum is contraindicated at < 34+0 weeks' gestation (high IVH/subgaleal risk). Abandon if: > 3 pulls without descent, 2–3 pop-offs, or > 15–20 minutes elapsed. Avoid sequential vacuum-then-forceps!",
+      "explanation": "Prerequisites (FORCEPS): Full dilation, Engaged head (station ≥+2), Ruptured membranes, known Position, Empty bladder, Consent/backup for C/S.",
+      "criteria": "Vacuum GA ≥ 34+0 wks | Max 3 pulls | Max 2–3 pop-offs | Max 15–20 min",
+      "clinicalSignificance": "Sequential instrument use dramatically increases neonatal intracranial and subgaleal hemorrhage.",
+      "examPearl": "Subgaleal hemorrhage crosses suture lines and causes fatal neonatal hypovolemic shock (unlike cephalohematoma which is subperiosteal and stops at suture lines).",
+      "reference": "ACOG PB No. 219; Williams Obstetrics 26th Ed., Ch. 29",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-11",
+      "subject": "Obstetrics",
+      "topic": "Puerperal Infection",
+      "subtopic": "Endometritis & Mastitis",
+      "difficulty": "Basic",
+      "tags": [
+        "endometritis",
+        "mastitis",
+        "clindamycin"
+      ],
+      "front": "What is the gold-standard antibiotic regimen for postpartum endometritis, and what is the most common organism and management for lactational mastitis?",
+      "answer": "Endometritis: IV Clindamycin 900 mg q8h + IV Gentamicin (add Ampicillin if no response in 48–72h to cover Enterococcus). Mastitis: Staphylococcus aureus → Dicloxacillin or Cephalexin PLUS CONTINUE breastfeeding/milk emptying.",
+      "explanation": "Cesarean delivery is the #1 risk factor for endometritis. If fever persists despite triple antibiotics (Clinda + Genta + Ampi) with no abscess, suspect Septic Pelvic Thrombophlebitis (heparin trial).",
+      "criteria": "Febrile morbidity: ≥38.0°C on any 2 of first 10 postpartum days (excluding first 24h)",
+      "clinicalSignificance": "Stopping breastfeeding during mastitis worsens milk stasis and precipitates breast abscess.",
+      "examPearl": "Active untreated pulmonary TB, breast/nipple HSV lesions, and HIV (in Thailand/US) are contraindications to direct breastfeeding — mastitis is NOT!",
+      "reference": "MDCU L7 Puerperal Complications; Williams Ch. 37",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-12",
+      "subject": "Obstetrics",
+      "topic": "Hypertensive Disorders",
+      "subtopic": "Severe Features & MgSO4 Toxicity",
+      "difficulty": "Basic",
+      "tags": [
+        "preeclampsia",
+        "MgSO4",
+        "HELLP"
+      ],
+      "front": "List the 6 ACOG severe features of preeclampsia and the antidote for MgSO4 toxicity.",
+      "answer": "Severe features: (1) BP ≥160/110, (2) Platelets <100,000/µL, (3) AST/ALT ≥2× ULN or severe RUQ pain, (4) Cr >1.1 mg/dL (or 2× baseline), (5) Pulmonary edema, (6) Refractory headache/visual symptoms. Antidote: 10% Calcium gluconate 1 g (10 mL) IV over 3–5 min.",
+      "explanation": "Proteinuria >5 g/24h was REMOVED as a severe feature by ACOG. MgSO4 is superior to diazepam/phenytoin for eclampsia prevention and is continued for 24h postpartum.",
+      "criteria": "Delivery timing: Without severe features = 37+0w | With severe features = 34+0w | Eclampsia/HELLP/unstable = Immediate after stabilization",
+      "clinicalSignificance": "Loss of deep tendon reflexes (DTR) is the earliest clinical sign of MgSO4 toxicity (at ~7–10 mEq/L), before respiratory depression (RR <12).",
+      "examPearl": "Acute severe BP (≥160/110): IV Labetalol, IV Hydralazine, or PO immediate-release Nifedipine. Avoid Methergin for PPH in preeclampsia!",
+      "reference": "ACOG PB No. 222; MDCU L14 Hypertensive Disorders",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-13",
+      "subject": "Obstetrics",
+      "topic": "Diabetes Mellitus in Pregnancy",
+      "subtopic": "GDM Cutoffs & Glycemic Targets",
+      "difficulty": "Intermediate",
+      "tags": [
+        "GDM",
+        "NDDG",
+        "Carpenter-Coustan",
+        "insulin"
+      ],
+      "front": "State the 100-g OGTT cutoffs for BOTH NDDG and Carpenter-Coustan criteria, plus ACOG glycemic targets for starting insulin.",
+      "answer": "NDDG: 105 / 190 / 165 / 145 mg/dL. Carpenter-Coustan: 95 / 180 / 155 / 140 mg/dL (≥2 abnormal = GDM). Targets: Fasting <95, 1-hr PP <140, 2-hr PP <120 mg/dL.",
+      "explanation": "Always read which criteria set the exam specifies! A profile of 94 / 182 / 161 / 141 is NORMAL by NDDG but GDM by Carpenter-Coustan. Start multiple-dose insulin if diet/exercise fails targets.",
+      "criteria": "50-g GCT ≥140 → 100-g OGTT | Prophylactic C/S offered if EFW ≥ 4,500 g in DM | Postpartum 75-g OGTT at 4–12 wks",
+      "clinicalSignificance": "Tight control prevents macrosomia, shoulder dystocia, neonatal hypoglycemia, and stillbirth.",
+      "examPearl": "Pregestational T2DM on oral agents → switch immediately to multiple-dose INSULIN in the 1st trimester (insulin does not cross placenta).",
+      "reference": "ACOG PB No. 190 & 201; MDCU L16 Medical Complications 2025",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-14",
+      "subject": "Obstetrics",
+      "topic": "Antepartum Hemorrhage",
+      "subtopic": "Previa vs Abruption vs Vasa Previa vs Rupture",
+      "difficulty": "Basic",
+      "tags": [
+        "APH",
+        "previa",
+        "abruption",
+        "vasa previa"
+      ],
+      "front": "How do you clinically distinguish Placenta Previa, Placental Abruption, Vasa Previa, and Uterine Rupture?",
+      "answer": "Previa: painless bright-red bleeding, soft uterus, normal FHR (NO PV!). Abruption: painful dark bleeding, rigid tender uterus, HTN/trauma, DIC risk. Vasa previa: painless bleeding right after ROM + sudden fetal bradycardia/sinusoidal (fetal blood!). Rupture: sudden FHR bradycardia (1st sign), severe pain, loss of contractions & fetal station, Bandl ring.",
+      "explanation": "Golden Rule of 2nd-half bleeding: NEVER perform a digital pelvic exam (PV) until placenta previa is excluded by ultrasound!",
+      "criteria": "Previa delivery: scheduled C/S at 36+0–37+6w | Abruption DIC danger: Fibrinogen < 200 mg/dL | Vasa previa/Rupture: Emergency C/S / Laparotomy",
+      "clinicalSignificance": "Digital PV in placenta previa can trigger catastrophic exsanguinating hemorrhage.",
+      "examPearl": "Ruptured vasa previa bleeds FETAL blood — even 100 mL is lethal to the fetus without immediate C/S.",
+      "reference": "MDCU L17 Antepartum Hemorrhage; Williams Ch. 43",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-15",
+      "subject": "Obstetrics",
+      "topic": "Postpartum Hemorrhage",
+      "subtopic": "4 Ts & Uterotonic Contraindications",
+      "difficulty": "Basic",
+      "tags": [
+        "PPH",
+        "methergin",
+        "carboprost",
+        "TXA"
+      ],
+      "front": "What are the 4 Ts of PPH, and what are the major contraindications to Methylergonovine (Methergin) and Carboprost (PGF2α)?",
+      "answer": "4 Ts: Tone (atony, 70–80%, boggy uterus), Trauma (laceration — suspect when uterus is FIRM!), Tissue (retained placenta), Thrombin (coagulopathy). Methergin is CONTRAINDICATED in Hypertension/Preeclampsia; Carboprost is CONTRAINDICATED in Asthma.",
+      "explanation": "Give Tranexamic acid (TXA) 1 g IV within 3 hours of PPH onset (WOMAN trial). Refractory atony escalates to Bakri balloon → B-Lynch suture / uterine artery ligation → hysterectomy.",
+      "criteria": "ACOG reVITALize PPH: ≥1,000 mL OR hypovolemia signs within 24h (classic: ≥500 mL vaginal)",
+      "clinicalSignificance": "Giving Methergin to a preeclamptic patient can cause hypertensive crisis and intracerebral hemorrhage.",
+      "examPearl": "Heavy bright-red PPH with a FIRM contracted uterus = genital tract LACERATION until proven otherwise!",
+      "reference": "ACOG PB No. 183; MDCU L7; Williams Ch. 42 & 44",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-16",
+      "subject": "Obstetrics",
+      "topic": "Preterm Labor & PPROM",
+      "subtopic": "Steroids, Tocolytics & PPROM Rules",
+      "difficulty": "Intermediate",
+      "tags": [
+        "preterm",
+        "PPROM",
+        "indomethacin",
+        "betamethasone"
+      ],
+      "front": "State the antenatal corticosteroid regimens, the tocolytic contraindicated ≥32 weeks, and the #1 forbidden exam in PPROM.",
+      "answer": "Steroids (24–33+6w): Betamethasone 12 mg IM q24h × 2 OR Dexamethasone 6 mg IM q12h × 4. Indomethacin is CONTRAINDICATED ≥ 32 weeks (premature PDA closure & oligohydramnios). Forbidden in PPROM: Digital vaginal exam (PV) — use sterile speculum ONLY!",
+      "explanation": "Uncomplicated PPROM <34w gets corticosteroids + 7-day latency antibiotics (Ampicillin + Erythromycin/Azithromycin) + MgSO4 neuroprotection if imminent birth <32w. Chorioamnionitis at ANY GA → IV Ampicillin + Gentamicin + immediate delivery.",
+      "criteria": "PPROM diagnosis: Pooling + Nitrazine (pH >6.5, blue) + Ferning | fFN: >95% NPV for delivery in 7–14d",
+      "clinicalSignificance": "Digital PV in PPROM dramatically shortens latency and increases chorioamnionitis.",
+      "examPearl": "Betamethasone = q24h ×2; Dexamethasone = q12h ×4 (both total 24 mg over 48h).",
+      "reference": "ACOG PB No. 171 & 217; Williams Ch. 45",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-17",
+      "subject": "Obstetrics",
+      "topic": "Fetal Growth Restriction",
+      "subtopic": "SMFM UA Doppler Delivery Timing",
+      "difficulty": "Advanced",
+      "tags": [
+        "FGR",
+        "IUGR",
+        "Doppler",
+        "AEDF",
+        "REDF"
+      ],
+      "front": "What are the SMFM #52 delivery timing cutoffs for FGR based on Umbilical Artery (UA) Doppler findings?",
+      "answer": "Normal UA Doppler (EFW 3rd–9th %ile): 38–39 wks; Severe FGR (<3rd %ile) or UA PI >95th %ile: 37 wks; Absent end-diastolic flow (AEDF): 33–34 wks; Reversed end-diastolic flow (REDF): 30–32 wks.",
+      "explanation": "Asymmetrical FGR (70–80%, head-sparing) is caused by uteroplacental insufficiency; symmetrical FGR (20–30%) is caused by early aneuploidy or TORCH infection.",
+      "criteria": "FGR = EFW or AC < 10th %ile | Severe FGR = < 3rd %ile | AEDF/REDF = inpatient monitoring + corticosteroids + C/S",
+      "clinicalSignificance": "REDF carries extremely high risk of stillbirth within days without timely delivery.",
+      "examPearl": "Stillbirth (DFIU) top 3 workup tests: Fetal autopsy, Placental pathology, Chromosomal microarray (+ Kleihauer-Betke). Inherited thrombophilia testing is NOT routinely recommended!",
+      "reference": "SMFM Consult Series #52; MDCU L11 FGR; Williams Ch. 47",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-18",
+      "subject": "Obstetrics",
+      "topic": "Multiple Pregnancy",
+      "subtopic": "Chorionicity & Quintero TTTS Staging",
+      "difficulty": "Intermediate",
+      "tags": [
+        "twins",
+        "TTTS",
+        "Quintero",
+        "T-sign"
+      ],
+      "front": "State monozygotic twin cleavage timing, Lambda vs T-sign, and Quintero Stages I–V of TTTS.",
+      "answer": "Cleavage: 0–3d DCDA, 4–8d MCDA, 9–12d MCMA, ≥13d conjoined. Lambda sign = DCDA; T-sign = MCDA. Quintero: I = oligo/poly (MVP ≤2 / ≥8 cm), donor bladder visible; II = donor bladder NOT visible; III = critically abnormal Doppler; IV = hydrops; V = demise of ≥1 twin.",
+      "explanation": "TTTS occurs ONLY in monochorionic twins due to unbalanced arteriovenous placental anastomoses (never in opposite-sex/DCDA twins). Treatment of choice for Stage II–IV (16–26w) is fetoscopic laser photocoagulation.",
+      "criteria": "Delivery timing: DCDA 38w | MCDA 34–37+6w | MCMA 32–34w (C/S mandatory)",
+      "clinicalSignificance": "Determining chorionicity at 11–14 wks dictates the entire twin surveillance schedule.",
+      "examPearl": "Twin A cephalic + Twin B breech (≥1,500 g) CAN deliver vaginally (Twin A vaginal, then breech extraction/ECV of Twin B).",
+      "reference": "SMFM TTTS Guideline; MDCU L12; Williams Ch. 48",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-19",
+      "subject": "Obstetrics",
+      "topic": "Obstetric Emergencies",
+      "subtopic": "Shoulder Dystocia & Brachial Plexus",
+      "difficulty": "Basic",
+      "tags": [
+        "shoulder dystocia",
+        "McRoberts",
+        "Erb",
+        "Klumpke"
+      ],
+      "front": "What is the first-line maneuver for shoulder dystocia ('turtle sign'), what maneuver is strictly FORBIDDEN, and which nerves are injured in Erb vs Klumpke palsy?",
+      "answer": "First-line: Call for help + McRoberts maneuver (hyperflex maternal thighs) + Suprapubic pressure (Rubin I). FORBIDDEN: Fundal pressure! Erb palsy = C5–C6 ('waiter's tip'); Klumpke palsy = C8–T1 ('claw hand').",
+      "explanation": "Follow HELPERR: Help → Evaluate episiotomy → Legs (McRoberts) → Pressure (suprapubic) → Enter (Rubin II / Woods corkscrew) → Remove posterior arm → Roll (Gaskin all-fours). Last resort: Zavanelli.",
+      "criteria": "Most common bone fracture = Clavicle fracture | Most common nerve injury = Erb-Duchenne (C5–C6)",
+      "clinicalSignificance": "Fundal pressure further impacts the anterior shoulder behind the symphysis and causes brachial plexus avulsion/uterine rupture.",
+      "examPearl": "Never pull forcefully downward on the fetal head once turtle sign appears!",
+      "reference": "ACOG PB No. 178; MDCU L17",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-ob-20",
+      "subject": "Obstetrics",
+      "topic": "Anemia & Infections in Pregnancy",
+      "subtopic": "Thalassemia, HIV, Syphilis & HSV",
+      "difficulty": "Intermediate",
+      "tags": [
+        "thalassemia",
+        "HIV",
+        "syphilis",
+        "HSV"
+      ],
+      "front": "State the 3 target severe thalassemia diseases in Thailand, the HIV delivery rule, penicillin-allergic syphilis management, and active HSV labor management.",
+      "answer": "Thailand 3 severe target thalassemias: (1) Hb Bart's hydrops (α1×α1), (2) Homozygous β-thal, (3) β-thal/HbE. HIV: VL ≤1,000 → vaginal; VL >1,000 → C/S at 38w + IV ZDV. Syphilis + PCN allergy → inpatient PENICILLIN DESENSITIZATION. Active HSV at labor → CESAREAN DELIVERY.",
+      "explanation": "β-thalassemia trait has HbA2 > 3.5%; α-thal-1 trait has normal Hb typing and requires PCR. Penicillin is the ONLY antibiotic that reliably prevents congenital syphilis (never erythromycin/doxycycline).",
+      "criteria": "Anemia cutoffs: Hb <11.0 (1st/3rd tri), <10.5 (2nd tri) | Unknown-duration syphilis: Benzathine PCN G 2.4 MU IM weekly × 3 wks",
+      "clinicalSignificance": "Correct management prevents lethal hydrops, congenital syphilis, neonatal HSV encephalitis, and perinatal HIV.",
+      "examPearl": "Chlamydia in pregnancy = Azithromycin 1 g PO single dose (NOT doxycycline) + test of cure in 4 weeks.",
+      "reference": "MDCU L15, L18 & L27 2025; CDC STI 2021; RTCOG",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-01",
+      "subject": "Gynecology",
+      "topic": "Puberty & Amenorrhea",
+      "subtopic": "MRKH vs CAIS vs Turner Mosaic",
+      "difficulty": "Basic",
+      "tags": [
+        "MRKH",
+        "CAIS",
+        "Turner",
+        "amenorrhea"
+      ],
+      "front": "How do you distinguish MRKH syndrome from Complete Androgen Insensitivity Syndrome (CAIS), and which Turner karyotype requires prophylactic gonadectomy?",
+      "answer": "Both have normal breasts + absent uterus/blind vagina: MRKH = 46,XX + NORMAL pubic/axillary hair; CAIS = 46,XY + SCANT/ABSENT pubic/axillary hair. Turner with Y-chromosome material (45,X/46,XY mosaic) requires prophylactic gonadectomy due to 15–30% gonadoblastoma risk.",
+      "explanation": "In CAIS, testes secrete AMH (no uterus) and testosterone (aromatized to estrogen → breasts, but androgen receptor defect → no pubic hair). In secondary amenorrhea, ALWAYS do a Pregnancy Test (UPT) FIRST!",
+      "criteria": "Normal female puberty: 8–13 yrs | Precocious <8 yrs (idiopathic central #1) | Primary amenorrhea: no menses by 15 (with 2° traits) or 13 (without)",
+      "clinicalSignificance": "Leaving intra-abdominal Y-bearing streak gonads in 45,X/46,XY or Swyer (46,XY) leads to malignant dysgerminoma.",
+      "examPearl": "Asherman syndrome (post-D&C secondary amenorrhea) fails BOTH progestin AND estrogen+progestin challenge → diagnose by Hysteroscopy.",
+      "reference": "MDCU L19 Puberty & Amenorrhea 2024; Williams Gynecology Ch. 16",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-02",
+      "subject": "Gynecology",
+      "topic": "Abnormal Uterine Bleeding",
+      "subtopic": "PALM-COEIN & Endometrial Biopsy",
+      "difficulty": "Basic",
+      "tags": [
+        "AUB",
+        "PALM-COEIN",
+        "biopsy"
+      ],
+      "front": "What does FIGO PALM-COEIN stand for, and who requires endometrial sampling in AUB?",
+      "answer": "Structural (PALM): Polyp, Adenomyosis, Leiomyoma, Malignancy/hyperplasia. Non-structural (COEIN): Coagulopathy, Ovulatory dysfunction, Endometrial, Iatrogenic, Not yet classified. Biopsy if age ≥ 45 yrs OR < 45 yrs with unopposed estrogen (obesity, PCOS, failed medical tx).",
+      "explanation": "The old term 'DUB' is obsolete. Always exclude pregnancy first! For chronic non-structural HMB, LNG-IUS is the most effective medical therapy.",
+      "criteria": "Normal cycle: interval 24–38 days, duration ≤ 8 days | Postmenopausal bleeding TVS ET > 4 mm → biopsy/F&C",
+      "clinicalSignificance": "Missing endometrial hyperplasia/cancer in obese/PCOS women <45 yrs is a major clinical error.",
+      "examPearl": "In Fractional Curettage (F&C), ALWAYS perform Endocervical Curettage (ECC) FIRST — before uterine sounding or dilation!",
+      "reference": "MDCU L20 Porntip AUB PCOS 2025; ACOG PB No. 128",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-03",
+      "subject": "Gynecology",
+      "topic": "Benign Ovarian Masses & Myoma",
+      "subtopic": "US Clues & FIGO Leiomyoma Types",
+      "difficulty": "Basic",
+      "tags": [
+        "dermoid",
+        "endometrioma",
+        "mucinous",
+        "myoma"
+      ],
+      "front": "Match the classic ultrasound signs: (1) 'Dot-dash' sign, (2) 'Ground-glass' cyst, (3) Huge multiloculated cyst; and state FIGO leiomyoma Types 0–2 vs 3–4 vs 5–7.",
+      "answer": "(1) Dot-dash = Mature cystic teratoma/Dermoid (#1 to twist/torsion); (2) Ground-glass = Endometrioma; (3) Huge multiloculated = Mucinous cystadenoma. FIGO Myoma: 0–2 = Submucosal (heaviest AUB/infertility → hysteroscopic myomectomy); 3–4 = Intramural; 5–7 = Subserosal.",
+      "explanation": "Asymptomatic fibroids require expectant observation only (NO surgery). Rapid fibroid growth in a postmenopausal woman is a red flag for leiomyosarcoma.",
+      "criteria": "Meigs syndrome = Benign ovarian fibroma + ascites + right pleural effusion",
+      "clinicalSignificance": "Suspected ovarian torsion requires urgent laparoscopic detorsion + cystectomy (preserve ovary even if dusky!).",
+      "examPearl": "Red (carneous) degeneration of a fibroid classically occurs in pregnancy → manage conservatively with analgesics (NO myomectomy during pregnancy!).",
+      "reference": "MDCU L32 Ovarian Neoplasm & L35 Myoma Uteri",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-04",
+      "subject": "Gynecology",
+      "topic": "Dysmenorrhea & Endometriosis",
+      "subtopic": "Treatment & GnRH Add-Back",
+      "difficulty": "Intermediate",
+      "tags": [
+        "dysmenorrhea",
+        "endometriosis",
+        "adenomyosis",
+        "add-back"
+      ],
+      "front": "What is 1st-line therapy for primary dysmenorrhea, how does adenomyosis differ on exam from endometriosis, and why is add-back therapy given with GnRH agonists?",
+      "answer": "Primary dysmenorrhea 1st-line: NSAIDs (mefenamic acid/ibuprofen — inhibit PGF2α) or COCs. Adenomyosis: multiparous, HMB, diffusely enlarged GLOBULAR boggy uterus (#2 cause of 2° dysmenorrhea). GnRH add-back (norethindrone acetate or low-dose E+P) prevents hot flashes & bone mineral density loss without reactivating implants.",
+      "explanation": "rASRM endometriosis stage (I–IV) does NOT correlate with pain severity. In endometriosis + severe male-factor infertility, go directly to IVF/ICSI.",
+      "criteria": "Primary dysmenorrhea onset: 6–12 mo post-menarche, lasts 48–72h, normal PE",
+      "clinicalSignificance": "Paracetamol does not inhibit endometrial prostaglandins effectively — NSAIDs are superior.",
+      "examPearl": "Definitive cure for adenomyosis is Hysterectomy; 1st-line medical therapy is LNG-IUS.",
+      "reference": "MDCU L21 Endometriosis & Adenomyosis; ACOG PB No. 114",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-05",
+      "subject": "Gynecology",
+      "topic": "Contraception",
+      "subtopic": "WHO MEC Cat 4, Missed Pills & EC",
+      "difficulty": "Intermediate",
+      "tags": [
+        "WHO MEC",
+        "COC",
+        "Copper IUD",
+        "missed pills"
+      ],
+      "front": "List 5 WHO MEC Category 4 contraindications to COCs, the CDC SPR rule for ≥2 missed COC pills in Week 2, and the #1 most effective Emergency Contraception.",
+      "answer": "WHO MEC Cat 4 (NO estrogen): Migraine WITH aura, Smoking ≥15/d + age ≥35, History of DVT/PE/stroke/IHD, BP ≥160/100, Breast cancer, Postpartum <21d. ≥2 missed pills in Week 2: Take 1 missed pill now, continue pack, backup contraception 7 days (NO EC needed — EC only if Week 1!). #1 EC: Copper IUD (>99% within 5 days).",
+      "explanation": "EC efficacy order: Copper IUD (>99%) > Ulipristal 30 mg > Levonorgestrel 1.5 mg > Yuzpe. Copper IUD is also the ONLY non-hormonal LARC.",
+      "criteria": "DMPA spotting in first 3–6 mo → Reassure (progresses to amenorrhea in ~50% by 1 yr)",
+      "clinicalSignificance": "Estrogen in migraine with aura dramatically increases ischemic stroke risk.",
+      "examPearl": "COCs reduce ovarian and endometrial cancer risk by 30–50%! In HIV+ women, Dual Protection (Condom + DMPA/IUD/implant) is preferred.",
+      "reference": "MDCU L24 Family Planning 2025; WHO MEC 5th Ed.; CDC SPR",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-06",
+      "subject": "Gynecology",
+      "topic": "Vaginitis & PID",
+      "subtopic": "Amsel Criteria & CDC 2021 PID Regimens",
+      "difficulty": "Basic",
+      "tags": [
+        "BV",
+        "Amsel",
+        "trichomonas",
+        "PID",
+        "TOA"
+      ],
+      "front": "State Amsel criteria for BV, the gold standard test for Trichomonas, and the CDC 2021 outpatient PID regimen + admission criteria.",
+      "answer": "Amsel (≥3/4): thin gray-white discharge, pH >4.5, +KOH whiff, clue cells >20% (tx: Metronidazole or Clindamycin). Trichomonas gold standard = NAAT (tx: Metronidazole 500 mg BID ×7d + partner). Outpatient PID (CDC 2021): Ceftriaxone 500 mg IM ×1 + Doxycycline 100 mg BID ×14d + Metronidazole 500 mg BID ×14d. Admit PID if: TOA, Pregnancy, Severe/high fever/vomiting, Cannot rule out surgical emergency, Failed oral tx in 72h.",
+      "explanation": "CDC 2021 updated outpatient PID to ROUTINELY include Metronidazole (whereas older 2015 slides listed it as optional). Inpatient TOA prefers IV Clindamycin + Gentamicin.",
+      "criteria": "Candida: pH <4.5, curd-like, KOH pseudohyphae → Fluconazole 150 mg PO ×1 or Clotrimazole PV",
+      "clinicalSignificance": "Delayed PID treatment causes tubal scarring, ectopic pregnancy, and tubal-factor infertility.",
+      "examPearl": "Chancroid (H. ducreyi) = painful deep ulcer + tender bubo + 'school of fish' Gram stain → Azithromycin 1 g PO or Ceftriaxone 250 mg IM.",
+      "reference": "CDC STI 2021; MDCU L27 & L28 PID",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-07",
+      "subject": "Gynecology",
+      "topic": "Menopause & MHT",
+      "subtopic": "Regimens, Timing & Contraindications",
+      "difficulty": "Intermediate",
+      "tags": [
+        "menopause",
+        "MHT",
+        "GSM",
+        "osteoporosis"
+      ],
+      "front": "What is the 'Timing Hypothesis' window for systemic MHT, when must progestin be added, and what are the absolute contraindications?",
+      "answer": "Window: age < 60 yrs OR < 10 yrs since menopause. Intact uterus → Estrogen + Progestin (prevent endometrial cancer); Post-hysterectomy → Estrogen ONLY. Isolated GSM/vaginal atrophy → local low-dose vaginal estrogen. Absolute CIs: Breast cancer, VTE, CHD/stroke, unexplained vaginal bleeding, active liver disease.",
+      "explanation": "Transdermal estradiol avoids hepatic first-pass effect and carries LOWER VTE/stroke risk than oral estrogen. Estrogen withdrawal accelerates osteoclast bone resorption (osteoporosis T-score ≤ -2.5).",
+      "criteria": "Menopause = 12 consecutive months amenorrhea | POI = menopause < 40 yrs (needs MHT until ~51 yrs!)",
+      "clinicalSignificance": "Unopposed systemic estrogen in a woman with an intact uterus causes endometrial hyperplasia and cancer.",
+      "examPearl": "Systemic estrogen is #1 first-line for moderate-to-severe vasomotor symptoms; SSRIs/SNRIs/fezolinetant are non-hormonal alternatives.",
+      "reference": "NAMS 2022; MDCU L22 Menopause",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-08",
+      "subject": "Gynecology",
+      "topic": "Pelvic Floor & UI",
+      "subtopic": "DeLancey Levels, SUI & Ureter Injury",
+      "difficulty": "Intermediate",
+      "tags": [
+        "POP",
+        "DeLancey",
+        "SUI",
+        "ureter"
+      ],
+      "front": "Which ligaments provide DeLancey Level I apical uterine support, what is gold-standard surgery for Stress UI, and where is the ureter most commonly injured during hysterectomy?",
+      "answer": "Level I apical support = Cardinal + Uterosacral ligaments. Gold-standard SUI surgery (after failed PFMT) = Midurethral sling (TVT/TOT). Most common ureteric injury site = beneath the Uterine Artery ('water under the bridge').",
+      "explanation": "Urge UI (overactive bladder) is treated with bladder training → antimuscarinics (oxybutynin/solifenacin) or β3-agonist (mirabegron) — NOT midurethral sling!",
+      "criteria": "POP #1 risk factor = multiple vaginal deliveries | POP-Q Stage II = -1 to +1 cm from hymen",
+      "clinicalSignificance": "Always evaluate postmenopausal bleeding/thickened endometrium before POP surgery.",
+      "examPearl": "In a poor surgical candidate with POP or UI, offer a vaginal pessary (+ local estrogen to prevent decubitus ulcer).",
+      "reference": "MDCU L26 Pelvic Floor & Urinary Problems; Williams Gynecology Ch. 24",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-09",
+      "subject": "Gynecology",
+      "topic": "Ectopic Pregnancy",
+      "subtopic": "MTX Criteria, CIs & Day 4→7 Rule",
+      "difficulty": "Basic",
+      "tags": [
+        "ectopic",
+        "methotrexate",
+        "PUL"
+      ],
+      "front": "State the criteria for Methotrexate in ectopic pregnancy, the classic exam absolute contraindication, and how treatment success is confirmed.",
+      "answer": "Eligible: Hemodynamically stable, unruptured, no fetal cardiac activity, mass < 3.5–4 cm, β-hCG < 5,000 mIU/mL (relative CI if >5,000). Classic absolute CI: BREASTFEEDING (plus immunodeficiency, hepatic/renal/cytopenia, PUD). Success: β-hCG DECREASES ≥ 15% from Day 4 to Day 7.",
+      "explanation": "β-hCG often transiently RISES from Day 1 to Day 4 due to trophoblast lysis — NEVER judge failure on Day 4! For stable PUL below discriminatory zone (2,000–3,500), repeat β-hCG in 48 hours.",
+      "criteria": "Single-dose MTX = 50 mg/m² IM | Viable IUP 48h β-hCG rise ≥ 35–53% | Most common site = Ampulla (~70%)",
+      "clinicalSignificance": "Hemodynamic instability or ruptured ectopic requires immediate laparoscopy/laparotomy (salpingectomy).",
+      "examPearl": "If β-hCG drops <15% between Day 4 and Day 7, give a 2nd dose of MTX.",
+      "reference": "ACOG PB No. 193; MDCU L8 Ectopic Pregnancy",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-10",
+      "subject": "Gynecology",
+      "topic": "PCOS & Endometrial Hyperplasia",
+      "subtopic": "Rotterdam, Letrozole & EIN",
+      "difficulty": "Intermediate",
+      "tags": [
+        "PCOS",
+        "letrozole",
+        "EIN",
+        "hyperplasia"
+      ],
+      "front": "What are the Rotterdam criteria for PCOS, the 1st-line ovulation induction drug, and the management of Atypical Endometrial Hyperplasia (EIN)?",
+      "answer": "Rotterdam (≥2/3, after excluding TSH/PRL/CAH): (1) Oligo/anovulation, (2) Clinical/biochemical hyperandrogenism, (3) PCOM on US. 1st-line ovulation induction = LETROZOLE (older AC keys said Clomiphene). EIN management: Total Hysterectomy (+ BSO) if completed childbearing, OR high-dose continuous progestin/LNG-IUS + q3–6m biopsy if fertility-sparing.",
+      "explanation": "EIN carries ~25–40% risk of progression or concurrent endometrial carcinoma (vs 1–3% for hyperplasia without atypia, treated with LNG-IUS).",
+      "criteria": "PCOS not desiring pregnancy → Lifestyle + COCs 1st-line ± Spironolactone | Screen DM (75g OGTT) + lipids",
+      "clinicalSignificance": "Chronic anovulation in PCOS causes unopposed estrogen → Type I well-differentiated endometrioid carcinoma.",
+      "examPearl": "Letrozole achieves higher live birth rates than clomiphene in PCOS without thinning the endometrium.",
+      "reference": "International PCOS 2023; MDCU L20 2025 & L31",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-11",
+      "subject": "Gynecology",
+      "topic": "Cervical Screening & Cancer",
+      "subtopic": "Exit Rules, AIS & FIGO 2018 Staging",
+      "difficulty": "Advanced",
+      "tags": [
+        "Pap",
+        "AIS",
+        "FIGO 2018",
+        "cervical cancer"
+      ],
+      "front": "When can cervical screening stop (>65 yrs), how do you manage a grossly visible cervical mass or AIS, and what are FIGO 2018 Stage IA1 vs IA2 vs IB3 vs IIB vs IIIB vs IIIC?",
+      "answer": "Exit >65 only if adequate negative prior screening (3 neg Pap or 2 neg HPV/co-test in 10 yrs) AND no CIN 2+ in 25 yrs (continue 25 yrs even after hysterectomy if CIN 2+!). Gross mass → DIRECT PUNCH BIOPSY (never Pap!). AIS → Cold knife conization (CKC). FIGO 2018: IA1 ≤3 mm; IA2 >3–5 mm; IB3 ≥4 cm; IIB parametrium; IIIB pelvic sidewall/hydronephrosis; IIIC1 pelvic LN / IIIC2 para-aortic LN.",
+      "explanation": "Stage IA2–IB2/IIA1 → Radical hysterectomy + pelvic LND; Stage IB3 & IIB–IVA → Concurrent Chemoradiation (CCRT: weekly Cisplatin + EBRT + Brachytherapy).",
+      "criteria": "HPV vaccine: 9–14 yrs = 2 doses; ≥15 yrs = 3 doses; contraindicated in pregnancy | Pregnant CIN: NO ECC, NO LEEP!",
+      "clinicalSignificance": "Pap smear has up to 50% false-negative rate in gross necrotic cervical cancer — always punch biopsy!",
+      "examPearl": "FIGO 2018 REMOVED horizontal spread (≤7 mm) from Stage IA — only invasion depth (≤3 mm vs >3–5 mm) matters!",
+      "reference": "FIGO 2018; ASCCP 2019; MDCU L30",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-12",
+      "subject": "Gynecology",
+      "topic": "Ovarian & Endometrial Cancer",
+      "subtopic": "Tumor Markers & TCGA Molecular Subtypes",
+      "difficulty": "Advanced",
+      "tags": [
+        "ovarian",
+        "CA-125",
+        "inhibin",
+        "POLE",
+        "endometrial"
+      ],
+      "front": "Match ovarian tumor markers (CA-125, AFP, LDH, β-hCG, Inhibin B) AND rank the 4 TCGA/FIGO 2023 Endometrial Cancer molecular subtypes from BEST to WORST prognosis.",
+      "answer": "Markers: Epithelial = CA-125; Yolk sac = AFP; Dysgerminoma = LDH (malignant germ cell, NOT sex cord!); Choriocarcinoma = β-hCG; Granulosa cell = Inhibin B. Endometrial CA (Best → Worst): POLE-ultramutated (BEST!) > MMRd (Lynch/MLH1) ≈ NSMP > p53-abnormal (WORST!).",
+      "explanation": "Endometrial CA standard staging = TAH + BSO + Sentinel LN mapping. Fertility-sparing (Grade 1 Stage IA, NO myometrial invasion on MRI) = continuous high-dose progestin + q3–6m biopsy.",
+      "criteria": "Postmenopausal bleeding: TVS ET ≤ 4 mm (>99% NPV) vs > 4 mm → biopsy/F&C | Ovarian CA chemo: Carboplatin + Paclitaxel × 6",
+      "clinicalSignificance": "CA-125 is elevated in benign conditions (endometriosis, pregnancy, PID, fibroids) — never use alone to screen!",
+      "examPearl": "Granulosa cell tumor secretes estrogen → causes endometrial hyperplasia/bleeding in postmenopausal women or precocious puberty in children!",
+      "reference": "FIGO 2023; MDCU L31 & L32",
+      "sourceType": "source_verified"
+    },
+    {
+      "id": "fc-gyn-13",
+      "subject": "Gynecology",
+      "topic": "Molar Pregnancy & GTN",
+      "subtopic": "Karyotypes, FIGO GTN Criteria & WHO Score",
+      "difficulty": "Advanced",
+      "tags": [
+        "molar",
+        "GTN",
+        "FIGO",
+        "EMA-CO"
+      ],
+      "front": "Compare Complete vs Partial Mole karyotypes, state the FIGO criteria for post-molar GTN, and give the chemotherapy regimens by WHO score.",
+      "answer": "Complete mole: 46,XX (90%) or 46,XY (10%) diploid paternal (NO fetus; 15–20% GTN; 46,YY non-viable!). Partial: 69,XXY / 69,XXX triploid (fetus present; 1–5% GTN). FIGO GTN: β-hCG plateau (±10%) for 4 values over ≥3 wks (Days 1,7,14,21) OR rise ≥10% for 3 values over ≥2 wks (Days 1,7,14). WHO Score 0–6 (Low-risk) → Single-agent Methotrexate or Actinomycin-D; Score ≥7 (High-risk) → EMA-CO.",
+      "explanation": "Primary molar tx = Suction D&C + effective contraception (COCs) + weekly β-hCG until 3 normal, then monthly × 6 mo (complete) or × 1 mo (partial). Do NOT excise uncomplicated theca lutein cysts!",
+      "criteria": "Invasive mole = villi invade myometrium | Choriocarcinoma = NO villi | PSTT = low β-hCG, high hPL, chemoresistant → hysterectomy",
+      "clinicalSignificance": "3 plateaued values (Days 7, 14, 21 = 2 wks) do NOT yet meet FIGO GTN criteria — recheck 1 more week (Day 28)!",
+      "examPearl": "Always prescribe reliable contraception (COCs) after molar evacuation so a new pregnancy doesn't mimic rising β-hCG of GTN!",
+      "reference": "FIGO 2021 GTD; MDCU L33 Gestational Trophoblastic Diseases",
+      "sourceType": "source_verified"
+    }
+  ]
+}

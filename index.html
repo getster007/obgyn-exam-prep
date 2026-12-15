@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OB/GYN Exam Prep — MDCU Year 4</title>
+  <link rel="stylesheet" href="styles.css?v=9" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Navigation (Desktop) -->
+    <aside class="sidebar" aria-label="Primary Navigation">
+      <div class="brand">
+        <div class="brand-mark">OB</div>
+        <div class="brand-text">
+          <div class="brand-title">OB/GYN Prep</div>
+          <div class="brand-sub">MDCU Year 4 • 1-Week Sprint</div>
+        </div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-icon">⊞</span>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="mcq">
+          <span class="nav-icon">✓</span>
+          <span>MCQ Practice</span>
+        </button>
+        <button class="nav-item" data-view="exambank">
+          <span class="nav-icon">▤</span>
+          <span>Previous Exams</span>
+        </button>
+        <button class="nav-item" data-view="meqosce">
+          <span class="nav-icon">✚</span>
+          <span>MEQ &amp; OSCE</span>
+        </button>
+        <button class="nav-item" data-view="knowledge">
+          <span class="nav-icon">§</span>
+          <span>Knowledge Base</span>
+        </button>
+        <button class="nav-item" data-view="flashcards">
+          <span class="nav-icon">⧉</span>
+          <span>Flashcards</span>
+          <span class="nav-badge" id="sidebar-fc-due">0</span>
+        </button>
+        <button class="nav-item" data-view="cases">
+          <span class="nav-icon">☤</span>
+          <span>Clinical Cases</span>
+        </button>
+        <button class="nav-item" data-view="mistakes">
+          <span class="nav-icon">!</span>
+          <span>Mistake Notebook</span>
+          <span class="nav-badge" id="sidebar-mistake-count">0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-profile-box">
+        <label class="sidebar-stat-label" for="profile-select">Study Profile (Per-User)</label>
+        <div class="profile-row">
+          <select id="profile-select" class="profile-select" aria-label="Select Study Profile"></select>
+          <button type="button" id="profile-add-btn" class="profile-add-btn" title="Add new user profile (Owner PIN)">+</button>
+          <button type="button" id="profile-del-btn" class="profile-add-btn profile-del-btn" title="Delete selected profile (Owner PIN)">−</button>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-stat-label">Overall Mastery</div>
+        <div class="sidebar-progress-bar">
+          <div class="sidebar-progress-fill" id="sidebar-progress-fill" style="width: 0%"></div>
+        </div>
+        <div class="sidebar-stat-meta" id="sidebar-progress-text">0 / 0 completed</div>
+      </div>
+    </aside>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+      <div class="brand-compact">
+        <span class="brand-mark-sm">OB</span>
+        <span class="brand-title-sm">OB/GYN Exam Prep</span>
+      </div>
+      <div class="mobile-header-right">
+        <select id="mobile-profile-select" class="mobile-profile-select" aria-label="Study Profile"></select>
+        <div class="mobile-accuracy" id="mobile-accuracy-pill">0% Acc</div>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="main-content">
+      <!-- ==================== VIEW 1: DASHBOARD ==================== -->
+      <section id="view-dashboard" class="view active">
+        <!-- Cozy Welcome Hero + Punch-kun Companion -->
+        <div class="cozy-hero">
+          <div class="cozy-hero-left">
+            <span class="cozy-kicker">Cozy Study Space • 1-Week OB/GYN Sprint</span>
+            <h1 id="dash-welcome-greeting">Welcome back, Doctor!</h1>
+            <p class="subtitle">Take it one question at a time — steady, focused active recall across MDCU 69–78 past papers and high-yield sheets.</p>
+
+            <div class="cozy-daily-box">
+              <div class="cozy-daily-row">
+                <span>Today's Study Progress</span>
+                <span id="dash-daily-label">0 / 20 questions today</span>
+              </div>
+              <div class="cozy-daily-bar">
+                <div class="cozy-daily-fill" id="dash-daily-fill" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <div class="cozy-hero-actions">
+              <button class="btn btn-primary" id="dash-continue-remaining">Continue Remaining</button>
+              <button class="btn btn-secondary" id="dash-start-over">Start Over (All)</button>
+              <button class="btn btn-ghost btn-sm" id="dash-export-progress">Export Backup</button>
+              <label class="btn btn-ghost btn-sm file-upload-label">
+                Restore Backup
+                <input type="file" id="dash-import-progress" accept=".json,application/json" hidden />
+              </label>
+              <button class="btn btn-ghost btn-sm" id="dash-reset-progress">Reset Progress</button>
+            </div>
+            <div id="dash-backup-status" class="muted hidden" style="margin-top:8px;font-weight:700;"></div>
+          </div>
+
+          <div class="punch-companion" aria-label="Punch-kun Study Companion">
+            <div class="punch-frame has-asset" id="punch-frame">
+              <img id="punch-img" class="punch-img" src="assets/punch-kun.png" alt="Punch-kun holding his orangutan plush doll" />
+            </div>
+            <div>
+              <div class="punch-caption" id="punch-caption">Punch-kun is cheering you on!</div>
+              <div class="muted" id="punch-subcaption" style="font-size:11.5px;">Cozy study companion</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Total Questions</div>
+            <div class="kpi-value" id="kpi-total">0</div>
+            <div class="kpi-sub" id="kpi-source-breakdown">MDCU 78 / 77 / 76</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Completed</div>
+            <div class="kpi-value" id="kpi-completed">0</div>
+            <div class="kpi-sub" id="kpi-remaining-sub">0 remaining</div>
+          </div>
+          <div class="kpi-card kpi-success">
+            <div class="kpi-label">Correct</div>
+            <div class="kpi-value" id="kpi-correct">0</div>
+            <div class="kpi-sub">First/latest pass</div>
+          </div>
+          <div class="kpi-card kpi-danger">
+            <div class="kpi-label">Incorrect</div>
+            <div class="kpi-value" id="kpi-incorrect">0</div>
+            <div class="kpi-sub">Saved to Notebook</div>
+          </div>
+          <div class="kpi-card kpi-accent">
+            <div class="kpi-label">Overall Accuracy</div>
+            <div class="kpi-value" id="kpi-accuracy">—</div>
+            <div class="kpi-sub" id="kpi-accuracy-sub">Answer MCQs to track</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Remaining</div>
+            <div class="kpi-value" id="kpi-remaining">0</div>
+            <div class="kpi-sub">Unanswered items</div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="card">
+            <div class="card-header">
+              <h2>Progress by Subject</h2>
+            </div>
+            <div class="subject-progress-list" id="dash-subject-progress"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Recently Studied Topics</h2>
+            </div>
+            <div id="dash-recent-topics" class="recent-topics-wrap">
+              <p class="muted">No topics studied yet. Start an MCQ session to see your recent topics here.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card quick-links-card">
+          <div class="card-header">
+            <h2>Quick Study Actions</h2>
+          </div>
+          <div class="quick-actions-grid">
+            <button class="quick-action" data-goto="mcq" data-filter-subject="Obstetrics">
+              <div class="qa-title">Drill Obstetrics MCQs</div>
+              <div class="qa-desc">Preeclampsia, APH, PPH, Labor, Preterm, Infections</div>
+            </button>
+            <button class="quick-action" data-goto="mcq" data-filter-subject="Gynecology">
+              <div class="qa-title">Drill Gynecology MCQs</div>
+              <div class="qa-desc">Ectopic, GTD, PCOS, Endometriosis, Gyn Oncology, STIs</div>
+            </button>
+            <button class="quick-action" data-goto="mistakes">
+              <div class="qa-title">Review Mistake Notebook</div>
+              <div class="qa-desc">Retry every missed question until mastered</div>
+            </button>
+            <button class="quick-action" data-goto="meqosce">
+              <div class="qa-title">MEQ &amp; OSCE Bank (69–78)</div>
+              <div class="qa-desc">Long/short cases, manikin checklists, counseling &amp; EFM</div>
+            </button>
+            <button class="quick-action" data-goto="flashcards">
+              <div class="qa-title">Flashcards (FSRS)</div>
+              <div class="qa-desc">Spaced-repetition active recall + Quick Sheet card generator</div>
+            </button>
+            <button class="quick-action" data-goto="cases">
+              <div class="qa-title">Clinical Cases (Adaptive)</div>
+              <div class="qa-desc">Multi-stage vignettes, CTG/lab interpretation &amp; next-best-step</div>
+            </button>
+            <button class="quick-action" data-goto="knowledge">
+              <div class="qa-title">High-Yield OB/GYN Sheets</div>
+              <div class="qa-desc">58 1-page exam sheets &amp; 14 compact summary cards</div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 2: MCQ PRACTICE ==================== -->
+      <section id="view-mcq" class="view">
+        <div class="page-header">
+          <div>
+            <h1>MCQ Practice</h1>
+            <p class="subtitle">5-choice active recall with immediate rationale, wrong-option breakdown, and source transparency.</p>
+          </div>
+          <div class="session-score-box" id="mcq-session-score">
+            Score: <strong>0 / 0</strong> (0%)
+          </div>
+        </div>
+
+        <!-- Practice Controls Bar -->
+        <div class="card controls-bar">
+          <div class="controls-row">
+            <div class="control-group">
+              <label for="mcq-filter-status">Questions</label>
+              <select id="mcq-filter-status">
+                <option value="unanswered">Remaining Only (Unanswered)</option>
+                <option value="all">All Questions (Start Over)</option>
+                <option value="incorrect">Previously Incorrect Only</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="mcq-filter-subject">Subject</label>
+              <select id="mcq-filter-subject">
+                <option value="ALL">All Subjects</option>
+                <option value="Obstetrics">Obstetrics</option>
+                <option value="Gynecology">Gynecology</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="mcq-filter-topic">Topic</label>
+              <select id="mcq-filter-topic">
+                <option value="ALL">All Topics</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="mcq-filter-year">Exam Year</label>
+              <select id="mcq-filter-year">
+                <option value="ALL">All Years</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="mcq-mode">Mode</label>
+              <select id="mcq-mode">
+                <option value="study">Study Mode (Instant Feedback)</option>
+                <option value="exam">Exam Mode (Hide Until Submit All)</option>
+              </select>
+            </div>
+          </div>
+          <div class="controls-actions">
+            <button class="btn btn-secondary btn-sm" id="mcq-shuffle-btn">Shuffle Questions</button>
+            <button class="btn btn-ghost btn-sm" id="mcq-reset-session-btn">Clear Session</button>
+            <button class="btn btn-primary btn-sm hidden" id="mcq-finish-exam-btn">Finish &amp; Reveal All</button>
+          </div>
+        </div>
+
+        <!-- Question Card -->
+        <div id="mcq-stage"></div>
+
+        <!-- Navigation Footer -->
+        <div class="mcq-nav-bar" id="mcq-nav-bar">
+          <button class="btn btn-secondary" id="mcq-prev-btn">← Previous Question</button>
+          <span class="mcq-counter" id="mcq-counter">Question 1 of 1</span>
+          <button class="btn btn-primary" id="mcq-next-btn">Next Question →</button>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 3: PREVIOUS EXAM BANK ==================== -->
+      <section id="view-exambank" class="view">
+        <div class="page-header">
+          <div>
+            <h1>Previous Examination Bank</h1>
+            <p class="subtitle">Original MDCU recall wording preserved verbatim, with clear separation between Senior Keys and AI Textbook Answers.</p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-primary" id="exambank-practice-filtered">Practice Filtered Set</button>
+          </div>
+        </div>
+
+        <!-- JSON Import Panel -->
+        <div class="card import-panel">
+          <div class="import-panel-left">
+            <h3>Import Additional Questions (JSON)</h3>
+            <p class="muted">Add more past exams or custom MCQs anytime without editing code. Imported questions persist in your browser.</p>
+          </div>
+          <div class="import-panel-actions">
+            <label class="btn btn-secondary btn-sm file-upload-label">
+              Upload JSON File
+              <input type="file" id="json-import-input" accept=".json,application/json" hidden />
+            </label>
+            <button class="btn btn-ghost btn-sm" id="download-json-template">Download JSON Template</button>
+            <button class="btn btn-ghost btn-sm hidden" id="clear-imported-btn">Clear Imported</button>
+          </div>
+          <div id="import-status-msg" class="import-status hidden"></div>
+        </div>
+
+        <!-- Exam Bank Filters -->
+        <div class="card controls-bar">
+          <div class="controls-row">
+            <div class="control-group">
+              <label for="bank-filter-year">Year</label>
+              <select id="bank-filter-year">
+                <option value="ALL">All Years</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="bank-filter-subject">Subject</label>
+              <select id="bank-filter-subject">
+                <option value="ALL">All Subjects</option>
+                <option value="Obstetrics">Obstetrics</option>
+                <option value="Gynecology">Gynecology</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="bank-filter-topic">Topic</label>
+              <select id="bank-filter-topic">
+                <option value="ALL">All Topics</option>
+              </select>
+            </div>
+            <div class="control-group control-grow">
+              <label for="bank-search">Search Keyword</label>
+              <input type="search" id="bank-search" placeholder="Search stem, drug, diagnosis, source..." />
+            </div>
+          </div>
+          <div class="bank-meta-row">
+            <span id="bank-count-label" class="muted">Showing 0 questions</span>
+            <label class="toggle-inline">
+              <input type="checkbox" id="bank-show-answers" />
+              <span>Expand all answers &amp; explanations</span>
+            </label>
+          </div>
+        </div>
+
+        <div id="exambank-list" class="exambank-list"></div>
+      </section>
+
+      <!-- ==================== VIEW 3B: MEQ & OSCE BANK ==================== -->
+      <section id="view-meqosce" class="view">
+        <div class="page-header">
+          <div>
+            <h1>MEQ &amp; OSCE Exam Bank (MDCU 69–78)</h1>
+            <p class="subtitle">Real past MEQ cases and OSCE stations from every year with active-recall model answers, rubrics, and professor pitfalls.</p>
+          </div>
+          <div class="session-score-box" id="meqosce-progress-pill">
+            Mastered: <strong>0 / 0</strong>
+          </div>
+        </div>
+
+        <div class="card controls-bar">
+          <div class="kb-controls-row" style="margin-bottom:12px;">
+            <div class="segmented-tabs" role="tablist">
+              <button class="seg-tab active" data-mo-type="ALL">All (<span id="mo-count-all">0</span>)</button>
+              <button class="seg-tab" data-mo-type="MEQ">MEQ (<span id="mo-count-meq">0</span>)</button>
+              <button class="seg-tab" data-mo-type="OSCE">OSCE (<span id="mo-count-osce">0</span>)</button>
+            </div>
+            <label class="toggle-inline" style="margin-left:auto;">
+              <input type="checkbox" id="mo-expand-all" />
+              <span>Expand all model answers</span>
+            </label>
+          </div>
+          <div class="controls-row">
+            <div class="control-group">
+              <label for="mo-filter-year">Exam Year</label>
+              <select id="mo-filter-year">
+                <option value="ALL">All Years (69–78)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="mo-filter-subject">Subject</label>
+              <select id="mo-filter-subject">
+                <option value="ALL">All Subjects</option>
+                <option value="Obstetrics">Obstetrics</option>
+                <option value="Gynecology">Gynecology</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="mo-filter-status">Review Status</label>
+              <select id="mo-filter-status">
+                <option value="ALL">All Items</option>
+                <option value="unmastered">Not Mastered Yet</option>
+                <option value="review">Flagged for Review</option>
+                <option value="mastered">Mastered</option>
+              </select>
+            </div>
+            <div class="control-group control-grow">
+              <label for="mo-search">Search Keyword</label>
+              <input type="search" id="mo-search" placeholder="Search case, procedure, station (e.g., shoulder dystocia, IUD, F&C, molar, EFM)..." />
+            </div>
+          </div>
+        </div>
+
+        <div id="meqosce-list"></div>
+      </section>
+
+      <!-- ==================== VIEW 4: KNOWLEDGE BASE ==================== -->
+      <section id="view-knowledge" class="view">
+        <div class="page-header">
+          <div>
+            <h1>OB/GYN Knowledge Base</h1>
+            <p class="subtitle">1-page high-yield exam revision sheets covering all 58 OB/GYN topics, plus compact summary cards.</p>
+          </div>
+          <div class="segmented-tabs" role="tablist">
+            <button class="seg-tab active" data-kb-mode="quicksheets">1-Page Quick Sheets (58)</button>
+            <button class="seg-tab" data-kb-mode="sheets">Compact Cards (14)</button>
+          </div>
+        </div>
+
+        <!-- Master Knowledge Base Reader -->
+        <div id="kb-master-panel">
+          <div class="card controls-bar">
+            <div class="kb-controls-row" style="margin-bottom:10px;">
+              <div class="segmented-tabs" role="tablist">
+                <button class="seg-tab active" data-master-cat="ALL">All (61)</button>
+                <button class="seg-tab" data-master-cat="Obstetrics">Obstetrics (31)</button>
+                <button class="seg-tab" data-master-cat="Gynecology">Gynecology (27)</button>
+                <button class="seg-tab" data-master-cat="Master Index">Index (3)</button>
+              </div>
+              <div class="control-group control-grow">
+                <input type="search" id="kb-master-search" placeholder="Filter 58 chapters by title (e.g., preeclampsia, AUB, cervical, ectopic, breech)..." />
+              </div>
+            </div>
+            <div class="controls-row">
+              <div class="control-group control-grow">
+                <label for="kb-chapter-select">Select Chapter</label>
+                <select id="kb-chapter-select"></select>
+              </div>
+              <div style="display:flex;gap:8px;">
+                <button class="btn btn-secondary btn-sm" id="kb-prev-ch">← Prev</button>
+                <button class="btn btn-primary btn-sm" id="kb-next-ch">Next →</button>
+              </div>
+            </div>
+          </div>
+          <article class="card kb-card md-reader" id="kb-master-reader">
+            <p class="muted">Loading High-Yield Knowledge Base...</p>
+          </article>
+        </div>
+
+        <!-- Quick Revision Sheets Panel -->
+        <div id="kb-sheets-panel" class="hidden">
+          <div class="card controls-bar">
+            <div class="kb-controls-row">
+              <div class="segmented-tabs" role="tablist">
+                <button class="seg-tab active" data-kb-cat="ALL">All Topics</button>
+                <button class="seg-tab" data-kb-cat="Obstetrics">Obstetrics</button>
+                <button class="seg-tab" data-kb-cat="Gynecology">Gynecology</button>
+              </div>
+              <div class="control-group control-grow">
+                <input type="search" id="kb-search" placeholder="Search criteria, drugs, algorithms (e.g., MgSO4, NDDG, PALM-COEIN, CRL, FIGO)..." />
+              </div>
+            </div>
+          </div>
+
+          <div id="kb-list" class="kb-list"></div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 5: MISTAKE NOTEBOOK ==================== -->
+      <section id="view-mistakes" class="view">
+        <div class="page-header">
+          <div>
+            <h1>Mistake Notebook</h1>
+            <p class="subtitle">Every question you answer incorrectly is automatically saved here for targeted active review.</p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-primary" id="mistakes-retry-all-btn">Retry Unreviewed in Practice</button>
+          </div>
+        </div>
+
+        <div class="card controls-bar">
+          <div class="kb-controls-row">
+            <div class="segmented-tabs" role="tablist">
+              <button class="seg-tab active" data-mistake-filter="unreviewed">Unreviewed (<span id="mistake-count-unreviewed">0</span>)</button>
+              <button class="seg-tab" data-mistake-filter="reviewed">Reviewed (<span id="mistake-count-reviewed">0</span>)</button>
+              <button class="seg-tab" data-mistake-filter="all">All (<span id="mistake-count-all">0</span>)</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="mistakes-list" class="mistakes-list"></div>
+      </section>
+
+      <!-- ==================== VIEW 6: FLASHCARDS & SPACED REPETITION ==================== -->
+      <section id="view-flashcards" class="view">
+        <div class="page-header">
+          <div>
+            <h1>Flashcards &amp; Spaced Repetition</h1>
+            <p class="subtitle">Anki-style active recall powered by the FSRS algorithm. Prioritize overdue cards, track retention, and generate cards from your Quick Sheets.</p>
+          </div>
+          <div class="segmented-tabs" role="tablist">
+            <button class="seg-tab active" data-fc-subtab="study">Overview &amp; Study</button>
+            <button class="seg-tab" data-fc-subtab="library">Card Library</button>
+            <button class="seg-tab" data-fc-subtab="generate">Generate from Sheets</button>
+          </div>
+        </div>
+
+        <!-- Subtab 1: Dashboard & Interactive Study -->
+        <div id="fc-panel-study">
+          <div id="fc-study-stage"></div>
+          <div id="fc-dashboard-summary"></div>
+        </div>
+
+        <!-- Subtab 2: Library -->
+        <div id="fc-panel-library" class="hidden">
+          <div class="card controls-bar">
+            <div class="controls-row">
+              <div class="control-group">
+                <label for="fc-lib-subject">Subject</label>
+                <select id="fc-lib-subject">
+                  <option value="ALL">All Subjects</option>
+                  <option value="Obstetrics">Obstetrics</option>
+                  <option value="Gynecology">Gynecology</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="fc-lib-topic">Topic</label>
+                <select id="fc-lib-topic">
+                  <option value="ALL">All Topics</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="fc-lib-difficulty">Difficulty</label>
+                <select id="fc-lib-difficulty">
+                  <option value="ALL">All Levels</option>
+                  <option value="Basic">Basic</option>
+                  <option value="Intermediate">Intermediate</option>
+                  <option value="Advanced">Advanced</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="fc-lib-status">Filter</label>
+                <select id="fc-lib-status">
+                  <option value="ALL">All Cards</option>
+                  <option value="due">Due for Review</option>
+                  <option value="new">New Only</option>
+                  <option value="mastered">Mastered</option>
+                  <option value="bookmarked">Bookmarked (★)</option>
+                  <option value="personal">Personal / Generated</option>
+                </select>
+              </div>
+              <div class="control-group control-grow">
+                <label for="fc-lib-search">Search Keyword</label>
+                <input type="search" id="fc-lib-search" placeholder="Search question, drug, threshold, tag..." />
+              </div>
+            </div>
+            <div class="bank-meta-row" style="margin-top:12px;">
+              <span id="fc-lib-count" class="muted">Showing 0 flashcards</span>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button class="btn btn-primary btn-sm" id="fc-new-card-btn">+ Create Personal Card</button>
+                <button class="btn btn-secondary btn-sm" id="fc-export-json-btn">Export JSON</button>
+                <label class="btn btn-ghost btn-sm file-upload-label">
+                  Import JSON
+                  <input type="file" id="fc-import-json-input" accept=".json,application/json" hidden />
+                </label>
+              </div>
+            </div>
+            <div id="fc-lib-import-msg" class="import-status hidden"></div>
+          </div>
+          <div id="fc-library-list" class="fc-library-list"></div>
+        </div>
+
+        <!-- Subtab 3: Quick Sheet Generator -->
+        <div id="fc-panel-generate" class="hidden">
+          <div class="card controls-bar">
+            <div class="controls-row">
+              <div class="control-group control-grow">
+                <label for="fc-gen-chapter">Select Source Quick Sheet (58 MDCU OB/GYN Topics)</label>
+                <select id="fc-gen-chapter"></select>
+              </div>
+              <div>
+                <button class="btn btn-primary" id="fc-gen-run-btn">Extract High-Yield Cards</button>
+              </div>
+            </div>
+            <p id="fc-gen-status" class="muted" style="margin-top:10px;font-size:13px;"></p>
+            <div id="fc-gen-approve-bar" class="hidden" style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+              <span class="badge badge-amber">Review &amp; edit extracted cards before adding to your personal deck</span>
+              <button class="btn btn-primary btn-sm" id="fc-gen-approve-btn">Add Selected Cards to My Deck</button>
+            </div>
+          </div>
+          <div id="fc-gen-list" class="fc-library-list"></div>
+        </div>
+
+        <!-- Personal Flashcard Editor Modal -->
+        <div id="fc-editor-modal" class="fc-modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="fc-editor-title">
+          <div class="card fc-modal-card">
+            <h2 id="fc-editor-title" style="margin-bottom:12px;">Create Personal Flashcard</h2>
+            <form id="fc-editor-form" class="fc-editor-form">
+              <div class="controls-row">
+                <div class="control-group">
+                  <label for="fc-ed-subject">Subject</label>
+                  <select id="fc-ed-subject">
+                    <option value="Obstetrics">Obstetrics</option>
+                    <option value="Gynecology">Gynecology</option>
+                  </select>
+                </div>
+                <div class="control-group control-grow">
+                  <label for="fc-ed-topic">Topic</label>
+                  <input type="text" id="fc-ed-topic" placeholder="e.g., Hypertensive Disorders" required />
+                </div>
+                <div class="control-group">
+                  <label for="fc-ed-difficulty">Difficulty</label>
+                  <select id="fc-ed-difficulty">
+                    <option value="Basic">Basic</option>
+                    <option value="Intermediate" selected>Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                  </select>
+                </div>
+              </div>
+              <div class="controls-row">
+                <div class="control-group control-grow">
+                  <label for="fc-ed-subtopic">Subtopic (optional)</label>
+                  <input type="text" id="fc-ed-subtopic" placeholder="e.g., MgSO4 Toxicity" />
+                </div>
+                <div class="control-group control-grow">
+                  <label for="fc-ed-tags">Tags (comma-separated)</label>
+                  <input type="text" id="fc-ed-tags" placeholder="e.g., drug-dose, emergency" />
+                </div>
+              </div>
+              <div class="control-group">
+                <label for="fc-ed-front">Front (Focused Recall Question) *</label>
+                <textarea id="fc-ed-front" rows="2" required placeholder="Enter a single clear question without unnecessary hints..."></textarea>
+              </div>
+              <div class="control-group">
+                <label for="fc-ed-answer">Back (Concise Accurate Answer) *</label>
+                <textarea id="fc-ed-answer" rows="2" required placeholder="Enter the concise correct answer..."></textarea>
+              </div>
+              <div class="control-group">
+                <label for="fc-ed-explanation">Explanation</label>
+                <textarea id="fc-ed-explanation" rows="2" placeholder="Essential reasoning..."></textarea>
+              </div>
+              <div class="controls-row">
+                <div class="control-group control-grow">
+                  <label for="fc-ed-criteria">Criteria / Thresholds</label>
+                  <input type="text" id="fc-ed-criteria" placeholder="e.g., BP ≥160/110, Plt <100k" />
+                </div>
+                <div class="control-group control-grow">
+                  <label for="fc-ed-pearl">Exam Pearl</label>
+                  <input type="text" id="fc-ed-pearl" placeholder="Common trap or clinical pearl..." />
+                </div>
+              </div>
+              <div class="control-group">
+                <label for="fc-ed-ref">Source Reference</label>
+                <input type="text" id="fc-ed-ref" placeholder="Lecture slide, Quick Sheet, or Textbook..." />
+              </div>
+              <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:8px;">
+                <button type="button" class="btn btn-ghost" id="fc-editor-cancel">Cancel</button>
+                <button type="submit" class="btn btn-primary">Save Flashcard</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 7: CLINICAL REASONING & CASE-BASED QUESTIONS ==================== -->
+      <section id="view-cases" class="view">
+        <div class="page-header">
+          <div>
+            <h1>Clinical Reasoning &amp; Case-Based Questions</h1>
+            <p class="subtitle">Original AMBOSS-inspired OB/GYN vignettes across 5 interactive formats, 10 clinical reasoning categories, and adaptive remediation.</p>
+          </div>
+        </div>
+
+        <div id="cc-dashboard-summary"></div>
+
+        <div id="cc-browser-wrap">
+          <div class="card controls-bar">
+            <div class="controls-row">
+              <div class="control-group">
+                <label for="cc-filter-subject">Subject</label>
+                <select id="cc-filter-subject">
+                  <option value="ALL">All Subjects</option>
+                  <option value="Obstetrics">Obstetrics</option>
+                  <option value="Gynecology">Gynecology</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="cc-filter-category">Category</label>
+                <select id="cc-filter-category">
+                  <option value="ALL">All 10 Categories</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="cc-filter-format">Format</label>
+                <select id="cc-filter-format">
+                  <option value="ALL">All 5 Formats</option>
+                  <option value="single_best_answer">Single-Best-Answer</option>
+                  <option value="short_answer">Short-Answer</option>
+                  <option value="next_best_step">Next-Best-Step</option>
+                  <option value="progressive_case">Progressive Case</option>
+                  <option value="investigation_interpretation">Investigation Interpretation</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="cc-filter-difficulty">Difficulty</label>
+                <select id="cc-filter-difficulty">
+                  <option value="ALL">All Levels</option>
+                  <option value="Basic">Basic</option>
+                  <option value="Intermediate">Intermediate</option>
+                  <option value="Advanced">Advanced</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="cc-filter-status">Status</label>
+                <select id="cc-filter-status">
+                  <option value="ALL">All Cases</option>
+                  <option value="unattempted">Unattempted</option>
+                  <option value="missed">Missed / Needs Review</option>
+                </select>
+              </div>
+            </div>
+            <div class="bank-meta-row" style="margin-top:10px;">
+              <span id="cc-count-label" class="muted">Showing 0 clinical cases</span>
+            </div>
+          </div>
+
+          <div id="cc-case-list" class="fc-library-list"></div>
+        </div>
+
+        <div id="cc-runner-wrap" class="hidden"></div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+      <button class="mnav-item active" data-view="dashboard">
+        <span class="mnav-icon">⊞</span>
+        <span>Home</span>
+      </button>
+      <button class="mnav-item" data-view="mcq">
+        <span class="mnav-icon">✓</span>
+        <span>MCQ</span>
+      </button>
+      <button class="mnav-item" data-view="exambank">
+        <span class="mnav-icon">▤</span>
+        <span>Exams</span>
+      </button>
+      <button class="mnav-item" data-view="meqosce">
+        <span class="mnav-icon">✚</span>
+        <span>OSCE</span>
+      </button>
+      <button class="mnav-item" data-view="knowledge">
+        <span class="mnav-icon">§</span>
+        <span>Notes</span>
+      </button>
+      <button class="mnav-item" data-view="flashcards">
+        <span class="mnav-icon">⧉</span>
+        <span>Cards</span>
+      </button>
+      <button class="mnav-item" data-view="cases">
+        <span class="mnav-icon">☤</span>
+        <span>Cases</span>
+      </button>
+      <button class="mnav-item" data-view="mistakes">
+        <span class="mnav-icon">!</span>
+        <span>Mistakes</span>
+        <span class="mnav-badge" id="mobile-mistake-count">0</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="app.js?v=9"></script>
+  <script src="flashcards.js?v=9"></script>
+  <script src="clinical-cases.js?v=8"></script>
+</body>
+</html>

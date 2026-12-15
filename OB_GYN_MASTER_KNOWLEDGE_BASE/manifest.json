@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-14",
+  "chapters": [
+    {
+      "id": "index-toc",
+      "category": "Master Index",
+      "code": "00-TOC",
+      "title": "Complete 58-Chapter Table of Contents & Batch Plan",
+      "path": "OB_GYN_MASTER_KNOWLEDGE_BASE/00_MASTER_INDEX/Complete_Table_of_Contents.md"
+    },
+    {
+      "id": "index-matrix",
+      "category": "Master Index",
+      "code": "00-MATRIX",
+      "title": "Topic Coverage Matrix (Lectures + Williams 26th + CU GYN)",
+      "path": "OB_GYN_MASTER_KNOWLEDGE_BASE/00_MASTER_INDEX/Topic_Coverage_Matrix.md"
+    },
+    {
+      "id": "index-qc",
+      "category": "Master Index",
+      "code": "00-QC",
+      "title": "Quality Control: Missing, Scanned & Conflict Audit",
+      "path": "OB_GYN_MASTER_KNOWLEDGE_BASE/06_QUALITY_CONTROL/Missing_Content_and_Verification_Report.md"
+    },
+    {
+      "id": "ob-01",
+      "category": "Obstetrics",
+      "code": "OB-01",
+      "title": "Maternal Physiology (Complete Textbook Chapter)",
+      "path": "OB_GYN_MASTER_KNOWLEDGE_BASE/01_OBSTETRICS/OB01_Maternal_Physiology.md"
+    },
+    {
+      "id": "ob-02",
+      "category": "Obstetrics",
+      "code": "OB-02",
+      "title": "Antenatal Care, Dating, Screening, Nutrition, Vaccines & Teratogens",
+      "path": "OB_GYN_MASTER_KNOWLEDGE_BASE/01_OBSTETRICS/OB02_Antenatal_Care.md"
+    }
+  ]
+}

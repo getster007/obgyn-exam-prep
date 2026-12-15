@@ -1,0 +1,528 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-13",
+  "items": [
+    {
+      "id": "meq-69-r1-endoca",
+      "examType": "MEQ",
+      "stationType": "Long Case",
+      "year": "MDCU 69",
+      "rotation": "Rotate 1",
+      "subject": "Gynecology",
+      "topic": "Endometrial Cancer & Hyperplasia",
+      "sourceFile": "Ac ObGyn MEQ Rotate1-59.pdf",
+      "title": "Postmenopausal Bleeding on Tamoxifen → Endometrial Carcinoma",
+      "originalPrompt": "หญิงไทยคู่อายุ 6x ปี P3-0-0-3 ทำหมันแล้ว มาด้วยเลือดออกจากช่องคลอด 4–5 วัน HTN on HCTZ เคยผ่าตัดมะเร็งเต้านมทาน Tamoxifen; PV: old blood in vagina, cervix clear, os closed, uterus normal; F/C: poorly differentiated endometrioid adenocarcinoma.",
+      "parts": [
+        "Part 1: List the patient's problems & 3 differential diagnoses for postmenopausal bleeding.",
+        "Part 2: List key investigations to evaluate the differential diagnoses.",
+        "Part 3: State the definitive diagnosis and outline surgical/adjuvant management."
+      ],
+      "modelAnswer": [
+        "Problems: Postmenopausal bleeding (PMB), Chronic hypertension (BP 160/90), History of breast cancer on Tamoxifen (partial estrogen agonist on endometrium).",
+        "DDx (3+): (1) Endometrial carcinoma / Endometrial hyperplasia, (2) Atrophic vaginitis / endometrial atrophy (most common cause of PMB overall), (3) Endometrial polyp, (4) Cervical cancer.",
+        "Investigations: Pelvic exam + Pap smear (rule out cervical lesion), Transvaginal ultrasound (measure endometrial thickness; >4 mm requires biopsy), Endometrial sampling (Office biopsy or Fractional Curettage — ECC FIRST!), Pre-op labs (CBC, BUN/Cr, LFT, coagulogram, CXR, EKG).",
+        "Definitive Diagnosis: Poorly differentiated (Grade 3) endometrioid adenocarcinoma of the endometrium.",
+        "Management: Complete surgical staging (Total hysterectomy + Bilateral salpingo-oophorectomy + Pelvic/Para-aortic lymph node assessment or SLN mapping + peritoneal cytology), discontinue Tamoxifen (coordinate with breast oncologist), optimize BP, and adjuvant therapy (radiotherapy ± chemotherapy) based on final FIGO surgical stage & molecular profile."
+      ],
+      "pitfalls": "Always list Endometrial Atrophy + Endometrial Cancer + Polyp in PMB DDx; never forget to stop Tamoxifen and perform ECC before uterine sounding in F&C.",
+      "reference": "ACOG CO No. 734; NCCN Uterine Neoplasms; MDCU L31"
+    },
+    {
+      "id": "meq-70-r2-sevpe",
+      "examType": "MEQ",
+      "stationType": "Short Case",
+      "year": "MDCU 70",
+      "rotation": "Rotate 2",
+      "subject": "Obstetrics",
+      "topic": "Hypertensive Disorders in Pregnancy",
+      "sourceFile": "Copy of AC70 OBGYN MEQ rotate 2 MDCU70.pdf",
+      "title": "Preterm Severe Preeclampsia (GA 35 wk) with Breech in Labor",
+      "originalPrompt": "หญิงไทยคู่อายุ 24 ปี G1P0 GA 35 wk มา ANC ครั้งแรก เจ็บครรภ์ทุก 5 นาที BP 160/120 (2 ครั้งห่างกัน 4 ชม.) urine dipstick 4+, UPCI 0.7, DTR 2+, PV: 2 cm, 80%, -1, MI, breech presentation. (1) วินิจฉัยโรค (20 คะแนน) (2) วางแผนการรักษาโดยละเอียดก่อนคลอด ระหว่างคลอด และหลังคลอด (80 คะแนน)",
+      "parts": [
+        "1. Complete clinical diagnosis (including gravida/para, GA, presentation, labor stage, and hypertensive disorder).",
+        "2. Detailed management plan: Antepartum / Intrapartum / Postpartum."
+      ],
+      "modelAnswer": [
+        "Diagnosis: G1P0 GA 35 weeks (late preterm), single live fetus in breech presentation, in latent phase of labor, with Preeclampsia WITH Severe Features (BP ≥160/110 + proteinuria) and no prior ANC.",
+        "Antepartum / Stabilization: Admit to labor room, NPO, IV access (careful fluid balance ~80 mL/hr to avoid pulmonary edema), Foley catheter (strict I/O ≥30 mL/hr), continuous EFM. Labs: CBC (platelets), LFT (AST/ALT), BUN/Cr, LDH, coagulogram, blood crossmatch, ANC serology (HIV/VDRL/HBsAg).",
+        "Seizure Prophylaxis: IV MgSO4 loading 4–6 g IV over 15–20 min, then maintenance 1–2 g/hr IV. Monitor DTR, RR ≥12–16/min, urine output ≥30 mL/hr (keep 10% Calcium gluconate at bedside).",
+        "Acute Antihypertensive (BP ≥160/110): IV Labetalol, IV Hydralazine, or PO Nifedipine IR (target 140–150 / 90–100 mmHg).",
+        "Delivery Plan: GA ≥34 wks with severe features → Deliver (no expectant delay). Because fetus is BREECH in a primigravida in labor → Cesarean delivery (once maternal BP & MgSO4 stabilized; notify neonatology for 35-wk preterm).",
+        "Postpartum: Continue MgSO4 for 24 hours postpartum; monitor BP closely (avoid Methergin for PPH!); transition to oral antihypertensives if BP remains ≥150/100; postpartum follow-up at 1 week & 6 weeks."
+      ],
+      "pitfalls": "Must write full OB diagnosis (G/P + GA + breech + labor + preeclampsia with severe features) and explicitly mention continuing MgSO4 for 24h postpartum + avoiding Methergin!",
+      "reference": "ACOG PB No. 222; MDCU L14 Hypertensive Disorders"
+    },
+    {
+      "id": "meq-71-pop-recall",
+      "examType": "MEQ",
+      "stationType": "Long Case & Recall",
+      "year": "MDCU 71",
+      "rotation": "All Rotations",
+      "subject": "Gynecology",
+      "topic": "Pelvic Floor & Urogynecology",
+      "sourceFile": "OB-GYN (MEQ) - 71.pdf",
+      "title": "Pelvic Organ Prolapse with Decubitus Ulcer + 6 mm Endometrium + Classic 10-Item Recall",
+      "originalPrompt": "หญิงอายุ 60 ปี มีก้อนโผล่จากช่องคลอด เลือดเปื้อนกางเกงใน 1 วัน ปัสสาวะลำบาก ก้อนโผล่เลย hymen 3 cm มี decubitus ulcer, TVS endometrium หนา 6 mm. + Recall: Amsel criteria, Reactive NST, BPP, Abruption risk factors, Absolute C/S indications.",
+      "parts": [
+        "1. Diagnosis & dual evaluation (POP + Postmenopausal bleeding with ET 6 mm).",
+        "2. Management of decubitus ulcer + endometrial evaluation + POP treatment options.",
+        "3. Rapid-fire Recall: Amsel criteria, Reactive NST definition, and 5 components of BPP."
+      ],
+      "modelAnswer": [
+        "Diagnosis: Postmenopausal woman with Pelvic Organ Prolapse (Stage III/IV, >1 cm beyond hymen) complicated by decubitus ulcer + Postmenopausal bleeding with thickened endometrium (6 mm > 4 mm cutoff).",
+        "Management: (1) MUST rule out endometrial cancer first (endometrial biopsy or fractional curettage) AND biopsy suspicious/non-healing ulcer to rule out vaginal/cervical malignancy; (2) Treat decubitus ulcer with local vaginal estrogen cream + moist packing/reduction; (3) POP management: conservative (vaginal pessary, PFMT) vs surgical (vaginal hysterectomy + apical suspension + anterior/posterior repair, or colpocleisis if not sexually active).",
+        "Recall — Amsel Criteria (≥3/4): (1) Thin homogeneous gray-white discharge, (2) Vaginal pH >4.5, (3) Positive KOH whiff test, (4) Clue cells >20% on saline wet mount.",
+        "Recall — Reactive NST: ≥2 FHR accelerations within 20 minutes (≥15 bpm above baseline for ≥15 sec at ≥32 wks; ≥10×10 at <32 wks) with normal baseline (110–160) and moderate variability.",
+        "Recall — Biophysical Profile (5 items, 2 pts each = 10): NST, Fetal breathing, Fetal gross body movement, Fetal tone, Amniotic fluid volume (MVP ≥2 cm)."
+      ],
+      "pitfalls": "Never jump straight to POP surgery without evaluating the 6 mm postmenopausal endometrium (must rule out endometrial cancer first!).",
+      "reference": "MDCU L26 Pelvic Floor & L31 Endometrium"
+    },
+    {
+      "id": "meq-72-rD-pph-molar",
+      "examType": "MEQ",
+      "stationType": "Long & Short Case",
+      "year": "MDCU 72",
+      "rotation": "Rotate D",
+      "subject": "Obstetrics",
+      "topic": "Puerperium & PPH",
+      "sourceFile": "AC OBGYN MEQ Rotate D.pdf",
+      "title": "Elderly Grand Multipara with IDA → Term PROM → Postpartum Hemorrhage (Uterine Atony)",
+      "originalPrompt": "Part 1: G5P4 GA 12 wk อายุ 39 ปี, MCV 76, RDW 18%, Hct ต่ำ → ระบุ risk 3 ข้อ & workup. Part 2: Ferritin ต่ำ, Hb typing ปกติ, มา GA 40 wk น้ำใสไหล ไม่เจ็บครรภ์ → Term PROM. Part 3: คลอด NL 6 ชม. มดลูกอยู่ระดับสะดือไม่หดตัว เลือดออกมาก → PPH management.",
+      "parts": [
+        "Part 1: Identify ≥3 ANC risk factors & initial anemia/genetic workup.",
+        "Part 2: Diagnosis and management at GA 40 weeks with clear fluid leakage.",
+        "Part 3: Step-by-step emergency management of PPH due to uterine atony."
+      ],
+      "modelAnswer": [
+        "Part 1 Risks: Advanced maternal age (39 yrs), Grand multiparity (G5P4 — high PPH risk!), Microcytic anemia (iron deficiency vs thalassemia). Workup: CBC + Iron studies (ferritin, TIBC), Hb typing/OF/DCIP (couple), 50-g GCT (AMA risk), aneuploidy screening/amniocentesis, oral iron supplementation.",
+        "Part 2 (Term PROM at 40 wks): Confirm ROM via sterile speculum (pooling, Nitrazine, ferning — avoid unnecessary PV), check fetal presentation & NST, induce labor with IV oxytocin (or PGE if unfavorable cervix) + GBS prophylaxis if indicated.",
+        "Part 3 (PPH — Uterine Atony): (1) Call for help + ABC resuscitation (2 large-bore IVs, crystalloids, type & crossmatch PRC, Foley catheter, O2); (2) Bimanual uterine massage; (3) Uterotonics: IV Oxytocin (1st-line) → Methylergonovine 0.2 mg IM (if no HTN) / Carboprost 250 µg IM (if no asthma) / Misoprostol 800–1000 µg PR + Tranexamic acid 1 g IV; (4) Inspect for retained placenta/lacerations/coagulopathy (4 Ts); (5) Refractory → Bakri balloon tamponade → B-Lynch suture / arterial ligation / Hysterectomy."
+      ],
+      "pitfalls": "Grand multiparity (P4+) is a classic risk factor for uterine atony. Always list ALL 4 Ts and stepwise escalation (massage → drugs + TXA → tamponade → surgery).",
+      "reference": "ACOG PB No. 183 (PPH); MDCU L7 & L15"
+    },
+    {
+      "id": "meq-73-rC-aph-bpp",
+      "examType": "MEQ",
+      "stationType": "Long Case",
+      "year": "MDCU 73",
+      "rotation": "Rotate C",
+      "subject": "Obstetrics",
+      "topic": "Antepartum Hemorrhage",
+      "sourceFile": "AC Ob-Gyne MEQ Rotate C MDCU73.pdf",
+      "title": "38-Year-Old at GA 32 wk with Vaginal Bleeding → Placenta Previa → Decreased FM & BPP at 35 wk",
+      "originalPrompt": "Part 1: หญิงไทยอายุ 38 ปี GA 32 wk มาด้วยเลือดออกทางช่องคลอด (ซักประวัติพร้อมเหตุผล). Part 2: Dx & Management (Placenta previa). Part 3–4: กลับมา GA 35 wk ลูกดิ้นน้อยลง ให้อ่าน NST + ผล BPP (AFI, FM, tone, breathing) แล้ววางแผนรักษา.",
+      "parts": [
+        "Part 1: Focused history questions (with rationale) for 3rd-trimester vaginal bleeding.",
+        "Part 2: Initial evaluation & expectant management of preterm placenta previa (32 wks).",
+        "Part 3: Systematic NST interpretation & BPP-guided delivery decision at 35 weeks."
+      ],
+      "modelAnswer": [
+        "Part 1 History + Rationale: Painless vs painful bleeding (previa vs abruption), amount/color/clots (hemodynamic severity), history of trauma/HTN (abruption), prior C/S or D&C (previa/accreta risk), prior US placental location, fetal movement (fetal well-being), contractions/fluid leakage (preterm labor/PROM/vasa previa).",
+        "Part 2 (Preterm Placenta Previa at 32 wks): NO DIGITAL PV! Stabilize IV access + CBC/crossmatch + TVS/TAS ultrasound to confirm previa + NST. If stable & bleeding stops: expectant management, antenatal corticosteroids (Betamethasone 12 mg IM q24h ×2), RhIg if Rh-negative, pelvic rest, plan scheduled C/S at 36+0–37+6 weeks.",
+        "Part 3 (NST & BPP at 35 wks): Read NST systematically (Baseline, Variability, Accelerations, Decelerations, Contractions → Reactive vs Non-reactive). BPP scoring: 8–10 = normal; 6 = equivocal (repeat in 24h or deliver if ≥36 wks/oligohydramnios); ≤4 = abnormal (fetal compromise → expedite delivery via C/S given placenta previa!)."
+      ],
+      "pitfalls": "Explicitly write 'NO digital vaginal exam (No PV)' in Part 2 — that is a mandatory safety point on MDCU MEQ rubrics!",
+      "reference": "MDCU L17 Placenta Previa & L11 Fetal Surveillance"
+    },
+    {
+      "id": "meq-74-rC-infertility",
+      "examType": "MEQ",
+      "stationType": "Long Case",
+      "year": "MDCU 74",
+      "rotation": "Rotate C",
+      "subject": "Gynecology",
+      "topic": "Infertility & Amenorrhea",
+      "sourceFile": "AC MEQ OB-GYN MDCU74 Rotate C.pdf",
+      "title": "Primary Infertility: Bilateral Endometriomas (3 cm & 5 cm) + Male Asthenozoospermia",
+      "originalPrompt": "หญิงไทย 33 ปี แต่งงาน 3 ปี ไม่คุมกำเนิด ปวดท้องเมนมากขึ้น 2 ปี + dyspareunia; PV: bilateral enlarged adnexa, nodular cul-de-sac; TVS: bilateral ground-glass ovarian cysts 3×3 cm & 5×5 cm; Semen analysis สามี: vol 2.5 mL, conc 50M/mL, total motility 20%, progressive motility 18% (asthenozoospermia).",
+      "parts": [
+        "Part 1: Key infertility history for BOTH wife and husband (with rationale).",
+        "Part 2: Clinical diagnosis & 2 essential initial investigations.",
+        "Part 3: Interpret TVS & semen analysis (WHO criteria) and outline definitive management."
+      ],
+      "modelAnswer": [
+        "Part 1 History: Wife — menstrual regularity (ovulation), dysmenorrhea/dyspareunia (endometriosis), PID/pelvic surgery (tubal factor), coital frequency/timing. Husband — smoking (1 pack/day ×10 yrs impairs motility!), mumps orchitis, STIs, varicocele, heat/toxin exposure, erectile/ejaculatory function.",
+        "Part 2 Diagnosis & Investigations: Primary infertility (3 years) with suspected pelvic endometriosis/bilateral endometriomas. Essential 2 investigations: (1) Transvaginal ultrasound (evaluate uterus/endometriomas) and (2) Husband's Semen Analysis (evaluate male factor; HSG for tubal patency if planning IUI).",
+        "Part 3 Interpretation & Management: Bilateral ovarian endometriomas (3 cm L, 5 cm R — 'ground-glass') + Male factor ASTHENOZOOSPERMIA (WHO normal total motility ≥40–42%, progressive ≥30–32%; here only 20%/18%). Management: Smoking cessation for husband + Assisted Reproductive Technology (**IVF / ICSI**) is preferred over expectant/IUI (avoid aggressive bilateral ovarian cystectomy before IVF if asymptomatic to preserve ovarian reserve AMH!)."
+      ],
+      "pitfalls": "Always evaluate BOTH partners! Don't miss the husband's 10-pack-year smoking history and abnormal motility (progressive 18% < 30%).",
+      "reference": "WHO Semen Analysis Manual 6th ed.; MDCU L25 Infertility 2025 & L21 Endometriosis"
+    },
+    {
+      "id": "meq-75-rD-cervix-ia2",
+      "examType": "MEQ",
+      "stationType": "Long Case",
+      "year": "MDCU 75",
+      "rotation": "Rotate D",
+      "subject": "Gynecology",
+      "topic": "Cervical Cancer Screening",
+      "sourceFile": "AC MEQ OBGYN MDCU75 Rotate D.pdf",
+      "title": "Microinvasive Cervical Cancer (FIGO 2018 Stage IA2) After Diagnostic Conization",
+      "originalPrompt": "หญิงไทยคู่ 40 ปี P3-0-0-3 คุมกำเนิด DMPA ไม่เคยตรวจคัดกรอง Pap: HSIL → Colpo/biopsy: CIN 3 → Conization: invasive SCCA, stromal invasion depth 4 mm, no LVSI, free margin. (1) Dx + FIGO 2018 stage พร้อมเหตุผล (2) Investigations เพิ่มเติม (3) แนวทางการรักษา (4) Follow up.",
+      "parts": [
+        "1. Diagnosis & FIGO 2018 Stage with exact depth criteria.",
+        "2. Pre-operative / staging investigations.",
+        "3. Definitive treatment options (given completed childbearing, P3).",
+        "4. Post-treatment surveillance schedule."
+      ],
+      "modelAnswer": [
+        "1. Diagnosis: Invasive squamous cell carcinoma of the cervix, **FIGO 2018 Stage IA2** (microinvasive carcinoma with measured stromal invasion >3 mm and ≤5 mm; here depth = 4 mm. Note: FIGO 2018 removed horizontal spread ≤7 mm from Stage IA!).",
+        "2. Investigations: Pre-op labs (CBC, BUN/Cr, LFT, anti-HIV, coagulogram, EKG), Chest X-ray (and pelvic MRI/CT if indicated).",
+        "3. Treatment (Stage IA2, no LVSI, completed childbearing): Modified radical hysterectomy (Type B / Piver Class II) + Pelvic lymphadenectomy (or SLN mapping). (Note: Simple hysterectomy + pelvic LND may also be considered per ConCerv/SHAPE criteria for low-risk IA2 without LVSI; if fertility desired → radical trachelectomy + pelvic LND; if inoperable → intracavitary brachytherapy).",
+        "4. Surveillance: History + physical/pelvic exam every 3–6 months for 2 years, every 6–12 months for years 3–5, then annually; patient education on recurrence symptoms (bleeding, leg swelling, back pain)."
+      ],
+      "pitfalls": "Know FIGO 2018 Stage IA cutoffs cold: IA1 = ≤3 mm depth; IA2 = >3 to ≤5 mm depth (horizontal dimension is NO LONGER used in FIGO 2018!).",
+      "reference": "FIGO 2018 Cervical Cancer Staging; NCCN Cervical Cancer; MDCU L30"
+    },
+    {
+      "id": "meq-76-rC-abruption",
+      "examType": "MEQ",
+      "stationType": "Long Case",
+      "year": "MDCU 76",
+      "rotation": "Rotate C",
+      "subject": "Obstetrics",
+      "topic": "Antepartum Hemorrhage",
+      "sourceFile": "MEQ ob_gyn rotate C MDCU76.pdf",
+      "title": "Traumatic Placental Abruption at 36 Weeks → Intrapartum Shock at 8 cm Dilatation",
+      "originalPrompt": "Pregnant woman GA 36 wk presented with vaginal bleeding after falling down stairs → Dx + 5 risk factors of abruptio placentae → During attempted vaginal delivery at cervix 8 cm, maternal BP drops (shock) with heavy bleeding → Management.",
+      "parts": [
+        "1. Diagnosis & 5 major risk factors for placental abruption.",
+        "2. Immediate management of maternal shock & heavy bleeding during labor at 8 cm dilation."
+      ],
+      "modelAnswer": [
+        "1. Diagnosis: Placental abruption (Abruptio placentae) secondary to blunt abdominal trauma at 36 weeks.",
+        "5 Risk Factors: (1) Hypertension / Preeclampsia (#1 most common), (2) Prior placental abruption (highest recurrence risk), (3) Abdominal trauma, (4) Smoking / Cocaine use, (5) Sudden uterine decompression (PPROM, polyhydramnios, delivery of Twin A), Advanced maternal age / Multiparity.",
+        "2. Emergency Management (Shock at 8 cm): (1) Call for help + Aggressive resuscitation (2 large-bore IVs, crystalloids, massive transfusion protocol PRC:FFP:Platelets, O2 mask, Foley catheter); (2) Check labs for DIC (CBC, fibrinogen, PT/aPTT, D-dimer, Kleihauer-Betke if Rh-neg); (3) Immediate delivery: if fetus is ALIVE & vaginal delivery is not imminent → **Emergency Cesarean Section**; if fetus is DEAD (IUFD) & mother can be stabilized → amniotomy + expedite vaginal delivery unless uncontrolled hemorrhage/DIC requires C/S; (4) Prepare for PPH (Couvelaire uterus / atony)."
+      ],
+      "pitfalls": "Always screen for DIC (fibrinogen <200 mg/dL is critical in pregnancy!) and prepare blood products early in abruption with shock.",
+      "reference": "Williams Obstetrics 26th ed., Ch. 43; MDCU L17"
+    },
+    {
+      "id": "meq-77-rA-chancroid",
+      "examType": "MEQ",
+      "stationType": "Long Case & Recall",
+      "year": "MDCU 77",
+      "rotation": "Rotate A",
+      "subject": "Gynecology",
+      "topic": "STIs, PID & Sexual Assault",
+      "sourceFile": "77A MEQ OBGYN.pdf",
+      "title": "Painful Genital Ulcer + Inguinal Lymphadenopathy (Chancroid) + IUR Recall",
+      "originalPrompt": "หญิงอายุ 40 ปี Para 0-0-0-0 มีแผลที่อวัยวะเพศ 2 วัน เจ็บแสบ ต่อมน้ำเหลืองขาหนีบโต ประวัติ one-night stand ไม่ใช้ถุงยาง ผล Gram stain: Gram-negative coccobacilli. (1) DDx 5 โรค (2) Dx & investigations (3) การรักษาและคำแนะนำพร้อม dose/route/duration.",
+      "parts": [
+        "1. 5 Differential diagnoses for genital ulcer + key distinguishing features.",
+        "2. Definitive diagnosis, STI co-testing, and exact antibiotic regimen (dose, route, duration).",
+        "3. Recall: 5 steps of Intrauterine Resuscitation (IUR) for EFM Category II–III."
+      ],
+      "modelAnswer": [
+        "1. DDx (5): (1) Chancroid (H. ducreyi — painful deep ulcer, tender suppurative bubo), (2) Genital Herpes (HSV — multiple painful shallow vesicles/ulcers), (3) Primary Syphilis (T. pallidum — single painless indurated chancre), (4) Lymphogranuloma venereum (C. trachomatis L1–L3 — transient painless ulcer + painful bubo/groove sign), (5) Granuloma inguinale / Donovanosis (painless beefy-red ulcer) or Behçet disease.",
+        "2. Diagnosis: 40-year-old female, Para 0-0-0-0, with **Chancroid (Haemophilus ducreyi)**.",
+        "Investigations: Rule out co-existing STIs — VDRL/RPR (syphilis), Anti-HIV (repeat in 3 months), HBsAg, NAAT for Gonorrhea & Chlamydia, HSV PCR if atypical.",
+        "Treatment (CDC 2021 — state exact dose/route/duration!): **Azithromycin 1 g PO single dose** OR **Ceftriaxone 250 mg IM single dose** (alt: Ciprofloxacin 500 mg PO BID ×3d or Erythromycin 500 mg PO TID ×7d). Counseling: Treat sexual partners (within past 10 days), abstain from sex until lesions completely heal, consistent condom use, follow-up in 3–7 days.",
+        "3. Recall — 5 Steps of IUR (EFM Cat II/III): (1) Maternal left lateral decubitus repositioning, (2) Stop oxytocin / uterotonics, (3) IV fluid bolus (crystalloid), (4) Maternal O2 supplementation (if hypoxic), (5) Consider tocolysis (terbutaline 0.25 mg SC) for tachysystole + PV exam (rule out cord prolapse/rapid descent)."
+      ],
+      "pitfalls": "Professors deduct marks if you omit exact drug dose/route/duration, partner treatment, or HIV/syphilis co-testing!",
+      "reference": "CDC STI Treatment Guidelines 2021; MDCU L27 p.34–36"
+    },
+    {
+      "id": "meq-77-rC-molar-torsion",
+      "examType": "MEQ",
+      "stationType": "Long Case",
+      "year": "MDCU 77",
+      "rotation": "Rotate C",
+      "subject": "Gynecology",
+      "topic": "Gestational Trophoblastic Disease",
+      "sourceFile": "AC 77C OBGYN MEQ.pdf",
+      "title": "Complete Hydatidiform Mole with Bilateral Theca Lutein Cysts → Subsequent Ovarian Torsion",
+      "originalPrompt": "Part 1: หญิงไทย 24 ปี G1P0 GA 10 wk เลือดออกทางช่องคลอด Uterus 16 wk size → DDx 3 โรค & 2 investigations. Part 2: β-hCG 125,000, TVS snowstorm + bilateral 8–10 cm multicystic ovaries → Complete mole + bilateral theca lutein cysts → Management. Part 3: 2 เดือนต่อมา β-hCG ลดลงดี แต่อยู่ดีๆ ปวดท้องซ้ายเฉียบพลัน Rebound tenderness ซ้าย, L adnexa 8 cm tender → Dx & Treatment.",
+      "parts": [
+        "Part 1: 3 DDx for size > date + bleeding at 10 wks, and 2 essential investigations.",
+        "Part 2: Complete diagnosis & full management + post-evacuation follow-up.",
+        "Part 3: Acute diagnosis 2 months later & treatment of choice."
+      ],
+      "modelAnswer": [
+        "Part 1 DDx (Size > Date at 10 wks): (1) Hydatidiform mole (molar pregnancy), (2) Multiple pregnancy, (3) Wrong dates (inaccurate LMP), (4) Pregnancy with uterine myoma or ovarian cyst. Investigations: Quantitative serum β-hCG + Transvaginal/Transabdominal Ultrasound.",
+        "Part 2 Diagnosis: Complete hydatidiform mole with bilateral theca lutein cysts. Management: Pre-op workup (CBC, LFT, BUN/Cr, TFT, CXR, type & crossmatch) → **Suction dilation & curettage** (with oxytocin after evacuation; DO NOT remove theca lutein cysts — they regress spontaneously as β-hCG falls!) → Effective contraception (COCs) → Weekly serum β-hCG until 3 consecutive normal values, then monthly for 6 months.",
+        "Part 3 Diagnosis: **Twisted left theca lutein cyst (Left ovarian torsion)**.",
+        "Treatment of Choice: **Emergency laparoscopic detorsion (untwisting)** ± cyst aspiration/decompression (ovarian-preserving surgery in a 24-year-old; only oophorectomy if clearly necrotic/non-viable)."
+      ],
+      "pitfalls": "Do NOT operate on uncomplicated theca lutein cysts during molar evacuation (they resolve spontaneously), ONLY operate if acute torsion or rupture occurs!",
+      "reference": "MDCU L33 Gestational Trophoblastic Diseases"
+    },
+    {
+      "id": "meq-78-rB-ectopic-dermoid",
+      "examType": "MEQ",
+      "stationType": "Long Case",
+      "year": "MDCU 78",
+      "rotation": "Rotate B",
+      "subject": "Gynecology",
+      "topic": "Abortion & Ectopic Pregnancy",
+      "sourceFile": "AC78 MEQ OBGYN rotate B.pdf",
+      "title": "Ruptured Left Ectopic Pregnancy with Hypovolemic Shock (Plus Dermoid Torsion Case)",
+      "originalPrompt": "หญิงไทยคู่ 28 ปี ปวดท้องน้อยข้างซ้าย 2 ชม. เลือดออกทางช่องคลอด ขาดประจำเดือน 6 wk เคยเป็น PID, UPT positive, TVS: left adnexal mass + free fluid in cul-de-sac. ระหว่างตรวจ BP drop 90/60, PR 120/min (เบา) → Management.",
+      "parts": [
+        "1. 3 Differential diagnoses & initial investigations.",
+        "2. Definitive diagnosis once BP drops to 90/60, PR 120 with cul-de-sac free fluid.",
+        "3. Immediate emergency resuscitation and surgical management."
+      ],
+      "modelAnswer": [
+        "1. DDx: (1) Ectopic pregnancy (highest priority — missed period + pain + prior PID), (2) Threatened/incomplete abortion, (3) Ruptured hemorrhagic corpus luteum cyst / ovarian torsion / acute PID. Initial investigations: Urine pregnancy test (UPT), Quantitative serum β-hCG, Transvaginal ultrasound, CBC, Blood group & Rh, type & crossmatch.",
+        "2. Diagnosis: **Ruptured left tubal ectopic pregnancy with hemoperitoneum and hypovolemic shock**.",
+        "3. Emergency Management: (1) Immediate ABC resuscitation — NPO, 2 large-bore IV lines, rapid crystalloid infusion, crossmatch & transfuse PRC as needed, O2, Foley catheter; (2) **Emergency surgical intervention (Exploratory laparotomy or emergency laparoscopy if rapid/experienced)** → **Left salpingectomy** (preferred over salpingostomy in ruptured/unstable cases to achieve rapid hemostasis); (3) Send tissue for pathology; (4) Administer RhIg if Rh-negative; (5) Counsel on ~10–15% recurrence risk in future pregnancies (early TVS at 5–6 wks)."
+      ],
+      "pitfalls": "Hemodynamic instability (BP 90/60, PR 120) = ABSOLUTE contraindication to methotrexate! Must immediately resuscitate and proceed to surgery.",
+      "reference": "ACOG PB No. 193; MDCU L8 Abortion & Ectopic Pregnancy"
+    },
+    {
+      "id": "meq-78-rD-pprom-toa",
+      "examType": "MEQ",
+      "stationType": "Long Case",
+      "year": "MDCU 78",
+      "rotation": "Rotate D",
+      "subject": "Obstetrics",
+      "topic": "Preterm Labor & PPROM",
+      "sourceFile": "AC MEQ OBGYN Rotate D.pdf",
+      "title": "PPROM at 30 Weeks Complicated by Chorioamnionitis (Plus Bilateral TOA Case)",
+      "originalPrompt": "ข้อ 2: หญิงตั้งครรภ์ GA 30 wk น้ำใสไหลออกจากช่องคลอด → (2.1) ซักประวัติ PE Lab (2.2) ยืนยันน้ำคร่ำจริง → Management (2.3) ต่อมามีไข้สูง น้ำคร่ำมีกลิ่นเหม็น → Management. (ข้อ 3: ปวดท้องน้อย 2 วัน ไข้สูง ตกขาว mucopurulent อาเจียน USG เจอก้อน adnexa 2 ข้าง → Bilateral TOA).",
+      "parts": [
+        "Part 1: Initial PE & diagnostic confirmation for suspected PPROM at 30 weeks (critical safety rule!).",
+        "Part 2: Expectant management protocol for uncomplicated PPROM at 30 weeks.",
+        "Part 3: Management once maternal fever and foul-smelling amniotic fluid develop (Chorioamnionitis)."
+      ],
+      "modelAnswer": [
+        "Part 1: **Sterile speculum examination ONLY (NO digital PV!)** → Confirm ROM by Pooling in posterior fornix, Nitrazine test (turns blue, pH >6.5), and Fern test (arborization). Also do Transabdominal US (AFI, fetal presentation, EFW), NST, CBC, UA, GBS swab.",
+        "Part 2 (Uncomplicated PPROM at 30 wks): Admit for expectant management + (1) **Antenatal corticosteroids** (Betamethasone 12 mg IM q24h ×2 or Dexamethasone 6 mg IM q12h ×4), (2) **Latency antibiotics** (IV Ampicillin 2 g q6h + Erythromycin 250 mg q6h ×48h, then PO Amoxicillin + Erythromycin ×5d; or Azithromycin 1 g PO ×1), (3) **MgSO4 for fetal neuroprotection** if imminent birth <32 wks, (4) Daily maternal V/S & fetal surveillance (NST/BPP).",
+        "Part 3 (Chorioamnionitis develops): Chorioamnionitis is an **ABSOLUTE indication for delivery regardless of GA**! Start broad-spectrum IV antibiotics immediately (**IV Ampicillin 2 g q6h + IV Gentamicin 5 mg/kg q24h**; add Clindamycin or Metronidazole if C/S) + Antipyretics + **Expedite delivery** (induction of labor for vaginal delivery preferred unless obstetric indication for C/S) + Notify NICU."
+      ],
+      "pitfalls": "Do NOT give tocolysis once chorioamnionitis is diagnosed, and NEVER delay delivery in chorioamnionitis!",
+      "reference": "ACOG PB No. 217 (PROM) & CO No. 712 (Intraamniotic Infection); MDCU L9.2"
+    },
+    {
+      "id": "osce-69-r1-pudendal-pack",
+      "examType": "OSCE",
+      "stationType": "Manikin Procedure",
+      "year": "MDCU 69",
+      "rotation": "Rotate 1",
+      "subject": "Obstetrics",
+      "topic": "Labor & Dystocia",
+      "sourceFile": "Ac ObGyn OSCE Rotate1-59.pdf",
+      "title": "Pudendal Nerve Block & Vaginal Packing After Cervical Biopsy Bleeding",
+      "originalPrompt": "ฐาน 1: Pudendal nerve block — เลือกความเข้มข้นยาชา (10%, 5%, 1%, 0.1% xylocaine), แสดงวิธีทำ (70%), ทดสอบยาชาออกฤทธิ์ (20%), ข้อห้าม (10%). ฐาน 9: แสดงวิธีทำ Vaginal packing หลัง cervical biopsy เลือดไม่หยุด + คำแนะนำดูแลตนเอง.",
+      "parts": [
+        "1. Pudendal Nerve Block: Drug selection, anatomical landmark, aspiration safety step, testing block efficacy, and contraindications.",
+        "2. Vaginal Packing: Step-by-step packing technique and post-procedure discharge instructions."
+      ],
+      "modelAnswer": [
+        "Pudendal Nerve Block Drug: Select **1% Xylocaine (lidocaine) WITHOUT adrenaline**, 10 mL per side (total 20 mL; max 4.5 mg/kg).",
+        "Landmark & Technique: Use Iowa trumpet guide → palpate **ischial spine** transvaginally → advance needle ~1 cm through **sacrospinous ligament** just medial/posterior to ischial spine → **ASPIRATE FIRST** (avoid pudendal vessels!) → inject 3 mL, advance slightly, aspirate, inject 7 mL; repeat on opposite side.",
+        "Test Efficacy: Pinprick test on perineum/labia + check loss of anal wink reflex. Contraindications: Lidocaine allergy, local infection/abscess, coagulopathy, patient refusal.",
+        "Vaginal Packing: Speculum visualization → pack sterile gauze strip tightly starting from posterior/lateral fornices distally in accordion layers → leave tail visible at introitus → document exact number of packs! Post-care: Remove pack within 24 hours (risk of toxic shock syndrome/infection), check ability to void (Foley if urinary retention), return immediately if heavy bleeding, fever, or foul discharge."
+      ],
+      "pitfalls": "Classic trap: choosing the wrong Xylocaine concentration (MUST pick 1%, not 10% or 0.1%!) and forgetting to aspirate before injecting!",
+      "reference": "MDCU OB-GYN OSCE Clinical Skills Checklist"
+    },
+    {
+      "id": "osce-70-r4-asherman-tr",
+      "examType": "OSCE",
+      "stationType": "History Taking & Counseling",
+      "year": "MDCU 70",
+      "rotation": "Rotate 4",
+      "subject": "Gynecology",
+      "topic": "Infertility & Amenorrhea",
+      "sourceFile": "Ac OSCE ObGyn rotate4 MDCU70.pdf",
+      "title": "History Taking: Secondary Amenorrhea (Asherman Syndrome) + Tubal Resection (TR) Informed Consent",
+      "originalPrompt": "ฐาน 1: หญิงอายุ 35 ปี มาตรวจภายใน ซักประวัติอาการทั้งหมด (เฉลย Asherman syndrome เคยขูดมดลูกมาก่อน) + ส่งตรวจเพิ่มเติม. ฐาน 3: Informed consent ทำหมันหญิง (TR) อย่าลืมให้คนไข้เซ็นก่อนจบฐาน!",
+      "parts": [
+        "1. Systematic 4-Compartment History for Secondary Amenorrhea (Asherman Syndrome) + Diagnostic Test.",
+        "2. Informed Consent Checklist for Female Sterilization (Tubal Resection / TR)."
+      ],
+      "modelAnswer": [
+        "4-Compartment Amenorrhea History: First ALWAYS rule out **Pregnancy**! Then Compartment I (Uterus: prior D&C/curettage, postpartum infection → Asherman!), Compartment II (Ovary: hot flashes, chemo/radiation), Compartment III (Pituitary: galactorrhea, headache, visual field loss, Sheehan postpartum hemorrhage), Compartment IV (Hypothalamus/Thyroid/PCOS: weight loss, stress, exercise, heat/cold intolerance, acne/hirsutism).",
+        "Diagnosis & Investigation: **Asherman syndrome (intrauterine synechiae)**. Gold-standard investigation: **Hysteroscopy** (also HSG or saline infusion sonography / TVS).",
+        "TR Informed Consent Checklist: (1) Confirm voluntariness, parity, family completion, partner discussion; (2) Explain procedure (mini-laparotomy/laparoscopic tubal ligation/resection), permanence (irreversible — discuss reversible LARC alternatives like IUD/implant!), failure rate (~0.5%) & **ectopic pregnancy risk** if pregnancy occurs; (3) Surgical/anesthetic risks (bleeding, infection, organ injury); (4) Post-op wound care & no protection against STIs; (5) **Ask for questions and obtain patient signature before leaving the station!**"
+      ],
+      "pitfalls": "In Asherman stations, the patient won't volunteer her prior D&C unless you specifically ask about prior curettage/uterine procedures! In TR consent, forgetting the signature costs easy points.",
+      "reference": "MDCU L19 Amenorrhea & L24 Family Planning"
+    },
+    {
+      "id": "osce-71-72-breech-fb",
+      "examType": "OSCE",
+      "stationType": "Manikin Procedure",
+      "year": "MDCU 71",
+      "rotation": "Rotate 2 (71–72)",
+      "subject": "Obstetrics",
+      "topic": "Labor & Dystocia",
+      "sourceFile": "(new) OSCE OBGYN 71-72.pdf",
+      "title": "Assisted Breech Delivery (Manikin) & Retained Vaginal Foreign Body Removal",
+      "originalPrompt": "Manikin 1: Breech Assistance (Pudendal nerve block แล้ว, ทำจนคลอดแขน ไหล่ หัว Mauriceau). Manikin 2: PV + Remove foreign body (มาด้วยตกขาวมีกลิ่นเหม็น เจอหนังยาง/ถุงยาง/ก๊อซที่ posterior fornix).",
+      "parts": [
+        "1. Assisted Breech Delivery step-by-step checklist (Hands-off until umbilicus → Arms → Mauriceau-Smellie-Veit).",
+        "2. Speculum PV + Foreign Body Removal + Post-removal advice."
+      ],
+      "modelAnswer": [
+        "Assisted Breech Delivery: (1) **Hands-off** until buttocks and trunk deliver spontaneously to the **umbilicus** (pull down a gentle loop of cord to avoid traction); (2) Wrap baby in warm towel, grasp **bony pelvis** (thumbs on sacrum, fingers on iliac crests — NEVER squeeze abdomen/liver!); (3) Gentle downward traction keeping back anterior until inferior angle of scapula visible; (4) Deliver arms (**Løvset maneuver** or **Classical/Pinard** sweep across chest); (5) Deliver aftercoming head via **Mauriceau-Smellie-Veit maneuver** (middle finger on maxilla/malar eminence to flex head, assistant gives suprapubic pressure, NO traction on neck!).",
+        "Foreign Body Removal: Introduce self, explain PV, put on gloves, inspect external genitalia, insert appropriate-sized speculum gently → visualize posterior fornix → identify retained foreign body (rubber band/condom/gauze) + malodorous discharge → collect wet mount/KOH swab → gently grasp and remove FB with sponge/ring forceps → inspect mucosa for laceration/ulcer → show/inform patient, reassure, advise hygiene & return if fever/pain/persistent discharge."
+      ],
+      "pitfalls": "In Breech: NEVER pull before the umbilicus delivers and NEVER grip the fetal abdomen! In FB removal: ALWAYS check the posterior fornix carefully through the starch/discharge!",
+      "reference": "Williams Obstetrics 26th ed., Ch. 28; MDCU OSCE Manikin Guide"
+    },
+    {
+      "id": "osce-72-rD-thalassemia-ca",
+      "examType": "OSCE",
+      "stationType": "Counseling & Written",
+      "year": "MDCU 72",
+      "rotation": "Rotate D",
+      "subject": "Obstetrics",
+      "topic": "Medical Complications in Pregnancy",
+      "sourceFile": "AC OBGYN OSCE Rotate D.pdf",
+      "title": "Couple Thalassemia Counseling (HbE Trait × β-Thal Trait) + Cervical Cancer Stage IIIB Station",
+      "originalPrompt": "Counseling: G1P0 GA 16 wk ภรรยาเป็น HbE trait สามีเป็น β-thal trait (β0/β). รูป lesion: cauliflower mass ที่ cervix, parametrium หนา 2 ข้าง ข้างขวาชิด pelvic side wall → 1 diagnostic step, Clinical Dx, Further workup.",
+      "parts": [
+        "1. Structured Thalassemia Genetic Counseling (25% risk, PND options at 16 wks, prognosis, next pregnancy).",
+        "2. Cervical Cancer Stage IIIB: Single diagnostic test, FIGO Stage, and baseline staging workup."
+      ],
+      "modelAnswer": [
+        "Thalassemia Counseling (HbE × β0-thal trait at GA 16 wks): (1) Introduce self, use patient's name, check understanding, simple language; (2) Explain autosomal recessive risk: **25% chance of β-thalassemia/HbE disease** (variable mild-to-severe anemia, may need lifelong transfusions/iron chelation), 25% β-thal trait, 25% HbE trait, 25% normal; (3) Prenatal diagnosis at **16 weeks**: offer **Amniocentesis** (16–20 wks; miscarriage risk ~0.3–0.5%, takes 2–3 wks for DNA result; CVS was for 11–14 wks, cordocentesis 18–22 wks); (4) Discuss options if affected (continue with multidisciplinary care vs legal medical termination); (5) Counsel same 25% risk in EVERY future pregnancy; ask if she has questions.",
+        "Cervical Cancer Station: (1) Single most important diagnostic step = **Direct cervical punch biopsy**; (2) Clinical Diagnosis = **Cervical cancer, FIGO Stage IIIB** (parametrial extension to the right pelvic sidewall); (3) Further workup = CBC, BUN/Cr (check hydronephrosis!), LFT, anti-HIV, CXR, pelvic MRI/CT or IVP/renal US, cystoscopy/proctoscopy if bladder/rectal symptoms."
+      ],
+      "pitfalls": "At 16 weeks, offer AMNIOCENTESIS (not CVS, which is 11–14 wks). For Stage IIIB cervix, NEVER answer Pap smear — direct punch biopsy is required!",
+      "reference": "MDCU L15 Thalassemia & L30 Cervical Cancer"
+    },
+    {
+      "id": "osce-73-rC-shoulder-iud",
+      "examType": "OSCE",
+      "stationType": "Manikin Procedure",
+      "year": "MDCU 73",
+      "rotation": "Rotate C",
+      "subject": "Obstetrics",
+      "topic": "Labor & Dystocia",
+      "sourceFile": "AC Ob-Gyne OSCE Rotate C MDCU73 .pdf",
+      "title": "Shoulder Dystocia Manikin (HELPERR) & Copper IUD Insertion (Manikin)",
+      "originalPrompt": "ฐาน 10: Shoulder dystocia — ศีรษะคลอดแล้ว ติดไหล่ สวนปัสสาวะแล้ว แสดงวิธีช่วยเหลือ. ฐาน 4: แสดงวิธีใส่ IUD (ห้ามตัดสายจริง!).",
+      "parts": [
+        "1. Shoulder Dystocia Manikin Checklist (exact sequence + forbidden actions).",
+        "2. Copper IUD Insertion Manikin Checklist (uterine sounding, loading, depth, string trimming)."
+      ],
+      "modelAnswer": [
+        "Shoulder Dystocia (HELPERR): (1) **CALL FOR HELP** (OB, anesthesia, pediatrics) + note delivery time of head + tell mother STOP pushing; (2) **Evaluate for episiotomy** (if needed for internal maneuver space); (3) **Legs — McRoberts maneuver** (hyperflex maternal thighs onto abdomen); (4) **Suprapubic Pressure** (Rubin I — downward/oblique behind anterior shoulder; **NEVER fundal pressure!**); (5) **Enter maneuvers** (Rubin II → Woods corkscrew); (6) **Remove posterior arm** (flex elbow, sweep forearm across chest); (7) **Roll onto all fours** (Gaskin maneuver); (8) After delivery: check newborn for clavicle fracture/Erb palsy and mother for PPH/lacerations.",
+        "IUD Insertion: (1) Bimanual exam (check uterine size/position: AV vs RV); (2) Speculum + antiseptic prep of cervix; (3) Grasp anterior lip of cervix with **tenaculum** (gentle traction to straighten uterine axis); (4) **Uterine sound** (measure cavity depth, normal 6–9 cm); (5) Set blue flange on IUD inserter to sounded depth → insert gently to fundus → release arms & withdraw inserter; (6) Verbally state cutting strings to **2–3 cm** from external os (**DO NOT cut the manikin's string!**); (7) Remove tenaculum (check hemostasis) & speculum; give post-insertion warning signs (PAINS)."
+      ],
+      "pitfalls": "Forgetting 'CALL FOR HELP' in Shoulder Dystocia loses major marks! In IUD manikin, always do bimanual exam & uterine sounding first and NEVER cut the actual string on the exam model!",
+      "reference": "ACOG PB No. 178; MDCU L24 & OSCE Checklists"
+    },
+    {
+      "id": "osce-74-rA-mrp-ocp",
+      "examType": "OSCE",
+      "stationType": "Manikin & Counseling",
+      "year": "MDCU 74",
+      "rotation": "Rotate A",
+      "subject": "Obstetrics",
+      "topic": "Puerperium & PPH",
+      "sourceFile": "AC OSCE Obstetrics-Gynecology MDCU 74 Rotation A.pdf",
+      "title": "Manual Removal of Placenta (Retained >30 min) + 21-Pill COC Counseling",
+      "originalPrompt": "ฐาน 3 (Manikin): รกไม่คลอดหลัง 30 นาที V/S ปกติ แสดงวิธี Manual removal of placenta. ฐาน 7 (SP): ให้คำปรึกษาการใช้ยาคุม 21 เม็ด (CPA/EE).",
+      "parts": [
+        "1. Manual Removal of Placenta (MRP) step-by-step checklist.",
+        "2. 21-Pill COC Counseling checklist (contraindications, how to start, missed pills, side effects)."
+      ],
+      "modelAnswer": [
+        "Manual Removal of Placenta (>30 min): (1) Confirm IV line, analgesia/anesthesia, prophylactic antibiotics (Ampicillin/Cefazolin), empty bladder (straight catheter — beware trick retained Foley!); (2) One hand holds umbilical cord taut (or supports uterine fundus abdominally!); (3) Form cone-shaped hand ('accoucheur hand'), follow umbilical cord into uterus up to **placental edge**; (4) Use ulnar border of fingers in a gentle sawing/sweeping motion to separate placenta from uterine wall in the cleavage plane (if no plane → suspect placenta accreta and STOP!); (5) Grasp separated placenta and withdraw while abdominal hand stabilizes fundus; (6) Inspect placenta/membranes for completeness + give IV oxytocin + uterine massage.",
+        "21-Pill COC Counseling: (1) Screen WHO MEC contraindications (migraine with aura, DVT/PE, smoking ≥15/d & age ≥35, HTN, breast cancer, liver disease, pregnancy); (2) How to take: Start Day 1–5 of menses (1 pill daily at same time for 21 days → **7-day pill-free break** → start new pack on Day 8); (3) Missed pill rule: 1 pill missed → take ASAP, continue; ≥2 pills missed → take 1 ASAP + backup 7 days (+ EC if Week 1; skip 7-day break if Week 3); (4) Side effects (spotting, nausea, breast tenderness) & warning signs (**ACHES**); (5) Remind NO STI protection (use condoms)."
+      ],
+      "pitfalls": "In MRP, ALWAYS stabilize the fundus with your external abdominal hand to prevent uterine inversion/perforation!",
+      "reference": "Williams Obstetrics 26th ed., Ch. 41; CDC SPR; MDCU L24"
+    },
+    {
+      "id": "osce-75-rD-ec-fc",
+      "examType": "OSCE",
+      "stationType": "Counseling & Manikin",
+      "year": "MDCU 75",
+      "rotation": "Rotate D",
+      "subject": "Gynecology",
+      "topic": "Family Planning & Menopause",
+      "sourceFile": "AC OSCE OBGYN MDCU75 Rotate D.pdf",
+      "title": "Emergency Contraception Counseling + Fractional Curettage (F&C) Manikin",
+      "originalPrompt": "Advice 1: หญิงไทย 29 ปี มีประจำเดือนมา 4 วันก่อน มีเพศสัมพันธ์ไม่ป้องกันเมื่อคืน มาขอคำปรึกษาเรื่องยาคุมฉุกเฉิน. Manikin 1: Fractional and curettage (F&C).",
+      "parts": [
+        "1. Emergency Contraception Counseling (timing, options, efficacy, STI check, transition to ongoing contraception).",
+        "2. Fractional Curettage (F&C) Manikin exact sequence."
+      ],
+      "modelAnswer": [
+        "Emergency Contraception Counseling: (1) Take focused history (LMP — Day 4 of menses = very low pregnancy risk, but still counsel fully!, timing of intercourse <72h/120h, consensual vs assault, contraindications); (2) Options: **Copper IUD** (most effective >99%, within 5 days), **Ulipristal 30 mg PO** (within 5 days), **Levonorgestrel 1.5 mg PO** single dose (or 0.75 mg q12h ×2, within 72–120h); (3) Explain side effects (nausea — repeat dose if vomit within 2–3h; menstrual irregularity; do UPT if period >1 week late); (4) Offer STI screening & transition to reliable **ongoing contraception** (COCs, implant, IUD).",
+        "Fractional Curettage (F&C) Sequence: (1) Empty bladder, bimanual exam (size/position of uterus); (2) Speculum + prep + tenaculum on anterior cervical lip; (3) **ENDOCERVICAL CURETTAGE (ECC) FIRST** (place in labeled Bottle #1 — BEFORE sounding/dilation!); (4) **Uterine sounding** (note depth in cm); (5) Serial **cervical dilation** (Hegar dilators); (6) **Endometrial curettage** systematically clockwise (12→3→6→9) until 'uterine cry' (gritty feel) → place in labeled Bottle #2; (7) Remove tenaculum, check bleeding, remove speculum."
+      ],
+      "pitfalls": "In F&C, performing uterine sounding BEFORE endocervical curettage (ECC) is an automatic major deduction!",
+      "reference": "MDCU L24 Family Planning & L31 Endometrium"
+    },
+    {
+      "id": "osce-76-rC-efm-labor",
+      "examType": "OSCE",
+      "stationType": "Written / Tracing",
+      "year": "MDCU 76",
+      "rotation": "Rotate C",
+      "subject": "Obstetrics",
+      "topic": "Fetal Surveillance & Genetics",
+      "sourceFile": "OSCE obgyn rotate C MDCU76.pdf",
+      "title": "EFM Category II (Recurrent Variable Decelerations) + Labor Record Interpretation",
+      "originalPrompt": "ฐาน 3: EFM Cat II recurrent variable decelerations → Interpret & Management. ฐาน 4: Labor record → Protracted active phase dilatation + Prolonged 2nd stage → Probable causes & Management at 2:00 AM.",
+      "parts": [
+        "1. Systematic EFM Reading (DR C BRAVADO) + Management of Recurrent Variable Decelerations.",
+        "2. Labor Record Diagnosis, 3 Ps Etiology, and Decision at Prolonged Second Stage."
+      ],
+      "modelAnswer": [
+        "EFM Interpretation: State (1) Baseline FHR (110–160 bpm), (2) Baseline variability (moderate 6–25 bpm), (3) Accelerations (present/absent), (4) Decelerations (**Recurrent variable decelerations** = abrupt drop ≥15 bpm for ≥15 sec, caused by **umbilical cord compression**), (5) Uterine contractions, (6) Overall category = **Category II**.",
+        "Management of Recurrent Variable Decelerations: (1) **PV exam** (rule out umbilical cord prolapse & check dilation/descent!), (2) Maternal repositioning (left/right lateral), (3) Stop oxytocin if running, (4) IV fluid bolus, (5) O2 if indicated, (6) Amnioinfusion if persistent severe variable decelerations, (7) Continuous EFM monitoring (expedite delivery if progresses to Cat III).",
+        "Labor Record: Identify abnormalities (**Protracted active-phase dilatation** <1.2 cm/hr nullipara or <1.5 cm/hr multipara; **Prolonged 2nd stage** >2h nullipara / >3h with epidural). Causes (3 Ps): Hypotonic uterine contractions (Power), Fetal malposition/OP/macrosomia (Passenger), CPD (Passage). Management at 2:00 AM: Assess 3 Ps → if adequate pelvis, engaged head (station ≥+2), known position → Operative vaginal delivery (Vacuum/Forceps); if CPD, unengaged, or failed operative attempt → **Cesarean delivery**."
+      ],
+      "pitfalls": "Always include PV exam in variable deceleration management to rule out cord prolapse! On Labor Record stations, list ALL abnormal phases present.",
+      "reference": "ACOG PB No. 106 (Intrapartum FHR Monitoring); MDCU L5 Dystocia"
+    },
+    {
+      "id": "osce-77-rA-anc-candida",
+      "examType": "OSCE",
+      "stationType": "Written / Image",
+      "year": "MDCU 77",
+      "rotation": "Rotate A",
+      "subject": "Obstetrics",
+      "topic": "Antenatal Care & Normal Pregnancy",
+      "sourceFile": "77A OSCE OBGYN.pdf",
+      "title": "High-Risk ANC Sheet Problem List (12+ Risks) & Wet Smear Candidiasis Station",
+      "originalPrompt": "ฐาน 7: ให้กองใบ ANC + USG เขียน problem list ให้ครบ (Elderly gravidarum, HBsAg+, Placenta previa totalis, Asymmetrical IUGR, Short stature 130 cm, BMI 31, Asthma, FH DM, Hx stillbirth, Hx macrosomia, Late ANC, Poor weight gain). ฐาน 9: รูป wet smear Candida → บรรยาย Dx & รักษา.",
+      "parts": [
+        "1. High-Speed ANC Problem List Scanning Checklist (never miss hidden risks in 5 minutes!).",
+        "2. Candidiasis Wet Smear Description, Diagnosis & Exact Prescription."
+      ],
+      "modelAnswer": [
+        "5-Minute ANC Scanning Checklist (scan in this exact order!): (1) **Age** (<18 or ≥35 = AMA/Elderly gravidarum); (2) **Height & BMI** (<145 cm = short stature/CPD risk; BMI <18.5 or ≥25/30); (3) **Past OB History** (prior C/S, abortion, stillbirth, macrosomia ≥4000g, PPH, preterm, preeclampsia); (4) **Medical & Family Hx** (DM, HTN, asthma, thyroid, FH DM/HTN); (5) **ANC Timing & Weight Gain** (late ANC >12 wks, poor/excessive weight gain, BP ≥140/90, proteinuria/glucosuria); (6) **Labs** (Hb <11/<10.5, MCV <80, OF/DCIP+, HBsAg+, HIV+, VDRL+, 50-g GCT ≥140); (7) **Ultrasound** (placenta previa, FGR/EFW <10th percentile, AFI <5 or >25, malpresentation).",
+        "Candidiasis Station: (1) Wet smear/KOH description = **Budding yeast cells with pseudohyphae** (+ squamous epithelial cells); (2) Diagnosis = **Vulvovaginal candidiasis**; (3) Treatment (write complete prescription!) = **Clotrimazole 500 mg vaginal suppository single dose** (or 100 mg PV HS ×7 days, or **Fluconazole 150 mg PO single dose** if non-pregnant) + Advice (keep perineum dry, wear cotton underwear, avoid douching, screen for DM/HIV if recurrent ≥4×/yr)."
+      ],
+      "pitfalls": "ANC stations have 10–15 buried problems across 5–6 pages — scan systematically by category instead of reading every word linearly!",
+      "reference": "MDCU L2 ANC Sheet Reading & L27 Leukorrhea 2025"
+    },
+    {
+      "id": "osce-78-rA-D-mva-cs",
+      "examType": "OSCE",
+      "stationType": "Manikin & Counseling",
+      "year": "MDCU 78",
+      "rotation": "Rotate A–D",
+      "subject": "Obstetrics",
+      "topic": "Antenatal Care & Normal Pregnancy",
+      "sourceFile": "AC78 OSCE OBGYN rotate A.pdf & AC78 OSCE OBGYN rotate D.pdf",
+      "title": "100-g OGTT Counseling (Rot A) + Low Transverse C/S Informed Consent for Transverse Lie (Rot D)",
+      "originalPrompt": "Rot A: Counseling 100-g OGTT หลัง 50-g GCT ผิดปกติ (กิน high-carb 3 วัน, NPO เช้าวันตรวจ, เจาะเลือด 4 ครั้ง). Rot D: หญิง 32 ปี เจ็บครรภ์ USG ทารก transverse lie → Inform consent low transverse C/S with low midline skin incision.",
+      "parts": [
+        "1. 100-g 3-Hour OGTT Preparation & Counseling Checklist.",
+        "2. Cesarean Delivery (Low Midline Skin + Low Transverse Uterine Incision) Informed Consent Checklist."
+      ],
+      "modelAnswer": [
+        "100-g OGTT Counseling: (1) Explain why needed (screening 50-g GCT was elevated; 100-g OGTT is the confirmatory diagnostic test for GDM); (2) **Preparation**: Eat unrestricted/high-carbohydrate diet (≥150 g carbs/day) for **3 days** before test + **fast (NPO) 8–14 hours** overnight before test; (3) **Procedure**: 4 blood draws — Fasting, then drink 100-g glucose solution, then 1-hr, 2-hr, and 3-hr post-load (stay seated, no smoking/eating during test); (4) Explain next steps if diagnosed GDM (diet/exercise, SMBG, insulin if needed) & ask for questions + patient agreement.",
+        "C/S Informed Consent (Transverse Lie): (1) Indication: **Transverse lie in labor** — explicitly state vaginal delivery is NOT possible/safe ('no alternative route'); (2) Incisions: **Low midline vertical skin incision** + **Low transverse uterine incision** (explains future VBAC/TOLAC eligibility vs classical); (3) Risks/Complications: Anesthetic risks, hemorrhage (may require blood transfusion or rarely emergency hysterectomy if uncontrolled), infection (wound/endometritis), injury to adjacent organs (bladder, bowel, ureter), VTE, fetal laceration/transient tachypnea of newborn, small risk of maternal mortality; (4) Confirm understanding, invite questions, and obtain signature."
+      ],
+      "pitfalls": "For 100-g OGTT, students often forget the '3 days of high-carb diet' BEFORE overnight fasting! For C/S consent, clearly distinguish the SKIN incision (low midline) from the UTERINE incision (low transverse).",
+      "reference": "MDCU L16 GDM & OB-GYN OSCE Counseling Rubrics"
+    }
+  ]
+}
