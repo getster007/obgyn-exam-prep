@@ -3,85 +3,9 @@
 
   const LEGACY_STORAGE_KEY = 'mdcu_obgyn_prep_v1';
   const IMPORTED_KEY = 'mdcu_obgyn_imported_qs_v1';
-  const PROFILES_KEY = 'mdcu_obgyn_profiles_v1';
-  const ACTIVE_PROFILE_KEY = 'mdcu_obgyn_active_profile_v1';
-  const OWNER_PIN_KEY = 'mdcu_obgyn_owner_pin_v1';
-
-  function verifyOwnerAccess() {
-    const savedPin = localStorage.getItem(OWNER_PIN_KEY);
-    if (!savedPin) {
-      const newPin = prompt('Set an Owner PIN/passcode so only you can add or delete study profiles:');
-      if (!newPin || !newPin.trim()) return false;
-      localStorage.setItem(OWNER_PIN_KEY, newPin.trim());
-      return true;
-    }
-    const entered = prompt('Enter your Owner PIN to manage study profiles:');
-    if (entered === null) return false;
-    if (entered.trim() !== savedPin) {
-      alert('Incorrect Owner PIN.');
-      return false;
-    }
-    return true;
-  }
-
-  let profiles = [{ id: 'default', name: 'My Profile (Default)' }];
-  let activeProfileId = 'default';
 
   function getProgressStorageKey() {
-    return activeProfileId === 'default'
-      ? LEGACY_STORAGE_KEY
-      : `mdcu_obgyn_prep_profile_${activeProfileId}_v1`;
-  }
-
-  function loadProfiles() {
-    try {
-      const raw = localStorage.getItem(PROFILES_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed) && parsed.length > 0) profiles = parsed;
-      }
-      const savedActive = localStorage.getItem(ACTIVE_PROFILE_KEY);
-      if (savedActive && profiles.some(p => p.id === savedActive)) {
-        activeProfileId = savedActive;
-      }
-    } catch (e) {
-      console.warn('Could not load profiles:', e);
-    }
-  }
-
-  function saveProfiles() {
-    try {
-      localStorage.setItem(PROFILES_KEY, JSON.stringify(profiles));
-      localStorage.setItem(ACTIVE_PROFILE_KEY, activeProfileId);
-    } catch (e) {
-      console.warn('Could not save profiles:', e);
-    }
-  }
-
-  function renderProfileSelectors() {
-    const html = profiles.map(p => `<option value="${esc(p.id)}" ${p.id === activeProfileId ? 'selected' : ''}>${esc(p.name)}</option>`).join('');
-    ['profile-select', 'mobile-profile-select'].forEach(id => {
-      const sel = document.getElementById(id);
-      if (sel) sel.innerHTML = html;
-    });
-    const delBtn = document.getElementById('profile-del-btn');
-    if (delBtn) delBtn.disabled = (activeProfileId === 'default');
-  }
-
-  function switchProfile(newId) {
-    if (!profiles.some(p => p.id === newId)) return;
-    activeProfileId = newId;
-    saveProfiles();
-    state.progress = { answers: {}, mistakes: {}, meqOsceStatus: {}, recentTopics: [] };
-    loadStorage();
-    renderProfileSelectors();
-    rebuildMcqQueue(false);
-    renderDashboard();
-    if (state.activeView === 'mcq') renderMcq();
-    if (state.activeView === 'mistakes') renderMistakes();
-    if (state.activeView === 'meqosce') renderMeqOsce();
-    if (window.OBGYNFlashcards?.onProfileChange) window.OBGYNFlashcards.onProfileChange();
-    if (window.OBGYNCases?.onProfileChange) window.OBGYNCases.onProfileChange();
+    return LEGACY_STORAGE_KEY;
   }
 
   const state = {
@@ -1667,44 +1591,18 @@
       rebuildMcqQueue(false);
       switchView('mcq');
     });
-    // Study Profile Switcher (isolated per-user localStorage namespaces)
-    ['profile-select', 'mobile-profile-select'].forEach(id => {
-      document.getElementById(id)?.addEventListener('change', e => switchProfile(e.target.value));
-    });
-    document.getElementById('profile-add-btn')?.addEventListener('click', () => {
-      if (!verifyOwnerAccess()) return;
-      const name = prompt('Enter a name for the new study profile (e.g., Friend Name):');
-      if (!name || !name.trim()) return;
-      const clean = name.trim().slice(0, 28);
-      const id = 'u_' + clean.toLowerCase().replace(/[^a-z0-9]+/g, '_').slice(0, 16) + '_' + Date.now().toString(36).slice(-4);
-      profiles.push({ id, name: clean });
-      switchProfile(id);
-    });
-    document.getElementById('profile-del-btn')?.addEventListener('click', () => {
-      if (activeProfileId === 'default') return;
-      if (!verifyOwnerAccess()) return;
-      const target = profiles.find(p => p.id === activeProfileId);
-      if (!target || !confirm(`Delete study profile "${target.name}" and its saved progress?`)) return;
-      localStorage.removeItem(`mdcu_obgyn_prep_profile_${activeProfileId}_v1`);
-      localStorage.removeItem(`mdcu_obgyn_fc_${activeProfileId}_v1`);
-      localStorage.removeItem(`mdcu_obgyn_cases_${activeProfileId}_v1`);
-      profiles = profiles.filter(p => p.id !== activeProfileId);
-      switchProfile('default');
-    });
   }
 
   // Expose lightweight bridge for Flashcards & Clinical Cases modules
   window.OBGYNApp = {
-    getProfileId: () => activeProfileId,
+    getProfileId: () => 'default',
     switchView,
     getQuickSheets: () => state.quickSheetChapters
   };
 
   // ==================== BOOTSTRAP ====================
   async function init() {
-    loadProfiles();
     loadStorage();
-    renderProfileSelectors();
     bindEvents();
     try {
       const [qRes, kbRes, moRes, qsRes] = await Promise.all([
