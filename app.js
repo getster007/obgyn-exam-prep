@@ -1860,9 +1860,9 @@
       ]);
       const qData = await qRes.json();
       const aiData = aiRes.ok ? await aiRes.json() : { questions: [] };
-      const kbData = await kbRes.json();
-      const moData = await moRes.json();
-      const qsData = await qsRes.json();
+      const kbData = kbRes.ok ? await kbRes.json() : { topics: [] };
+      const moData = moRes.ok ? await moRes.json() : { items: [] };
+      const qsData = qsRes.ok ? await qsRes.json() : { chapters: [] };
       state.baseQuestions = qData.questions || [];
       state.aiQuestions = aiData.questions || [];
       state.kbTopics = kbData.topics || [];
