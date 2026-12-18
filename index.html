@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>OB/GYN Exam Prep — MDCU Year 4</title>
   <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="clinical-quest.css?v=2" />
 </head>
 <body>
   <div class="app-shell">
@@ -47,6 +48,11 @@
         <button class="nav-item" data-view="cases">
           <span class="nav-icon">☤</span>
           <span>Clinical Cases</span>
+        </button>
+        <button class="nav-item" data-view="quest">
+          <span class="nav-icon">🏥</span>
+          <span>Clinical Quest</span>
+          <span class="nav-badge" style="background:#78be9b;color:#fff;">CTA</span>
         </button>
         <button class="nav-item" data-view="mistakes">
           <span class="nav-icon">!</span>
@@ -203,6 +209,10 @@
             <button class="quick-action" data-goto="cases">
               <div class="qa-title">Clinical Cases (Adaptive)</div>
               <div class="qa-desc">Multi-stage vignettes, CTG/lab interpretation &amp; next-best-step</div>
+            </button>
+            <button class="quick-action" data-goto="quest">
+              <div class="qa-title">Clinical Quest (Pixel Hospital CTA)</div>
+              <div class="qa-desc">Walkable 16-bit OB/GYN hospital + step-by-step Thai CTA simulation</div>
             </button>
             <button class="quick-action" data-goto="knowledge">
               <div class="qa-title">High-Yield OB/GYN Sheets</div>
@@ -766,6 +776,17 @@
 
         <div id="cc-runner-wrap" class="hidden"></div>
       </section>
+
+      <!-- ==================== VIEW 9: CLINICAL QUEST (PIXEL HOSPITAL CTA) ==================== -->
+      <section id="view-quest" class="view">
+        <div class="page-header" style="margin-bottom:14px;">
+          <div>
+            <h1>Clinical Quest — OB/GYN Hospital RPG</h1>
+            <p class="subtitle">ฝึกสอบขั้นตอน CTA ภาษาไทยทีละขั้นตามเกณฑ์ภาควิชาฯ จุฬาฯ ในโรงพยาบาลพิกเซลพร้อมดนตรีประกอบบรรยากาศผ่อนคลาย</p>
+          </div>
+        </div>
+        <div id="cq-root"></div>
+      </section>
     </main>
 
     <!-- Mobile Bottom Navigation -->
@@ -798,6 +819,10 @@
         <span class="mnav-icon">☤</span>
         <span>Cases</span>
       </button>
+      <button class="mnav-item" data-view="quest">
+        <span class="mnav-icon">🏥</span>
+        <span>Quest</span>
+      </button>
       <button class="mnav-item" data-view="mistakes">
         <span class="mnav-icon">!</span>
         <span>Mistakes</span>
@@ -806,8 +831,11 @@
     </nav>
   </div>
 
-  <script src="app.js?v=11"></script>
+  <script src="app.js?v=12"></script>
   <script src="flashcards.js?v=9"></script>
   <script src="clinical-cases.js?v=8"></script>
+  <script src="clinical-quest-audio.js?v=2"></script>
+  <script src="clinical-quest-world.js?v=2"></script>
+  <script src="clinical-quest.js?v=2"></script>
 </body>
 </html>

@@ -1,0 +1,824 @@
+/* ==================== CLINICAL QUEST — COZY PIXEL HOSPITAL RPG STYLES ==================== */
+
+.cq-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: "Noto Sans Thai", "Sarabun", "Sukhumvit Set", "Nunito", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Header & HUD bar */
+.cq-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--surface);
+  border: 2px solid #d7c7b2;
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cq-room-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cq-room-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: #6fb6a8;
+  border: 2px solid #343946;
+  flex-shrink: 0;
+}
+
+.cq-room-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #343946;
+  line-height: 1.25;
+}
+
+.cq-room-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.cq-hud-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.cq-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 2px solid #343946;
+  background: #fffcf7;
+  color: #343946;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.15s ease;
+  font-family: inherit;
+}
+
+.cq-btn:hover {
+  background: #eef7f2;
+  transform: translateY(-1px);
+}
+
+.cq-btn:active {
+  transform: translateY(0);
+}
+
+.cq-btn-primary {
+  background: #78be9b;
+  color: #ffffff;
+  border-color: #343946;
+}
+
+.cq-btn-primary:hover {
+  background: #64ad89;
+  color: #ffffff;
+}
+
+.cq-btn-accent {
+  background: #e59884;
+  color: #ffffff;
+}
+
+.cq-btn-accent:hover {
+  background: #d8846e;
+}
+
+.cq-btn-soft {
+  background: #edf5ef;
+  border-color: #6fb6a8;
+  color: #2f543b;
+}
+
+.cq-btn-sm {
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.cq-audio-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f5efe6;
+  border: 1.5px solid #d4bfa5;
+  border-radius: 10px;
+  padding: 4px 8px;
+}
+
+.cq-vol-slider {
+  width: 64px;
+  accent-color: #6fb6a8;
+  cursor: pointer;
+}
+
+/* Resume Banner */
+.cq-resume-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #fdf5e7;
+  border: 2px solid #d9a97c;
+  border-radius: 12px;
+  padding: 10px 14px;
+  color: #5c3d1e;
+  font-size: 13.5px;
+}
+
+/* Main Game Layout (Canvas + Side Minimap) */
+.cq-stage-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  gap: 16px;
+  align-items: start;
+}
+
+.cq-viewport-card {
+  background: #343946;
+  border: 3px solid #343946;
+  border-radius: 16px;
+  padding: 8px;
+  box-shadow: 0 10px 24px rgba(52, 57, 70, 0.14);
+}
+
+.cq-canvas-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  background: #f6ede0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#cq-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  cursor: pointer;
+}
+
+/* Classic Pixel RPG Dialogue Box (Reference-inspired!) */
+.cq-dialogue-box {
+  position: relative;
+  margin-top: 10px;
+  background: #fffcf7;
+  border: 3px solid #343946;
+  border-radius: 12px;
+  padding: 14px 16px 12px;
+  box-shadow: inset 0 -3px 0 #e6ded0;
+}
+
+.cq-speaker-tab {
+  display: inline-block;
+  position: relative;
+  margin-top: -28px;
+  margin-bottom: 6px;
+  background: #4b5568;
+  color: #fffcf7;
+  border: 3px solid #343946;
+  border-radius: 8px;
+  padding: 2px 12px;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.cq-dialogue-text {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #343946;
+  min-height: 44px;
+}
+
+.cq-dialogue-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1.5px dashed #dfd4c3;
+}
+
+.cq-controls-hint {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Touch Controls */
+.cq-touch-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+  padding: 8px 10px;
+  background: #424857;
+  border-radius: 10px;
+}
+
+.cq-dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 38px);
+  grid-template-rows: repeat(2, 34px);
+  gap: 4px;
+}
+
+.cq-dpad-btn {
+  border: 2px solid #262a35;
+  border-radius: 8px;
+  background: #f6ede0;
+  color: #343946;
+  font-weight: 800;
+  font-size: 14px;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.cq-dpad-btn:active {
+  background: #8ad0ad;
+  color: #ffffff;
+}
+
+/* Side Hospital Directory / Minimap */
+.cq-side-panel {
+  background: var(--surface);
+  border: 2px solid #d7c7b2;
+  border-radius: var(--radius);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cq-side-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: #343946;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cq-minimap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cq-map-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  text-align: left;
+  padding: 7px 10px;
+  border-radius: 9px;
+  border: 1.5px solid #e3d6c4;
+  background: #fffcf7;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12.5px;
+  color: #343946;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.cq-map-item:hover {
+  background: #f2f8f4;
+  border-color: #78be9b;
+}
+
+.cq-map-item.current {
+  background: #e6f5ed;
+  border-color: #467454;
+  font-weight: 800;
+}
+
+.cq-map-badge {
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 99px;
+  white-space: nowrap;
+}
+
+.cq-badge-ready {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #f59e0b;
+}
+
+.cq-badge-done {
+  background: #def7ec;
+  color: #2f543b;
+  border: 1px solid #6fb6a8;
+}
+
+.cq-badge-queued {
+  background: #f0ece5;
+  color: #7a6b5d;
+}
+
+.cq-badge-locked {
+  background: #eceef0;
+  color: #6b7280;
+}
+
+/* ==================== CLINICAL SIMULATION RUNNER ==================== */
+.cq-sim-card {
+  background: var(--surface);
+  border: 2.5px solid #343946;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(52, 57, 70, 0.1);
+}
+
+.cq-sim-header {
+  background: #eef7f2;
+  border-bottom: 2px solid #cfe3d8;
+  padding: 14px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cq-sim-title {
+  font-size: 17px;
+  font-weight: 800;
+  color: #2f433a;
+}
+
+.cq-sim-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.cq-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: 99px;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: #ffffff;
+  border: 1.5px solid #c4d8ce;
+  color: #344a40;
+}
+
+.cq-chip-critical {
+  background: #e8f1fd;
+  border-color: #2563eb;
+  color: #1d4ed8;
+}
+
+.cq-chip-mode-exam {
+  background: #fef3c7;
+  border-color: #d97706;
+  color: #92400e;
+}
+
+.cq-chip-mode-challenge {
+  background: #fee2e2;
+  border-color: #dc2626;
+  color: #991b1b;
+}
+
+.cq-progress-track {
+  height: 8px;
+  background: #e7dfd2;
+  width: 100%;
+}
+
+.cq-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #6fb6a8, #467454);
+  transition: width 0.25s ease;
+}
+
+.cq-sim-body {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cq-scenario-box {
+  background: #f8f4ec;
+  border: 1.5px solid #dfd2be;
+  border-left: 5px solid #6fb6a8;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #3d352e;
+}
+
+.cq-update-box {
+  background: #f0f8f5;
+  border: 2px solid #8ad0ad;
+  border-radius: 12px;
+  padding: 12px 15px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.cq-nurse-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 2px solid #343946;
+  background: #fdebf0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.cq-question-prompt {
+  font-size: 17px;
+  font-weight: 800;
+  color: #2d3440;
+  line-height: 1.5;
+}
+
+.cq-answer-input {
+  width: 100%;
+  min-height: 112px;
+  padding: 13px 15px;
+  border: 2px solid #cbbca6;
+  border-radius: 12px;
+  background: #fffefb;
+  color: #2d3440;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.65;
+  resize: vertical;
+}
+
+.cq-answer-input:focus {
+  outline: none;
+  border-color: #6fb6a8;
+  box-shadow: 0 0 0 3px rgba(111, 182, 168, 0.22);
+}
+
+.cq-submit-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Evaluation Feedback Box */
+.cq-feedback-panel {
+  border-radius: 14px;
+  border: 2px solid #cfd8d3;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cq-feedback-correct {
+  background: #eff8f2;
+  border-color: #5ca674;
+}
+
+.cq-feedback-partial {
+  background: #fef8eb;
+  border-color: #d99b38;
+}
+
+.cq-feedback-incorrect {
+  background: #fdf0ee;
+  border-color: #c85c4e;
+}
+
+.cq-verdict-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cq-verdict-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 99px;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.cq-verdict-correct { background: #467454; color: #fff; }
+.cq-verdict-partial { background: #c27b1a; color: #fff; }
+.cq-verdict-incorrect { background: #b54f42; color: #fff; }
+
+.cq-fb-block {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(52, 57, 70, 0.12);
+  border-radius: 10px;
+  padding: 10px 13px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.cq-fb-label {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: #5e5348;
+  margin-bottom: 4px;
+}
+
+.cq-fb-trap {
+  background: #fde4e1;
+  border: 2px solid #b54f42;
+  color: #7d251b;
+  border-radius: 10px;
+  padding: 10px 13px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.cq-fb-edu {
+  background: #eef4fc;
+  border: 1.5px solid #93b7e8;
+  color: #23426e;
+  border-radius: 10px;
+  padding: 10px 13px;
+  font-size: 13.5px;
+}
+
+.cq-omission-list {
+  margin: 4px 0 0 18px;
+  color: #8c362b;
+}
+
+.cq-source-cite {
+  font-size: 12.5px;
+  color: #5a6570;
+  font-weight: 600;
+}
+
+/* Previous Steps Drawer */
+.cq-prev-drawer {
+  border: 1.5px solid #e0d4c3;
+  border-radius: 12px;
+  background: #faf6ef;
+  padding: 10px 14px;
+}
+
+.cq-prev-item {
+  border-top: 1px dashed #dcd0be;
+  padding: 8px 0;
+  font-size: 13px;
+}
+
+/* Report View */
+.cq-report-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 10px;
+}
+
+.cq-report-kpi {
+  background: #fffcf7;
+  border: 1.5px solid #dfd2be;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+}
+
+.cq-report-kpi-val {
+  font-size: 24px;
+  font-weight: 800;
+  color: #343946;
+}
+
+.cq-report-kpi-lbl {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.cq-checklist-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.cq-checklist-table th,
+.cq-checklist-table td {
+  border: 1px solid #dfd2be;
+  padding: 9px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.cq-checklist-table th {
+  background: #f2ebe0;
+  font-weight: 800;
+}
+
+.cq-critical-text {
+  color: #1d4ed8;
+  font-weight: 800;
+}
+
+/* Modals / Drawers */
+.cq-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(45, 38, 34, 0.56);
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.cq-modal {
+  background: #fffcf7;
+  border: 3px solid #343946;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 780px;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.cq-modal-header {
+  background: #eef7f2;
+  border-bottom: 2px solid #cfe3d8;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cq-modal-body {
+  padding: 16px 18px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cq-mission-card {
+  border: 2px solid #ded2bf;
+  border-radius: 12px;
+  padding: 13px 15px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cq-mission-card.playable {
+  border-color: #6fb6a8;
+  background: #f7fcf9;
+}
+
+.cq-mission-card.locked {
+  background: #f6f6f7;
+  border-style: dashed;
+  opacity: 0.85;
+}
+
+.cq-mode-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cq-mode-pill {
+  padding: 6px 11px;
+  border-radius: 9px;
+  border: 1.5px solid #cbbca6;
+  background: #fffcf7;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cq-mode-pill.active {
+  background: #343946;
+  color: #fffcf7;
+  border-color: #343946;
+}
+
+.cq-swatch-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cq-swatch {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 2.5px solid transparent;
+  cursor: pointer;
+}
+
+.cq-swatch.active {
+  border-color: #343946;
+  box-shadow: 0 0 0 2px #8ad0ad;
+}
+
+.cq-disclaimer {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: #f6f1e8;
+  border: 1px solid #e3d6c4;
+  border-radius: 10px;
+  padding: 9px 12px;
+}
+
+@media (max-width: 980px) {
+  .cq-stage-grid {
+    grid-template-columns: 1fr;
+  }
+  .cq-side-panel {
+    order: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .cq-shell {
+    padding-bottom: 24px;
+  }
+  .cq-dpad {
+    grid-template-columns: repeat(3, 44px);
+    grid-template-rows: repeat(2, 40px);
+    gap: 5px;
+  }
+  .cq-dpad-btn {
+    font-size: 16px;
+  }
+  .cq-modal {
+    max-height: 92vh;
+  }
+}
+
+@media (max-width: 640px) {
+  .cq-topbar {
+    padding: 10px 12px;
+  }
+  .cq-sim-body {
+    padding: 14px;
+  }
+  .cq-question-prompt {
+    font-size: 15.5px;
+  }
+  .cq-answer-input {
+    min-height: 96px;
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cq-btn,
+  .cq-progress-fill {
+    transition: none !important;
+  }
+}

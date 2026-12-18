@@ -182,6 +182,10 @@
 
   // ==================== NAVIGATION ====================
   function switchView(viewName) {
+    const prevView = state.activeView;
+    if (prevView === 'quest' && viewName !== 'quest' && window.OBGYNQuest?.onViewLeave) {
+      window.OBGYNQuest.onViewLeave();
+    }
     state.activeView = viewName;
     document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
     const target = document.getElementById(`view-${viewName}`);
@@ -199,6 +203,7 @@
     if (viewName === 'mistakes') renderMistakes();
     if (viewName === 'flashcards' && window.OBGYNFlashcards?.onViewActive) window.OBGYNFlashcards.onViewActive();
     if (viewName === 'cases' && window.OBGYNCases?.onViewActive) window.OBGYNCases.onViewActive();
+    if (viewName === 'quest' && window.OBGYNQuest?.onViewActive) window.OBGYNQuest.onViewActive();
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
@@ -1501,7 +1506,8 @@
       const backup = {
         exportedAt: new Date().toISOString(),
         progress: state.progress,
-        importedQuestions: state.importedQuestions
+        importedQuestions: state.importedQuestions,
+        clinicalQuest: window.OBGYNQuest?.exportState ? window.OBGYNQuest.exportState() : null
       };
       const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
@@ -1538,6 +1544,9 @@
             saveImported();
             mergeAllQuestions();
             populateFilterDropdowns();
+          }
+          if (parsed.clinicalQuest && window.OBGYNQuest?.importState) {
+            window.OBGYNQuest.importState(parsed.clinicalQuest);
           }
           saveProgress();
           rebuildMcqQueue(false);
@@ -1860,9 +1869,9 @@
       ]);
       const qData = await qRes.json();
       const aiData = aiRes.ok ? await aiRes.json() : { questions: [] };
-      const kbData = await kbRes.json();
-      const moData = await moRes.json();
-      const qsData = await qsRes.json();
+      const kbData = kbRes.ok ? await kbRes.json() : { topics: [] };
+      const moData = moRes.ok ? await moRes.json() : { items: [] };
+      const qsData = qsRes.ok ? await qsRes.json() : { chapters: [] };
       state.baseQuestions = qData.questions || [];
       state.aiQuestions = aiData.questions || [];
       state.kbTopics = kbData.topics || [];
